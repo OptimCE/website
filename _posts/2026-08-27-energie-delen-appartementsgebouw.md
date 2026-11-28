@@ -2,7 +2,7 @@
 layout: post
 title: "Energie delen in een appartementsgebouw"
 date: 2026-08-27 06:00:00 +0200
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "616 135 Brusselse en Waalse woningen liggen in een appartementsgebouw. In februari 2025 telde de CWaPE vier deelactiviteiten binnen eenzelfde gebouw in Wallonië. Vier. Het energierecht treft geen schuld: het vraagt een overeenkomst en een formulier, zonder rechtspersoon en zonder vergunning. Het zijn drie artikelen uit boek 3 van het Burgerlijk Wetboek die werkelijk beslissen — wie de panelen mag bezitten, met welke meerderheid, en hoelang de syndicus mag tekenen."
 description: "Drie artikelen uit het Burgerlijk Wetboek bepalen of uw gebouw stroom kan delen: eigendom van de panelen, meerderheid in de AV, mandaat van de syndicus."
@@ -302,7 +302,7 @@ Projecten die mislukken, vergissen zich bijna nooit in de techniek. Ze vergissen
 |---|---|---|
 | **T‑12 maanden** | Een mede-eigenaar of de raad van mede-eigendom meldt het punt aan de syndicus | Schriftelijke voorstellen moeten ten minste drie weken vóór de statutaire periode van de vergadering toekomen |
 | **T‑11** | De elektrische perimeter en de verbruikshistoriek bij de netbeheerder opvragen | Zonder belastingscurven is elke becijfering een mening |
-| **T‑10** | Een beroep doen op de gewestelijke facilitator, gratis | Hij levert instrumenten voor economische analyse en modellen van overeenkomst en facturatie |
+| **T‑10** | De modellen van de gewestelijke facilitator gebruiken (dienst opgeschort sinds 3 september 2026) | Zijn modellen van overeenkomst en statuten blijven online |
 | **T‑9** | **De eigendomsstructuur kiezen** | Die keuze, en alleen die, bepaalt de te halen meerderheid: 2/3 of 4/5 |
 | **T‑8 tot T‑5** | Offertes, financieringsplan, simulatie van de sleutel en van het absorbeerbare volume | Een vergadering stemt over een cijfer, niet over een intentie |
 | **T‑4** | Oproeping, ten minste vijftien dagen vóór de vergadering | Anticipeer op een mislukt quorum en de tweede vergadering na vijftien dagen |

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Le moins local fixe le tarif de tout le partage</title><desc id="d">Schéma de quatre périmètres emboîtés qui fixent le tarif de réseau de l'électricité partagée à Bruxelles en 2026. Au centre, le périmètre A, même bâtiment : 2,80 centimes de réseau par kilowattheure partagé en heures pleines, et un bilan de plus 29,80 euros par an pour 500 kilowattheures partagés. Autour, le périmètre B, même cabine basse tension : 6,53 centimes et plus 11,13 euros. Puis le périmètre C, même poste Elia : 9,39 centimes et moins 3,18 euros. À l'extérieur, le périmètre D, postes Elia différents : 11,54 centimes, comme sans partage, et moins 13,90 euros. Chaque bilan retranche le terme de comptage de 13,90 euros par an facturé pour chaque participant. Un bandeau rappelle que le participant le moins local fixe le type de tout le partage. Montants hors TVA, raccordement basse tension de 56 kVA au plus, calculs d'OptimCE sur la grille Brugel 2026.</desc>
+<rect width="800" height="560" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="40" y="48" font-size="22" fill="#212529" font-weight="700">Le moins local fixe le tarif de tout le partage</text>
+<text x="40" y="74" font-size="15" fill="#495057" font-weight="400">Coût de réseau d'un kWh partagé à Bruxelles en 2026, heures pleines, hors TVA</text>
+<rect x="40" y="96" width="480" height="372" rx="12" fill="#ECEFF1" stroke="#DEE2E6"/>
+<text x="60" y="122" font-size="15" fill="#212529" font-weight="700">D — postes Elia différents</text>
+<text x="60" y="142" font-size="13" fill="#212529" font-weight="400">11,54 c€/kWh · 500 kWh/an : −13,90 €</text>
+<rect x="60" y="156" width="440" height="296" rx="10" fill="#81C784"/>
+<text x="80" y="182" font-size="15" fill="#0E120E" font-weight="700">C — même poste Elia</text>
+<text x="80" y="202" font-size="13" fill="#0E120E" font-weight="400">9,39 c€/kWh · 500 kWh/an : −3,18 €</text>
+<rect x="80" y="216" width="400" height="220" rx="8" fill="#43A047"/>
+<text x="100" y="242" font-size="15" fill="#0E120E" font-weight="700">B — même cabine basse tension</text>
+<text x="100" y="262" font-size="13" fill="#0E120E" font-weight="400">6,53 c€/kWh · 500 kWh/an : +11,13 €</text>
+<rect x="100" y="276" width="360" height="144" rx="8" fill="#1B5E20"/>
+<text x="124" y="308" font-size="17" fill="#FFFFFF" font-weight="700">A — même bâtiment</text>
+<text x="124" y="346" font-size="28" fill="#FFFFFF" font-weight="700">2,80 c€/kWh</text>
+<text x="124" y="378" font-size="15" fill="#FFFFFF" font-weight="600">500 kWh/an : +29,80 €</text>
+<rect x="540" y="96" width="230" height="372" rx="12" fill="#FFFFFF" stroke="#DEE2E6"/>
+<text x="560" y="126" font-size="13" fill="#495057" font-weight="700">Sans partage</text>
+<text x="560" y="152" font-size="20" fill="#212529" font-weight="700">11,54 c€/kWh</text>
+<text x="560" y="188" font-size="13" fill="#495057" font-weight="700">En plus, partout</text>
+<text x="560" y="214" font-size="20" fill="#212529" font-weight="700">13,90 € par an</text>
+<text x="560" y="236" font-size="13" fill="#212529" font-weight="400">et par participant</text>
+<text x="560" y="256" font-size="13" fill="#495057" font-weight="400">(terme de comptage)</text>
+<text x="560" y="290" font-size="13" fill="#495057" font-weight="700">Bilan pour 500 kWh</text>
+<text x="560" y="316" font-size="13" fill="#212529" font-weight="400">économie − 13,90 €</text>
+<text x="560" y="350" font-size="13" fill="#495057" font-weight="700">Rentable à partir de</text>
+<text x="560" y="376" font-size="13" fill="#212529" font-weight="400">A 159 · B 278 · C 648 kWh</text>
+<text x="560" y="396" font-size="13" fill="#212529" font-weight="400">D : jamais</text>
+<rect x="40" y="484" width="730" height="40" rx="8" fill="#e8f5e9"/>
+<text x="60" y="509" font-size="14" fill="#1b5e20" font-weight="600">Un seul participant plus éloigné fait passer tout le partage au type suivant (A &lt; B &lt; C &lt; D).</text>
+<text x="40" y="548" font-size="11" fill="#495057" font-weight="400">Source : grille « Partages d'énergie » 2026 de Brugel, basse tension ≤ 56 kVA ; calculs d'OptimCE.</text>
+</g>
+</svg>

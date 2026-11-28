@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: nl
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /nl/gidsen/energiegemeenschappen-belgie/
 ---
 
@@ -57,15 +57,15 @@ De **CEC** (*Communauté d'Énergie Citoyenne*, in het Nederlands *burgerenergie
 
 ### CEL — Lokale energiegemeenschap
 
-Specifiek voor het **Brussels Hoofdstedelijk Gewest** is de **CEL** (*Communauté d'Énergie Locale*) onder toezicht van BRUGEL en wordt ze technisch beheerd door Sibelga. Ze richt zich op **multi-gebouwconfiguraties op wijkniveau** en aanvaardt zowel hernieuwbare als cogeneratiebronnen. Ze kan ook nevenactiviteiten omvatten: opslag, laden van elektrische voertuigen, flexibiliteitsdiensten.
+Specifiek voor het **Brussels Hoofdstedelijk Gewest** is de **CEL** (*Communauté d'Énergie Locale*) onder toezicht van BRUGEL en wordt ze technisch beheerd door Sibelga. Ze richt zich op **multi-gebouwconfiguraties op wijkniveau**. Ze deelt alleen hernieuwbare elektriciteit en beperkt zich tot produceren, verbruiken, opslaan en delen binnen de gemeenschap (artikel 28septies van de Brusselse elektriciteitsordonnantie). Haar eigenheid: de installaties kunnen van de gemeenschap of van haar leden zijn, of via een gebruiksrecht worden ingezet, wat een derde-investeerder toelaat.
 
 ### Snelle vergelijking
 
 | Criterium | CER | CEC | CEL |
 |---|---|---|---|
 | Juridische basis (EU) | 2018/2001 | 2019/944 | 2019/944 + Brussels kader |
-| Energiebronnen | Enkel hernieuwbaar | Alle | Alle |
-| Gedeelde energie | Elektriciteit + warmte | Elektriciteit | Elektriciteit (+ diensten) |
+| Energiebronnen | Enkel hernieuwbaar | Alle | Enkel hernieuwbaar |
+| Gedeelde energie | Elektriciteit + warmte | Elektriciteit | Elektriciteit |
 | Geografische perimeter | Beperkt (nabijheid) | Geen | Wijk, multi-gebouw |
 | Gewesten | Wallonië, Brussel, Vlaanderen | Wallonië, Brussel, Vlaanderen | Alleen Brussel |
 
@@ -138,9 +138,13 @@ Via de **slimme meters** (smart meters) die door de DNB's worden uitgerold en de
 >
 > Keuze tussen CER en CEC, uitwerken van het project, melding bij de CWaPE, ontvangstbevestiging en opstart van het delen met de netbeheerder.
 
-> **Binnenkort — Brussel en Vlaanderen**
+> **[Energiedelen in Brussel: de gids](/nl/gidsen/energiedelen-brussel/)**
 >
-> De procedures aan de zijde van **BRUGEL / Sibelga** (Brussel) en **Vlaamse Nutsregulator / Fluvius** (Vlaanderen) komen aan bod in toegewijde gidsen. Blijf op de hoogte.
+> De drie vormen van energiedelen in Brussel, de stappen bij Brugel en Sibelga, de netkosten per perimeter en de verschillen met Wallonië.
+
+> **Binnenkort — Vlaanderen**
+>
+> De procedures aan de zijde van **Vlaamse Nutsregulator / Fluvius** komen aan bod in een aparte gids. Blijf op de hoogte.
 
 ## Wilt u toetreden tot een energiegemeenschap?
 
@@ -150,9 +154,13 @@ Via de **slimme meters** (smart meters) die door de DNB's worden uitgerold en de
 >
 > Wie kan toetreden, waar een open deelactie te vinden (OptimCE-overzicht, SPW-facilitator, Énergie commune), stap-voor-stap-procedure en aandachtspunten vóór ondertekening.
 
-> **Binnenkort — Brussel en Vlaanderen**
+> **[Energiedelen in Brussel: de gids](/nl/gidsen/energiedelen-brussel/)**
 >
-> De modaliteiten om toe te treden in **Brussel** (BRUGEL / Sibelga) en in **Vlaanderen** (Vlaamse Nutsregulator / Fluvius) komen aan bod in toegewijde gidsen. Blijf op de hoogte.
+> De drie vormen van energiedelen in Brussel, de stappen bij Brugel en Sibelga, de netkosten per perimeter en de verschillen met Wallonië.
+
+> **Binnenkort — Vlaanderen**
+>
+> De modaliteiten om toe te treden in **Vlaanderen** (Vlaamse Nutsregulator / Fluvius) komen aan bod in een aparte gids. Blijf op de hoogte.
 
 ## Bronnen
 

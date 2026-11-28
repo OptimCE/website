@@ -8,12 +8,12 @@ ref: pillar-communautes-energie
 pillar: communautes-energie
 permalink: /en/guides/energy-communities/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-27
 sections:
   - title: "Understanding the framework"
     refs: [energy-communities-europe, energy-communities-belgium, energy-sharing-barometer-wallonia, self-consumption-belgium, impact-tariff-energy-sharing]
   - title: "Creating or joining a community"
-    refs: [create-energy-community-wallonia, energy-community-legal-form, join-energy-community-wallonia]
+    refs: [create-energy-community-wallonia, energy-community-legal-form, join-energy-community-wallonia, energy-sharing-brussels]
   - title: "Running the community"
     refs: [engage-energy-community, cwape-administrative-documents, meter-data-energy-community]
 ---

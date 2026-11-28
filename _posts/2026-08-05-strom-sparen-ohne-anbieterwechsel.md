@@ -2,7 +2,7 @@
 layout: post
 title: "Strom sparen ohne Anbieterwechsel"
 date: 2026-08-05 04:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric, OptimCE"
 excerpt: "Jeder Ratgeber zum Stromsparen endet mit demselben Satz: vergleichen und dann den Anbieter wechseln. Dabei gibt es einen Mechanismus, der die Rechnung senkt, ohne dass Sie irgendetwas kündigen müssen — die Energieteilung. Die Frage ist nicht, ob sie legal ist: das ist sie in allen drei Regionen. Die Frage ist, ob sie dort verfügbar ist, wo Sie wohnen, und zwei Zahlen umreißen die Antwort: 36 genehmigte Gemeinschaften in Brüssel und 13 gemeldete in der Wallonie, von denen nur sechs teilen, im November 2026."
 description: "Energieteilung senkt Ihre Stromrechnung, ohne den Vertrag zu kündigen. Was sie wirklich bringt und in welcher Region sie tatsächlich verfügbar ist."
@@ -107,7 +107,7 @@ Die Nutzungszahlen stammen aus zwei getrennten Zählungen, die man nicht addiere
 
 Die von Brugel gepflegte Liste der genehmigten Gemeinschaften zeigt das Ausmaß der Bewegung: Von der ersten Genehmigung am 16. Mai 2023 — *Illuminons notre quartier* — bis zur jüngsten, *Sun Is Up 2*, am 17. September 2026 zählt man **36 genehmigte Gemeinschaften**, darunter *Brupower*, genehmigt am 17. April 2024. Die Genehmigungen beschleunigen sich: eine Handvoll im Jahr 2023, rund fünfzehn im Jahr 2025.
 
-Zwei infrastrukturelle Elemente erklären diesen Vorsprung teilweise. Erstens ist der Austausch des Zählers gegen einen intelligenten Zähler für Teilnehmer an einer Teilung **kostenlos**. Zweitens automatisiert seit Juni 2026 die Plattform **BEST** — Brussels Energy Sharing Tool, entwickelt vom gemeinnützigen Verein Simply Energy mit Unterstützung von Bruxelles Environnement — die Verwaltung und Abrechnung der Teilung. Hinzu kommt ein **kostenloser Ansprechpartner „Teilung und Energiegemeinschaften“**, für alle Brüsselerinnen und Brüsseler erreichbar. Eine weitere Änderung zum 1. Januar 2026: Die Frist für den Austritt aus einer Energiegemeinschaft wurde auf **24 Stunden** verkürzt, was das wahrgenommene Eintrittsrisiko spürbar senkt.
+Zwei infrastrukturelle Elemente erklären diesen Vorsprung teilweise. Erstens ist der Austausch des Zählers gegen einen intelligenten Zähler für Teilnehmer an einer Teilung **kostenlos**. Zweitens automatisiert seit Juni 2026 die Plattform **BEST** — Brussels Energy Sharing Tool, entwickelt vom gemeinnützigen Verein Simply Energy mit Unterstützung von Bruxelles Environnement — die Verwaltung und Abrechnung der Teilung. Auch ein **kostenloser Ansprechpartner „Teilung und Energiegemeinschaften“** hat Projekte begleitet; dieser Dienst ist seit dem 3. September 2026 ausgesetzt. Eine weitere Änderung zum 1. Januar 2026: Die Frist für den Austritt aus einer Energiegemeinschaft wurde auf **24 Stunden** verkürzt, was das wahrgenommene Eintrittsrisiko spürbar senkt.
 
 ### Wallonie: auf dem Papier legal, in der Praxis kaum vorhanden
 
@@ -186,7 +186,7 @@ Was sich bewegt: Der Erlass vom 5. Februar 2026 hat den Rahmen von 2023 geänder
 
 ## Wo Sie anfangen, je nach Region
 
-**Wenn Sie in Brüssel wohnen.** Wenden Sie sich an den Ansprechpartner „Teilung und Energiegemeinschaften“ von Bruxelles Environnement — der Dienst ist kostenlos. Sehen Sie auf der Projektkarte von Brugel nach, ob in Ihrem Viertel bereits ein Vorgang läuft, und prüfen Sie bei Sibelga, ob Ihr intelligenter Zähler installiert ist: Der Austausch ist für Teilnehmer kostenlos. Wenn Sie in einem Miteigentum mit Dach wohnen, sehen Sie sich zuerst Perimeter A an: Es ist die vorteilhafteste Regelung des Landes.
+**Wenn Sie in Brüssel wohnen.** Der Ansprechpartner „Teilung und Energiegemeinschaften“ von Bruxelles Environnement ist seit dem 3. September 2026 ausgesetzt: Beginnen Sie mit unserem [Ratgeber zum Energieteilen in Brüssel](/de/ratgeber/energie-teilen-bruessel/), der die Schritte und die noch offenen Kontakte auflistet. Sehen Sie auf der Projektkarte von Brugel nach, ob in Ihrem Viertel bereits ein Vorgang läuft, und prüfen Sie bei Sibelga, ob Ihr intelligenter Zähler installiert ist: Der Austausch ist für Teilnehmer kostenlos. Wenn Sie in einem Miteigentum mit Dach wohnen, sehen Sie sich zuerst Perimeter A an: Es ist die vorteilhafteste Regelung des Landes.
 
 **Wenn Sie in der Wallonie wohnen.** Prüfen Sie zuerst, ob Ihr Gebäude eine Teilung im gleichen Gebäude erlaubt — die einzige Konstellation, die den Verzicht auf eine juristische Person mit der Ermäßigung von 80 % des Arbeitspreisanteils verbindet. Andernfalls suchen Sie einen offenen Teilungsvorgang in der Nähe; der Ansprechpartner des SPW kann Sie dorthin lotsen, und das Gemeinschaftsverzeichnis von OptimCE, mit einem Konto einsehbar, zeigt einen Teil davon. Warten Sie mit dem Handeln nicht auf Peer-to-Peer: Es ist kein Zeitplan angekündigt.
 
@@ -201,7 +201,7 @@ Ist die Form gewählt, bleibt die konkreteste Frage: mit wem. Da das Teilen nur 
 1. **Ja, man kann Strom günstiger beziehen, ohne den Anbieter zu wechseln** — aber die Ersparnis betrifft nur die Energiekomponente der geteilten kWh, einen Bruchteil von 38,5 % der Rechnung.
 2. **„Energieteilung“ ist nicht gleichbedeutend mit „Energiegemeinschaft“.** Es gibt drei Formen, und die beiden einfachsten — Peer-to-Peer und gleiches Gebäude — verlangen keine juristische Person.
 3. **Die rentabelste Konstellation ist die Teilung im gleichen Gebäude**: Arbeitspreisanteil in Brüssel gestrichen, in der Wallonie um 80 % gesenkt.
-4. **Brüssel ist die einzige Region, in der alle drei Formen funktionieren**: 36 genehmigte Gemeinschaften am 10. November 2026, mehr als verdoppelte Teilnehmerzahl binnen eines Jahres, kostenloser intelligenter Zähler, Plattform BEST und öffentlicher Ansprechpartner.
+4. **Brüssel ist die einzige Region, in der alle drei Formen funktionieren**: 36 genehmigte Gemeinschaften am 10. November 2026, mehr als verdoppelte Teilnehmerzahl binnen eines Jahres, kostenloser intelligenter Zähler und Plattform BEST; der öffentliche Ansprechpartner ist seit dem 3. September 2026 ausgesetzt.
 5. **In der Wallonie ist Peer-to-Peer seit 2022 rechtlich vorgesehen, aber weiterhin außer Betrieb**, weil der Ausführungserlass fehlt. Sieben von der CWaPE im März 2025 gezählte Teilungsvorgänge.
 6. **In Flandern ist der Rahmen offen, der Netzvorteil aber gleich null**, und manche Lieferanten berechnen Teilnehmern Zusatzgebühren.
 7. **Ein Prozentsatz ohne Perimeter, Region und Datum ist wertlos** — auch in diesem Artikel, in dem jede Zahl ihre Quelle und ihren Jahrgang trägt.

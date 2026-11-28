@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">The least local participant sets everyone's tariff</title><desc id="d">Diagram of four nested perimeters that set the network tariff for shared electricity in Brussels in 2026. In the centre, perimeter A, same building: 2.80 cents of network charges per shared kilowatt-hour in peak hours, and a balance of plus 29.80 euros a year for 500 shared kilowatt-hours. Around it, perimeter B, same low-voltage cabin: 6.53 cents and plus 11.13 euros. Then perimeter C, same Elia substation: 9.39 cents and minus 3.18 euros. On the outside, perimeter D, different Elia substations: 11.54 cents, the same as without sharing, and minus 13.90 euros. Each balance deducts the metering charge of 13.90 euros a year billed for each participant. A banner points out that the least local participant sets the type for the whole sharing scheme. Amounts excluding VAT, low-voltage connection of 56 kVA at most, OptimCE calculations based on the Brugel 2026 grid.</desc>
+<rect width="800" height="560" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="40" y="48" font-size="22" fill="#212529" font-weight="700">The least local participant sets everyone's tariff</text>
+<text x="40" y="74" font-size="15" fill="#495057" font-weight="400">Network cost of one shared kWh in Brussels in 2026, peak hours, excluding VAT</text>
+<rect x="40" y="96" width="480" height="372" rx="12" fill="#ECEFF1" stroke="#DEE2E6"/>
+<text x="60" y="122" font-size="15" fill="#212529" font-weight="700">D — different Elia substations</text>
+<text x="60" y="142" font-size="13" fill="#212529" font-weight="400">11.54 c€/kWh · 500 kWh/yr: −€13.90</text>
+<rect x="60" y="156" width="440" height="296" rx="10" fill="#81C784"/>
+<text x="80" y="182" font-size="15" fill="#0E120E" font-weight="700">C — same Elia substation</text>
+<text x="80" y="202" font-size="13" fill="#0E120E" font-weight="400">9.39 c€/kWh · 500 kWh/yr: −€3.18</text>
+<rect x="80" y="216" width="400" height="220" rx="8" fill="#43A047"/>
+<text x="100" y="242" font-size="15" fill="#0E120E" font-weight="700">B — same low-voltage substation</text>
+<text x="100" y="262" font-size="13" fill="#0E120E" font-weight="400">6.53 c€/kWh · 500 kWh/yr: +€11.13</text>
+<rect x="100" y="276" width="360" height="144" rx="8" fill="#1B5E20"/>
+<text x="124" y="308" font-size="17" fill="#FFFFFF" font-weight="700">A — same building</text>
+<text x="124" y="346" font-size="28" fill="#FFFFFF" font-weight="700">2.80 c€/kWh</text>
+<text x="124" y="378" font-size="15" fill="#FFFFFF" font-weight="600">500 kWh/yr: +€29.80</text>
+<rect x="540" y="96" width="230" height="372" rx="12" fill="#FFFFFF" stroke="#DEE2E6"/>
+<text x="560" y="126" font-size="13" fill="#495057" font-weight="700">Without sharing</text>
+<text x="560" y="152" font-size="20" fill="#212529" font-weight="700">11.54 c€/kWh</text>
+<text x="560" y="188" font-size="13" fill="#495057" font-weight="700">On top, everywhere</text>
+<text x="560" y="214" font-size="20" fill="#212529" font-weight="700">€13.90 a year</text>
+<text x="560" y="236" font-size="13" fill="#212529" font-weight="400">per participant</text>
+<text x="560" y="256" font-size="13" fill="#495057" font-weight="400">(metering charge)</text>
+<text x="560" y="290" font-size="13" fill="#495057" font-weight="700">Balance for 500 kWh</text>
+<text x="560" y="316" font-size="13" fill="#212529" font-weight="400">saving − €13.90</text>
+<text x="560" y="350" font-size="13" fill="#495057" font-weight="700">Pays off from</text>
+<text x="560" y="376" font-size="13" fill="#212529" font-weight="400">A 159 · B 278 · C 648 kWh</text>
+<text x="560" y="396" font-size="13" fill="#212529" font-weight="400">D: never</text>
+<rect x="40" y="484" width="730" height="40" rx="8" fill="#e8f5e9"/>
+<text x="60" y="509" font-size="14" fill="#1b5e20" font-weight="600">A single participant further away moves the whole sharing to the next type (A &lt; B &lt; C &lt; D).</text>
+<text x="40" y="548" font-size="11" fill="#495057" font-weight="400">Source: Brugel 2026 “energy sharing” tariff grid, low voltage ≤ 56 kVA; OptimCE calculations.</text>
+</g>
+</svg>

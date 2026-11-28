@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: nl
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /nl/gidsen/wat-doen-met-je-zonne-overschot-belgie/
 faq:
   - q: "Welke optie levert het meeste op per geïnvesteerde euro voor een zonne-overschot?"
@@ -200,7 +200,7 @@ De beschikbaarheid hangt dan weer volledig van uw gewest af.
 |---|---|---|
 | **Wallonië** | eenzelfde gebouw, of energiegemeenschap (CER/CEC) — **persoon aan persoon blijft onwerkzaam** | communicerende meter, verzaking aan de compensatie, 80 % korting op de proportionele term binnen eenzelfde gebouw |
 | **Vlaanderen** | **verkoop van persoon aan persoon sinds 2022**, delen in een gebouw, gemeenschap, delen met uzelf | digitale meter, meetregime op kwartierbasis, beide punten in het Vlaamse Gewest, mogelijk jaarlijks forfait van de leverancier per toegangspunt |
-| **Brussel** | delen in een gebouw, tussen gebouwen, energiegemeenschap | aangifte bij Sibelga voor elke deling, vergunning van Brugel alleen voor gemeenschappen, nabijheidstarieven van type A tot D, opzegtermijn teruggebracht tot 24 uur sinds 1 januari 2026 |
+| **Brussel** | delen in een gebouw, tussen gebouwen, energiegemeenschap | aangifte bij Sibelga voor elke deling, vergunning van Brugel alleen voor gemeenschappen, nabijheidstarieven van type A tot D, uitstap uit een gemeenschap binnen 24 uur sinds 1 januari 2026 (drie weken opzeg in hetzelfde gebouw) |
 
 In de drie gewesten geldt één onwrikbare regel: **de netkosten, heffingen en btw blijven verschuldigd** op gedeelde kilowattuur, want die zijn wel degelijk over het openbare net gegaan. Delen vervangt de energiecomponent, meer niet. De enige Waalse tariefuitzondering is delen binnen eenzelfde gebouw, dat een korting van 80 % op de proportionele term geniet in het ORES-tarief 2026.
 
@@ -308,7 +308,7 @@ Dat hangt volledig van uw gewest af, en dat is de belangrijkste Belgische ongeli
 - [Vlaamse Nutsregulator — Capaciteitstarief](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/capaciteitstarief) — berekening op het gemiddelde van de laatste twaalf maandpieken op kwartierbasis, ondergrens van 2,5 kW en gemiddelde kostprijs van ongeveer 53,39 € per kW per jaar exclusief btw voor 2026.
 - [Vlaamse Nutsregulator — Energiedelen en energie verkopen](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/energieprijzen-en-facturen/energiedelen-en-energie-verkopen) — toegelaten vormen van delen en verkopen in Vlaanderen, verplichting van de digitale meter en van het meetregime op kwartierbasis, beperking tot het Vlaamse Gewest.
 - [Fluvius — Wat brengt energiedelen op?](https://www.fluvius.be/nl/groene-energie/energiedelen/wat-brengt-het-op) — delen en verkoop van persoon aan persoon werken alleen op de energiecomponent; netkosten, heffingen en taksen blijven verschuldigd, en sommige leveranciers rekenen een jaarlijks forfait per toegangspunt aan.
-- [Brugel — Energy Sharing, veelgestelde vragen](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — aangifte van elke deling bij Sibelga, Brugel-vergunning voorbehouden aan energiegemeenschappen, nabijheidstypes A tot D en verkorting van de opzegtermijn tot 24 uur op 1 januari 2026.
+- [Brugel — Energy Sharing, veelgestelde vragen](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — aangifte van elke deling bij Sibelga, Brugel-vergunning voorbehouden aan energiegemeenschappen, nabijheidstypes A tot D en uitstap uit een gemeenschap binnen 24 uur vanaf 1 januari 2026, drie weken opzeg voor de andere vormen.
 - [Leefmilieu Brussel — Fotovoltaïsche panelen: nieuwe maatregelen in 2026 voor de groenestroomcertificaten](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — toekenningscoëfficiënten voor installaties in dienst genomen sinds 1 april 2026 en verplichting van het RESCert PV-certificaat sinds 1 januari 2026.
 - [CWaPE — Energie delen](https://www.cwape.be/node/5618) — definitie van delen, regel van hetzelfde kwartier, vrije keuze van de verdeelsleutel en vergunningsrol van de CWaPE.
 - [SPW Énergie — Energiegemeenschappen en energie delen binnen eenzelfde gebouw](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — in Wallonië erkende vormen van delen, verplichting van een op afstand uitgelezen dubbelfluxmeter op kwartierbasis en behoud van netkosten en heffingen op gedeelde elektriciteit.

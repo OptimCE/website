@@ -273,6 +273,7 @@ grd_tool:
       tariffs: "Les tarifs de distribution sur le site de Brugel"
       tariffs_url: "https://brugel.brussels/themes/tarifs-de-distribution-12"
       sharing: "Brugel explique le partage d'énergie à Bruxelles sur un site dédié. OptimCE gère aujourd'hui le cadre wallon : Bruxelles est prévue, mais pas encore implémentée."
+      guide: "Le partage d'énergie à Bruxelles : formes, démarches, coût du réseau"
       sharing_link: "Le partage d'énergie, sur le site de Brugel"
       sharing_url: "https://energysharing.brugel.brussels/"
     VLA:

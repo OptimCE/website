@@ -10,7 +10,7 @@ lang: en
 ref: internal-price-shared-energy
 pillar: prix-facturation-communaute
 permalink: /en/guides/energy-community-electricity-price/
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 faq:
   - q: "Who sets the price of shared electricity in an energy community?"
     a: "In Wallonia and Brussels, the participants themselves. CWaPE writes that the price of shared electricity is freely determined between the participants in the sharing arrangement, in the agreement setting out their rights and obligations. No Belgian regulator publishes a cap or a calculation method. In Flanders, the question does not arise in the same way: sharing within an energy community must be free of charge."
@@ -69,7 +69,7 @@ The idea that an energy community enjoys reduced network charges is widespread. 
 | Region | Reduction in network charges on shared kWh |
 |---|---|
 | **Wallonia** | 80% on the proportional terms, **within a single building only**. For an energy community: no reduction at all. CWaPE says so in black and white — there is "no tariff reduction for sharing within an energy community". |
-| **Brussels** | The only genuinely preferential regime. Depending on how close participants are: type A (same building) → proportional tariffs **cut to €0**; type B (same LV substation) → **halved**; types C and D → unchanged. Confirmed until at least 2027 by BRUGEL's 2025-2029 tariff methodology. |
+| **Brussels** | The only genuinely preferential regime. Depending on how close participants are: type A (same building) → proportional tariffs **cut to €0**; type B (same LV substation) → **halved**; types C and D → unchanged, but transport drops to €0 up to type C. Tariffs approved for 2025-2027 by BRUGEL decision 285bis; details in [“Energy sharing in Brussels: the guide”](/en/guides/energy-sharing-brussels/). |
 | **Flanders** | None. "Energiedelen … hebben enkel een effect op de energiecomponent van de elektriciteitsfactuur, maar niet op de netkosten, heffingen en taksen" — energy sharing affects only the energy component of the electricity bill, not grid costs, levies or taxes (Fluvius). The capacity tariff, based on the peak measured at the meter, is not eased either. |
 
 Add to that an item almost nobody anticipates: **your supplier may charge fees for your participation in sharing**. CWaPE confirms that nothing prohibits it ([CWaPE](https://www.cwape.be/node/6060)), and the amounts observed range from zero to around €150 per year per supply point. On a small volume of shared energy, those fees simply wipe out the gain — the single biggest silent killer of a project's economics.
@@ -93,7 +93,7 @@ The price is free, and the agreement between participants must contain "the allo
 
 The Brussels ordinance contains **neither the word "price" nor the word "reasonable"** in its chapter on energy communities. What it does impose is a procedural framework: the agreement must set "fair, transparent and non-discriminatory sharing rules", be drafted "in clear and comprehensible language" and not "create discrimination between participants". The level of the price itself remains entirely a matter of negotiation — the official model agreement even includes a field to complete: *"The selling price of shared electricity is set at ….. c€/kWh excluding VAT"*.
 
-Help with the numbers comes not from the regulator but from **Brussels Environment**, which provides an economic simulation tool and a free facilitator.
+Help with the numbers comes not from the regulator but from **Brussels Environment**, which provides an economic simulation tool; its free facilitator has been suspended since 3 September 2026.
 
 ### Flanders: free of charge by definition
 

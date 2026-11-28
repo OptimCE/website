@@ -2,7 +2,7 @@
 layout: post
 title: "Partage d'énergie en copropriété : le guide"
 date: 2026-08-27 06:00:00 +0200
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "616 135 logements bruxellois et wallons se trouvent dans un immeuble à appartements. En février 2025, la CWaPE recensait quatre opérations de partage au sein d'un même bâtiment en Wallonie. Quatre. Le droit de l'énergie n'y est pour rien : il demande une convention et un formulaire, sans personne morale ni autorisation. Ce sont trois articles du livre 3 du Code civil qui décident réellement — qui peut posséder les panneaux, à quelle majorité, et pour combien de temps le syndic peut signer."
 description: "Trois articles du Code civil décident si votre immeuble peut partager son électricité : propriété des panneaux, majorité en AG, mandat du syndic."
@@ -302,7 +302,7 @@ Les projets qui échouent ne se trompent presque jamais sur la technique. Ils se
 |---|---|---|
 | **T‑12 mois** | Un copropriétaire ou le conseil de copropriété notifie le point au syndic | Les propositions écrites doivent parvenir au moins trois semaines avant la période statutaire de l'assemblée |
 | **T‑11** | Demander au gestionnaire de réseau le périmètre électrique et l'historique de consommation | Sans les courbes de charge, tout chiffrage est une opinion |
-| **T‑10** | Solliciter le facilitateur régional, gratuit | Il fournit outils d'analyse économique, modèles de convention et de facturation |
+| **T‑10** | Reprendre les modèles du facilitateur régional (service suspendu depuis le 3 septembre 2026) | Ses modèles de convention et de statuts restent en ligne |
 | **T‑9** | **Choisir le montage de propriété** | C'est ce choix, et lui seul, qui fixe la majorité à atteindre : 2/3 ou 4/5 |
 | **T‑8 à T‑5** | Devis, plan de financement, simulation de la clé et du volume absorbable | Une assemblée vote un chiffre, pas une intention |
 | **T‑4** | Convocation, quinze jours au moins avant l'assemblée | Anticiper l'échec de quorum et la seconde assemblée à quinze jours |

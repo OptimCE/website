@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: en
 ref: local-electricity-short-circuit
 pillar: facture-electricite
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /en/guides/local-electricity-short-circuit-guide/
 faq:
   - q: "Can I buy electricity from the neighbour across the street in Wallonia?"
@@ -269,7 +269,7 @@ Back to the opening paradox. 3,478 farms in the food short supply chain, 13 ener
 
 CWaPE says nothing different. In its opinion delivered in spring 2025, when the region still counted only four in-building sharing operations and three in communities, the regulator found that “these new arrangements are not meeting the expected success” and that the directive's accessibility objectives “are not being met”. The obstacles it listed are administrative before they are technical: cumbersome procedures, a complex legal framework, a restrictive status for production installations, ill-suited market processes. Its recommendations include finalising the peer-to-peer framework, administrative simplification and appointing a dedicated facilitator.
 
-The regional contrast confirms the diagnosis. In Brussels, where sharing benefits from public facilitation, automated data exchange and more favourable tariff treatment, Brugel had authorised 34 energy communities by mid-2026 (36 on 10 November 2026), for roughly **1,417 participants** — against **126** in Wallonia, on a territory three times more populated.
+The regional contrast confirms the diagnosis. In Brussels, where sharing benefits from automated data exchange and more favourable tariff treatment, and long benefited from a public facilitator (suspended since 3 September 2026), Brugel had authorised 34 energy communities by mid-2026 (36 on 10 November 2026), for roughly **1,417 participants** — against **126** in Wallonia, on a territory three times more populated.
 
 So this is neither a lack of appetite nor a problem of local culture. Wallonia has demonstrated, with its farms, that it knows how to do short supply chains at scale. **What it does not yet have is the framework that makes an energy short circuit as easy to build as a purchasing group.**
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Energy sharing in a condominium: the guide"
 date: 2026-08-27 06:00:00 +0200
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "616,135 Brussels and Walloon homes sit inside an apartment building. In February 2025, the CWaPE counted four same-building sharing operations in Wallonia. Four. Energy law is not the reason: it asks for an agreement and a form, with no legal entity and no authorisation. The real decisions are made by three articles of Book 3 of the Civil Code — who may own the panels, at what majority, and how long the managing agent may sign for."
 description: "Three Civil Code articles decide whether your building can share its electricity: who owns the panels, the majority needed, the managing agent's mandate."
@@ -302,7 +302,7 @@ Projects that fail almost never get the technology wrong. They get the order wro
 |---|---|---|
 | **T‑12 months** | A co-owner or the condominium council notifies the item to the managing agent | Written proposals must arrive at least three weeks before the statutory meeting period |
 | **T‑11** | Request the electrical perimeter and consumption history from the operator | Without load curves, any costing is an opinion |
-| **T‑10** | Call on the regional facilitator, free of charge | It provides economic analysis tools and agreement and invoicing templates |
+| **T‑10** | Use the regional facilitator's templates (service suspended since 3 September 2026) | Its agreement and statute templates remain online |
 | **T‑9** | **Choose the ownership structure** | That choice, and only that choice, sets the majority to reach: 2/3 or 4/5 |
 | **T‑8 to T‑5** | Quotes, financing plan, simulation of the key and absorbable volume | A meeting votes on a figure, not an intention |
 | **T‑4** | Convocation, at least fifteen days before the meeting | Anticipate a failed quorum and the second meeting fifteen days later |

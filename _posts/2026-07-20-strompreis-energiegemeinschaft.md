@@ -10,7 +10,7 @@ lang: de
 ref: internal-price-shared-energy
 pillar: prix-facturation-communaute
 permalink: /de/ratgeber/strompreis-energiegemeinschaft/
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 faq:
   - q: "Wer legt den Preis des geteilten Stroms in einer Energiegemeinschaft fest?"
     a: "In der Wallonie und in Brüssel die Teilnehmer selbst. Die CWaPE schreibt, dass „der Preis des geteilten Stroms zwischen den Teilnehmern des Teilens frei bestimmt wird, in der Vereinbarung, die ihre Rechte und Pflichten festlegt“. Kein belgischer Regulator veröffentlicht eine Obergrenze oder eine Berechnungsmethode. In Flandern stellt sich die Frage nicht in derselben Weise: Das Teilen innerhalb einer Energiegemeinschaft muss unentgeltlich sein."
@@ -69,7 +69,7 @@ Die Vorstellung, eine Energiegemeinschaft profitiere von ermäßigten Netztarife
 | Region | Ermäßigung der Netzentgelte auf geteilte kWh |
 |---|---|
 | **Wallonie** | 80 % auf die proportionalen Bestandteile, **ausschließlich innerhalb desselben Gebäudes**. Für eine Energiegemeinschaft: keine Ermäßigung. Die CWaPE schreibt es schwarz auf weiß — „für das Teilen innerhalb einer Energiegemeinschaft besteht keine Tarifermäßigung“. |
-| **Brüssel** | Die einzige echte Vorzugsregelung. Je nach Nähe der Teilnehmer: Typ A (dasselbe Gebäude) → proportionale Tarife **auf 0 € reduziert**; Typ B (dieselbe Niederspannungskabine) → **um die Hälfte reduziert**; Typen C und D → unverändert. Durch die Tarifmethodologie 2025-2029 von BRUGEL mindestens bis 2027 bestätigt. |
+| **Brüssel** | Die einzige echte Vorzugsregelung. Je nach Nähe der Teilnehmer: Typ A (dasselbe Gebäude) → proportionale Tarife **auf 0 € reduziert**; Typ B (dieselbe Niederspannungskabine) → **um die Hälfte reduziert**; Typen C und D → unverändert, aber der Transport fällt bis Typ C auf 0 €. Tarife für 2025-2027 durch die BRUGEL-Entscheidung 285bis genehmigt; Einzelheiten in [„Energie teilen in Brüssel: der Ratgeber“](/de/ratgeber/energie-teilen-bruessel/). |
 | **Flandern** | Keine. „Energiedelen … hebben enkel een effect op de energiecomponent van de elektriciteitsfactuur, maar niet op de netkosten, heffingen en taksen“ (Fluvius) — sinngemäß: Die Energieteilung wirkt sich nur auf die Energiekomponente der Stromrechnung aus, nicht auf Netzkosten, Abgaben und Steuern. Auch der Kapazitätstarif, der auf der am Zähler gemessenen Spitze beruht, wird nicht entlastet. |
 
 Hinzu kommt ein Posten, den fast niemand einplant: **Ihr Lieferant darf Ihnen für die Teilnahme an der Energieteilung Gebühren berechnen.** Die CWaPE bestätigt, dass nichts das verbietet ([CWaPE](https://www.cwape.be/node/6060)), und die erhobenen Beträge reichen von null bis rund 150 € pro Jahr und Abnahmestelle. Bei einer kleinen Menge geteilter Energie löschen diese Gebühren den Gewinn schlicht aus — sie sind der wichtigste stille Rentabilitätskiller eines Projekts.
@@ -93,7 +93,7 @@ Der Preis ist frei, und die Vereinbarung zwischen den Teilnehmern muss „den Au
 
 Die Brüsseler Ordonnanz enthält in ihrem Kapitel zu den Energiegemeinschaften **weder das Wort „Preis“ (*prix*) noch das Wort „angemessen“ (*raisonnable*)**. Was sie vorschreibt, ist ein verfahrensmäßiger Rahmen: Die Vereinbarung muss „faire, transparente und diskriminierungsfreie Regeln des Teilens“ festlegen, „in klarer und verständlicher Sprache“ abgefasst sein und darf „keine Diskriminierung zwischen Teilnehmern schaffen“. Die Höhe des Preises bleibt hingegen vollständig verhandelbar — die offizielle Mustervereinbarung enthält denn auch ein auszufüllendes Feld: *„Der Verkaufspreis des geteilten Stroms wird auf ….. Cent€/kWh exkl. MwSt. festgelegt.“*
 
-Die Hilfe bei der Bezifferung kommt nicht vom Regulator, sondern von **Bruxelles Environnement**, das ein Werkzeug zur wirtschaftlichen Simulation und einen kostenlosen Facilitator bereitstellt.
+Die Hilfe bei der Bezifferung kommt nicht vom Regulator, sondern von **Bruxelles Environnement**, das ein Werkzeug zur wirtschaftlichen Simulation bereitstellt; sein kostenloser Facilitator ist seit dem 3. September 2026 ausgesetzt.
 
 ### Flandern: unentgeltlich per Definition
 

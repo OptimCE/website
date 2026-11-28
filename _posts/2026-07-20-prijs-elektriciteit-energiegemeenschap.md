@@ -10,7 +10,7 @@ lang: nl
 ref: internal-price-shared-energy
 pillar: prix-facturation-communaute
 permalink: /nl/gidsen/prijs-elektriciteit-energiegemeenschap/
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 faq:
   - q: "Wie bepaalt de prijs van de gedeelde elektriciteit in een energiegemeenschap?"
     a: "In Wallonië en Brussel: de deelnemers zelf. De CWaPE schrijft dat “de prijs van de gedeelde elektriciteit vrij wordt bepaald tussen de deelnemers aan het delen, in de overeenkomst die hun rechten en plichten vastlegt”. Geen enkele Belgische regulator publiceert een plafond of een rekenmethode. In Vlaanderen stelt de vraag zich anders: energiedelen binnen een energiegemeenschap moet kosteloos gebeuren."
@@ -69,7 +69,7 @@ Het idee dat een energiegemeenschap van verlaagde nettarieven geniet, is wijdver
 | Gewest | Verlaging van de nettarieven op de gedeelde kWh |
 |---|---|
 | **Wallonië** | 80 % op de proportionele termen, **uitsluitend binnen eenzelfde gebouw**. Voor een energiegemeenschap: geen enkele verlaging. De CWaPE schrijft het zwart op wit — “er bestaat geen tariefkorting voor het delen binnen een energiegemeenschap”. |
-| **Brussel** | Het enige echte gunstregime. Naargelang de nabijheid van de deelnemers: type A (zelfde gebouw) → proportionele tarieven **verlaagd tot 0 €**; type B (zelfde laagspanningscabine) → **gehalveerd**; types C en D → ongewijzigd. Bevestigd tot minstens 2027 door de tariefmethodologie 2025-2029 van BRUGEL. |
+| **Brussel** | Het enige echte gunstregime. Naargelang de nabijheid van de deelnemers: type A (zelfde gebouw) → proportionele tarieven **verlaagd tot 0 €**; type B (zelfde laagspanningscabine) → **gehalveerd**; types C en D → ongewijzigd, maar de transmissiekosten vallen tot type C weg. Tarieven goedgekeurd voor 2025-2027 door BRUGEL-beslissing 285bis; details in [“Energiedelen in Brussel: de gids”](/nl/gidsen/energiedelen-brussel/). |
 | **Vlaanderen** | Geen. “Energiedelen en persoon-aan-persoonverkoop hebben enkel een effect op de energiecomponent van de elektriciteitsfactuur, maar niet op de netkosten, heffingen en taksen” (Fluvius). Ook het capaciteitstarief, dat op de gemeten piek van de digitale meter steunt, wordt niet verlicht. |
 
 Reken daar nog een post bij die bijna niemand ziet aankomen: **uw leverancier mag kosten aanrekenen voor uw deelname aan het delen**. De CWaPE bevestigt dat niets dat verbiedt ([CWaPE](https://www.cwape.be/node/6060)), en de vastgestelde bedragen lopen van nul tot ongeveer 150 € per jaar en per toegangspunt. Op een kleine hoeveelheid gedeelde energie wissen die kosten de winst zonder meer uit — het is de belangrijkste stille moordenaar van de rendabiliteit van een project.
@@ -93,7 +93,7 @@ De prijs is vrij, en de overeenkomst tussen deelnemers moet “de verdeelsleutel
 
 De Brusselse ordonnantie bevat **noch het woord “prijs” noch het woord “redelijk”** in haar hoofdstuk over energiegemeenschappen. Wat ze wel oplegt, is een procedurele omkadering: de overeenkomst moet “de billijke, transparante en niet-discriminerende regels voor het delen” vastleggen, opgesteld zijn “in duidelijke en begrijpelijke taal” en mag geen “discriminatie tussen deelnemers” creëren. Het niveau van de prijs blijft volledig onderhandeld — de officiële modelovereenkomst bevat trouwens een in te vullen veld: *“De verkoopprijs van de gedeelde elektriciteit wordt vastgesteld op ….. c€/kWh excl. btw”*.
 
-De hulp bij het rekenwerk komt niet van de regulator maar van **Leefmilieu Brussel**, dat een economische simulatietool en een gratis facilitator ter beschikking stelt.
+De hulp bij het rekenwerk komt niet van de regulator maar van **Leefmilieu Brussel**, dat een economische simulatietool ter beschikking stelt; de gratis facilitator is sinds 3 september 2026 opgeschort.
 
 ### Vlaanderen: kosteloos per definitie
 

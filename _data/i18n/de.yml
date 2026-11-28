@@ -270,6 +270,7 @@ grd_tool:
       tariffs: "Die Verteilertarife auf der Website von Brugel (auf Französisch und Niederländisch)"
       tariffs_url: "https://brugel.brussels/themes/tarifs-de-distribution-12"
       sharing: "Brugel erklärt die Energieteilung in Brüssel auf einer eigenen Website. OptimCE deckt heute den wallonischen Rahmen ab: Brüssel ist geplant, aber noch nicht umgesetzt."
+      guide: "Energie teilen in Brüssel: Formen, Schritte, Netzkosten"
       sharing_link: "Die Energieteilung auf der Website von Brugel (auf Französisch und Niederländisch)"
       sharing_url: "https://energysharing.brugel.brussels/"
     VLA:

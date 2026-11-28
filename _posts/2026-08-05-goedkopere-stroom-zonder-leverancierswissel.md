@@ -2,7 +2,7 @@
 layout: post
 title: "Goedkopere stroom zonder leverancierswissel"
 date: 2026-08-05 04:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "Elke gids over besparen op elektriciteit eindigt met dezelfde zin: vergelijk en verander dan van leverancier. Toch bestaat er een mechanisme dat uw factuur verlaagt zonder dat u iets moet opzeggen — energiedelen. De vraag is niet of het legaal is: dat is het in alle drie de gewesten. De vraag is of het beschikbaar is waar u woont, en twee cijfers schetsen het antwoord: 36 vergunde gemeenschappen in Brussel en 13 aangemelde in Wallonië, waarvan er maar zes delen, in november 2026."
 description: "Energiedelen verlaagt uw factuur zonder uw contract op te zeggen. Wat het echt oplevert en in welk gewest het werkelijk beschikbaar is."
@@ -107,7 +107,7 @@ De gebruikscijfers komen van twee afzonderlijke tellingen, die men niet mag opte
 
 De lijst van vergunde gemeenschappen, die Brugel bijhoudt, geeft de omvang van de beweging aan: van de eerste vergunning op 16 mei 2023 — *Illuminons notre quartier* — tot de recentste, *Sun Is Up 2*, op 17 september 2026 telt men **36 vergunde gemeenschappen**, waaronder *Brupower*, vergund op 17 april 2024. De vergunningen versnellen: een handvol in 2023, een vijftiental in 2025.
 
-Twee infrastructuurelementen verklaren die voorsprong deels. Ten eerste is de vervanging van uw meter door een slimme meter **gratis** voor deelnemers aan een deelverrichting. Ten tweede automatiseert sinds juni 2026 het platform **BEST** — Brussels Energy Sharing Tool, ontwikkeld door de vzw Simply Energy met steun van Bruxelles Environnement — het administratieve beheer en de facturatie van het delen. Daarbij komt een **gratis facilitator “Delen en Energiegemeenschappen”**, bereikbaar voor elke Brusselaar. Nog een wijziging op 1 januari 2026: de termijn om een energiegemeenschap te verlaten is teruggebracht tot **24 uur**, wat het gepercipieerde instaprisico gevoelig verlaagt.
+Twee infrastructuurelementen verklaren die voorsprong deels. Ten eerste is de vervanging van uw meter door een slimme meter **gratis** voor deelnemers aan een deelverrichting. Ten tweede automatiseert sinds juni 2026 het platform **BEST** — Brussels Energy Sharing Tool, ontwikkeld door de vzw Simply Energy met steun van Bruxelles Environnement — het administratieve beheer en de facturatie van het delen. Ook een **gratis facilitator “Delen en Energiegemeenschappen”** begeleidde projecten; die dienst is sinds 3 september 2026 opgeschort. Nog een wijziging op 1 januari 2026: de termijn om een energiegemeenschap te verlaten is teruggebracht tot **24 uur**, wat het gepercipieerde instaprisico gevoelig verlaagt.
 
 ### Wallonië: legaal op papier, in de feiten nagenoeg onbestaande
 
@@ -186,7 +186,7 @@ Wat beweegt: het besluit van 5 februari 2026 wijzigde het kader van 2023, het aa
 
 ## Waar te beginnen, naargelang uw gewest
 
-**Woont u in Brussel.** Neem contact op met de facilitator “Delen en Energiegemeenschappen” van Bruxelles Environnement — de dienst is gratis. Raadpleeg de kaart met lopende projecten op de site van Brugel om te zien of er al een verrichting in uw wijk bestaat, en ga bij Sibelga na of uw slimme meter geplaatst is: de vervanging is gratis voor deelnemers. Woont u in een mede-eigendom met een dak, kijk dan eerst naar perimeter A: het is de voordeligste regeling van het land.
+**Woont u in Brussel.** De facilitator “Delen en Energiegemeenschappen” van Bruxelles Environnement is sinds 3 september 2026 opgeschort: begin bij onze [gids over energiedelen in Brussel](/nl/gidsen/energiedelen-brussel/), die de stappen en de nog bereikbare contacten opsomt. Raadpleeg de kaart met lopende projecten op de site van Brugel om te zien of er al een verrichting in uw wijk bestaat, en ga bij Sibelga na of uw slimme meter geplaatst is: de vervanging is gratis voor deelnemers. Woont u in een mede-eigendom met een dak, kijk dan eerst naar perimeter A: het is de voordeligste regeling van het land.
 
 **Woont u in Wallonië.** Ga eerst na of uw gebouw delen binnen hetzelfde gebouw toelaat — de enige configuratie die het ontbreken van een rechtspersoon combineert met de verlaging van 80 % van de proportionele term. Zo niet, zoek dan een open deelverrichting in de buurt; de facilitator van de SPW kan u de weg wijzen, en het overzicht van gemeenschappen van OptimCE, te raadplegen met een account, toont er een deel van. Wacht niet op peer-to-peer om te handelen: er is geen enkele planning aangekondigd.
 
@@ -201,7 +201,7 @@ Zodra de vorm is gekozen, blijft de meest concrete vraag over: met wie. Omdat de
 1. **Ja, u kunt minder betalen voor elektriciteit zonder van leverancier te veranderen** — maar de besparing geldt alleen voor de energiecomponent van de gedeelde kWh, een fractie van 38,5 % van de factuur.
 2. **“Energiedelen” is geen synoniem van “energiegemeenschap”.** Er bestaan drie vormen, en de twee eenvoudigste — peer-to-peer en hetzelfde gebouw — vereisen geen rechtspersoon.
 3. **De rendabelste configuratie is delen binnen hetzelfde gebouw**: proportionele term geschrapt in Brussel, met 80 % verlaagd in Wallonië.
-4. **Brussel is het enige gewest waar alle drie de vormen werken**: 36 vergunde gemeenschappen op 10 november 2026, aantal deelnemers op één jaar meer dan verdubbeld, gratis slimme meter, platform BEST en een openbare facilitator.
+4. **Brussel is het enige gewest waar alle drie de vormen werken**: 36 vergunde gemeenschappen op 10 november 2026, aantal deelnemers op één jaar meer dan verdubbeld, gratis slimme meter en platform BEST; de openbare facilitator is sinds 3 september 2026 opgeschort.
 5. **In Wallonië is peer-to-peer sinds 2022 wettelijk voorzien maar nog steeds niet operationeel**, bij gebrek aan een uitvoeringsbesluit. Zeven deelverrichtingen geteld door de CWaPE in maart 2025.
 6. **In Vlaanderen is het kader open maar is het netvoordeel nul**, en sommige leveranciers rekenen deelnemers extra kosten aan.
 7. **Een percentage zonder perimeter, gewest en datum is waardeloos** — ook in dit artikel, waarin elk cijfer zijn bron en zijn jaargang draagt.

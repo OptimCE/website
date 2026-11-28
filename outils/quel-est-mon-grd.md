@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 faq:
   - q: "Comment savoir quel est mon GRD ?"
     a: "Entrez votre code postal dans l'outil en haut de cette page : il affiche le gestionnaire de réseau d'électricité et celui du gaz de votre commune. Si le code postal couvre plusieurs communes, ou si le gestionnaire change d'une section de commune à l'autre, l'outil vous demande de préciser. Pour vérifier, regardez votre facture de décompte d'électricité : pour un ménage, elle donne le nom et le numéro de téléphone du gestionnaire de réseau à appeler en cas de panne."
@@ -236,6 +236,9 @@ le cadre wallon ; Bruxelles et la Flandre sont prévues, mais pas encore implém
 ([fonctionnalités]({{ 'features' | ref_url }})). En Wallonie, nos guides expliquent comment
 [rejoindre une communauté d'énergie]({{ 'join-energy-community-wallonia' | ref_url }}) ou
 [en créer une]({{ 'create-energy-community-wallonia' | ref_url }}).
+À Bruxelles, [« Partage d'énergie à Bruxelles : le guide »]({{ 'energy-sharing-brussels' | ref_url }})
+décrit les formes de partage, les démarches auprès de Sibelga et de Brugel, et le coût du réseau sur
+l'électricité partagée.
 
 ## D'où viennent les données ?
 

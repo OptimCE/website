@@ -10,7 +10,7 @@ lang: fr
 ref: internal-price-shared-energy
 pillar: prix-facturation-communaute
 permalink: /guides/prix-electricite-communaute-energie/
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 faq:
   - q: "Qui fixe le prix de l'électricité partagée dans une communauté d'énergie ?"
     a: "En Wallonie et à Bruxelles, les participants eux-mêmes. La CWaPE écrit que « le prix de l'électricité partagée est déterminé librement entre les participants au partage, dans la convention déterminant leurs droits et obligations ». Aucun régulateur belge ne publie de plafond ni de méthode de calcul. En Flandre, la question ne se pose pas de la même façon : le partage au sein d'une communauté d'énergie doit être gratuit."
@@ -69,7 +69,7 @@ L'idée qu'une communauté d'énergie bénéficie de tarifs de réseau réduits 
 | Région | Réduction des tarifs réseau sur les kWh partagés |
 |---|---|
 | **Wallonie** | 80 % sur les termes proportionnels, **uniquement au sein d'un même bâtiment**. Pour une communauté d'énergie : aucune réduction. La CWaPE l'écrit noir sur blanc — « il n'existe pas de réduction tarifaire pour le partage au sein d'une communauté d'énergie ». |
-| **Bruxelles** | Le seul vrai régime préférentiel. Selon la proximité des participants : type A (même bâtiment) → tarifs proportionnels **réduits à 0 €** ; type B (même cabine BT) → **réduits de moitié** ; types C et D → inchangés. Confirmé jusqu'en 2027 au moins par la méthodologie tarifaire 2025-2029 de BRUGEL. |
+| **Bruxelles** | Le seul vrai régime préférentiel. Selon la proximité des participants : type A (même bâtiment) → tarifs proportionnels **réduits à 0 €** ; type B (même cabine BT) → **réduits de moitié** ; types C et D → inchangés, mais le transport tombe à 0 € jusqu'au type C. Tarifs validés pour 2025-2027 par la décision 285bis de BRUGEL ; détail dans [« Partage d'énergie à Bruxelles : le guide »](/guides/partage-energie-bruxelles/). |
 | **Flandre** | Aucune. « Energiedelen … hebben enkel een effect op de energiecomponent van de elektriciteitsfactuur, maar niet op de netkosten, heffingen en taksen » (Fluvius). Le tarif capacitaire, basé sur la pointe mesurée au compteur, n'est pas allégé non plus. |
 
 Ajoutez-y un poste que presque personne n'anticipe : **votre fournisseur peut facturer des frais pour votre participation au partage**. La CWaPE confirme que rien ne l'interdit ([CWaPE](https://www.cwape.be/node/6060)), et les montants relevés vont de zéro à environ 150 € par an et par point de fourniture. Sur une petite quantité d'énergie partagée, ces frais annulent purement et simplement le gain — c'est le principal tueur silencieux de rentabilité d'un projet.
@@ -93,7 +93,7 @@ Le prix est libre, et la convention entre participants doit contenir « la clé 
 
 L'ordonnance bruxelloise ne contient **ni le mot « prix » ni le mot « raisonnable »** dans son chapitre consacré aux communautés d'énergie. Ce qu'elle impose, c'est un encadrement procédural : la convention doit fixer « les règles équitables, transparentes et non discriminatoires de partage », être rédigée « dans un langage clair et compréhensible » et ne pas « créer de discrimination entre participants ». Le niveau du prix, lui, reste entièrement négocié — la convention-type officielle comporte d'ailleurs un champ à compléter : *« Le prix de vente de l'électricité partagée est fixé à ….. centimes€/kWh HTVA »*.
 
-L'aide au chiffrage ne vient pas du régulateur mais de **Bruxelles Environnement**, qui met à disposition un outil de simulation économique et un facilitateur gratuit.
+L'aide au chiffrage ne vient pas du régulateur mais de **Bruxelles Environnement**, qui met à disposition un outil de simulation économique ; son facilitateur gratuit est suspendu depuis le 3 septembre 2026.
 
 ### Flandre : gratuit par définition
 

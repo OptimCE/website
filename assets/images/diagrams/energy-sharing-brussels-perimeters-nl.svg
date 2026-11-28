@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">De minst lokale deelnemer bepaalt het tarief</title><desc id="d">Schema van vier in elkaar passende perimeters die in 2026 het nettarief van gedeelde elektriciteit in Brussel bepalen. In het midden perimeter A, hetzelfde gebouw: 2,80 cent netkosten per gedeelde kilowattuur in volle uren, en een resultaat van plus 29,80 euro per jaar voor 500 gedeelde kilowattuur. Daarrond perimeter B, dezelfde laagspanningscabine: 6,53 cent en plus 11,13 euro. Dan perimeter C, dezelfde Elia-post: 9,39 cent en min 3,18 euro. Aan de buitenkant perimeter D, verschillende Elia-posten: 11,54 cent, net als zonder delen, en min 13,90 euro. Elk resultaat trekt de 13,90 euro per jaar voor de meet- en teleactiviteit af die voor elke deelnemer wordt aangerekend. Een balk herinnert eraan dat de minst lokale deelnemer het type van het hele energiedelen bepaalt. Bedragen zonder btw, laagspanningsaansluiting van ten hoogste 56 kVA, berekeningen van OptimCE op de tarieflijst 2026 van Brugel.</desc>
+<rect width="800" height="560" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="40" y="48" font-size="22" fill="#212529" font-weight="700">De minst lokale deelnemer bepaalt het tarief</text>
+<text x="40" y="74" font-size="15" fill="#495057" font-weight="400">Netkosten van een gedeelde kWh in Brussel in 2026, volle uren, zonder btw</text>
+<rect x="40" y="96" width="480" height="372" rx="12" fill="#ECEFF1" stroke="#DEE2E6"/>
+<text x="60" y="122" font-size="15" fill="#212529" font-weight="700">D — verschillende Elia-posten</text>
+<text x="60" y="142" font-size="13" fill="#212529" font-weight="400">11,54 c€/kWh · 500 kWh/jaar: −13,90 €</text>
+<rect x="60" y="156" width="440" height="296" rx="10" fill="#81C784"/>
+<text x="80" y="182" font-size="15" fill="#0E120E" font-weight="700">C — dezelfde Elia-post</text>
+<text x="80" y="202" font-size="13" fill="#0E120E" font-weight="400">9,39 c€/kWh · 500 kWh/jaar: −3,18 €</text>
+<rect x="80" y="216" width="400" height="220" rx="8" fill="#43A047"/>
+<text x="100" y="242" font-size="15" fill="#0E120E" font-weight="700">B — dezelfde laagspanningscabine</text>
+<text x="100" y="262" font-size="13" fill="#0E120E" font-weight="400">6,53 c€/kWh · 500 kWh/jaar: +11,13 €</text>
+<rect x="100" y="276" width="360" height="144" rx="8" fill="#1B5E20"/>
+<text x="124" y="308" font-size="17" fill="#FFFFFF" font-weight="700">A — hetzelfde gebouw</text>
+<text x="124" y="346" font-size="28" fill="#FFFFFF" font-weight="700">2,80 c€/kWh</text>
+<text x="124" y="378" font-size="15" fill="#FFFFFF" font-weight="600">500 kWh/jaar: +29,80 €</text>
+<rect x="540" y="96" width="230" height="372" rx="12" fill="#FFFFFF" stroke="#DEE2E6"/>
+<text x="560" y="126" font-size="13" fill="#495057" font-weight="700">Zonder delen</text>
+<text x="560" y="152" font-size="20" fill="#212529" font-weight="700">11,54 c€/kWh</text>
+<text x="560" y="188" font-size="13" fill="#495057" font-weight="700">Daarbovenop, overal</text>
+<text x="560" y="214" font-size="20" fill="#212529" font-weight="700">13,90 € per jaar</text>
+<text x="560" y="236" font-size="13" fill="#212529" font-weight="400">en per deelnemer</text>
+<text x="560" y="256" font-size="13" fill="#495057" font-weight="400">(meet- en teleactiviteit)</text>
+<text x="560" y="290" font-size="13" fill="#495057" font-weight="700">Resultaat voor 500 kWh</text>
+<text x="560" y="316" font-size="13" fill="#212529" font-weight="400">besparing − 13,90 €</text>
+<text x="560" y="350" font-size="13" fill="#495057" font-weight="700">Rendabel vanaf</text>
+<text x="560" y="376" font-size="13" fill="#212529" font-weight="400">A 159 · B 278 · C 648 kWh</text>
+<text x="560" y="396" font-size="13" fill="#212529" font-weight="400">D: nooit</text>
+<rect x="40" y="484" width="730" height="40" rx="8" fill="#e8f5e9"/>
+<text x="60" y="509" font-size="14" fill="#1b5e20" font-weight="600">Eén verder gelegen deelnemer zet het hele energiedelen in het volgende type (A &lt; B &lt; C &lt; D).</text>
+<text x="40" y="548" font-size="11" fill="#495057" font-weight="400">Bron: tarieflijst “Energie delen” 2026 van Brugel, laagspanning ≤ 56 kVA; berekeningen van OptimCE.</text>
+</g>
+</svg>

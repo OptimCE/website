@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 faq:
   - q: "Hoe weet ik wie mijn netbeheerder is?"
     a: "Vul uw postcode in de tool bovenaan deze pagina in: die toont de netbeheerder voor elektriciteit en die voor aardgas in uw gemeente. Als de postcode meerdere gemeenten omvat, of als de netbeheerder per deelgemeente verschilt, vraagt de tool u om dat te verduidelijken. Ter controle kijkt u op uw afrekeningsfactuur voor elektriciteit: voor een gezin vermeldt die de naam en het telefoonnummer van de netbeheerder die u belt bij een storing."
@@ -230,6 +230,8 @@ vandaag het Waalse kader; Brussel en Vlaanderen zijn gepland, maar nog niet geï
 ([functies]({{ 'features' | ref_url }})). Voor Wallonië leggen onze gidsen uit hoe u
 [toetreedt tot een energiegemeenschap]({{ 'join-energy-community-wallonia' | ref_url }}) of
 [er zelf een opricht]({{ 'create-energy-community-wallonia' | ref_url }}).
+Voor Brussel beschrijft [“Energiedelen in Brussel: de gids”]({{ 'energy-sharing-brussels' | ref_url }})
+de vormen van energiedelen, de stappen bij Sibelga en Brugel en de netkosten op gedeelde elektriciteit.
 
 ## Waar komen de gegevens vandaan?
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Baisser sa facture sans changer de fournisseur"
 date: 2026-08-05 04:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "Tous les guides d'économies finissent par la même phrase : comparez, puis changez de fournisseur. Il existe pourtant un mécanisme qui fait baisser la facture sans résilier quoi que ce soit — le partage d'énergie. La question n'est pas de savoir s'il est légal : il l'est dans les trois régions. Elle est de savoir s'il est accessible chez vous, et la réponse tient dans deux chiffres : 36 communautés autorisées à Bruxelles, 13 notifiées en Wallonie, dont six seulement partagent, en novembre 2026."
 description: "Le partage d'énergie fait baisser la facture sans résilier son contrat. Ce qu'il rapporte vraiment, et dans quelle région il est réellement accessible."
@@ -107,7 +107,7 @@ Les chiffres d'adoption viennent de deux compteurs distincts, qu'il faut se gard
 
 La liste des communautés autorisées, tenue à jour par Brugel, donne la mesure du mouvement : de la première autorisation le 16 mai 2023 — *Illuminons notre quartier* — à la plus récente, *Sun Is Up 2*, le 17 septembre 2026, on compte **36 communautés autorisées**, dont *Brupower*, autorisée le 17 avril 2024. Les autorisations s'accélèrent : une poignée en 2023, une quinzaine en 2025.
 
-Deux éléments d'infrastructure expliquent en partie cette avance. D'abord, le remplacement du compteur par un compteur intelligent est **gratuit** pour les participants à un partage. Ensuite, depuis juin 2026, la plateforme **BEST** — Brussels Energy Sharing Tool, développée par l'ASBL Simply Energy avec le soutien de Bruxelles Environnement — automatise la gestion administrative et la facturation du partage. S'y ajoute un **facilitateur « Partage et Communautés d'Énergie » gratuit**, joignable par tout Bruxellois. Autre changement au 1<sup>er</sup> janvier 2026 : le délai pour quitter une communauté d'énergie est ramené à **24 heures**, ce qui réduit sensiblement le risque perçu à l'entrée.
+Deux éléments d'infrastructure expliquent en partie cette avance. D'abord, le remplacement du compteur par un compteur intelligent est **gratuit** pour les participants à un partage. Ensuite, depuis juin 2026, la plateforme **BEST** — Brussels Energy Sharing Tool, développée par l'ASBL Simply Energy avec le soutien de Bruxelles Environnement — automatise la gestion administrative et la facturation du partage. Un **facilitateur « Partage et Communautés d'Énergie »** gratuit a aussi accompagné les projets ; il est suspendu depuis le 3 septembre 2026. Autre changement au 1<sup>er</sup> janvier 2026 : le délai pour quitter une communauté d'énergie est ramené à **24 heures**, ce qui réduit sensiblement le risque perçu à l'entrée.
 
 ### Wallonie : légale sur le papier, presque inexistante dans les faits
 
@@ -186,7 +186,7 @@ Ce qui bouge : l'arrêté du 5 février 2026 a modifié le cadre de 2023, le nom
 
 ## Par où commencer, selon votre région
 
-**Si vous habitez Bruxelles.** Contactez le facilitateur « Partage et Communautés d'Énergie » de Bruxelles Environnement — le service est gratuit. Consultez la carte des projets en cours sur le site de Brugel pour voir si une opération existe déjà dans votre quartier, et vérifiez auprès de Sibelga que votre compteur intelligent est en place : son remplacement est gratuit pour les participants. Si vous êtes en copropriété avec une toiture, regardez le périmètre A avant tout le reste : c'est le régime le plus avantageux du pays.
+**Si vous habitez Bruxelles.** Le facilitateur « Partage et Communautés d'Énergie » de Bruxelles Environnement est suspendu depuis le 3 septembre 2026 : partez de notre [guide du partage d'énergie à Bruxelles](/guides/partage-energie-bruxelles/), qui recense les démarches et les contacts encore ouverts. Consultez la carte des projets en cours sur le site de Brugel pour voir si une opération existe déjà dans votre quartier, et vérifiez auprès de Sibelga que votre compteur intelligent est en place : son remplacement est gratuit pour les participants. Si vous êtes en copropriété avec une toiture, regardez le périmètre A avant tout le reste : c'est le régime le plus avantageux du pays.
 
 **Si vous habitez la Wallonie.** Vérifiez d'abord si votre immeuble permet un partage au sein d'un même bâtiment — c'est la seule configuration qui combine absence de personne morale et réduction de 80 % du terme proportionnel. À défaut, cherchez une opération de partage ouverte à proximité ; le facilitateur du SPW peut vous orienter, et l'annuaire des communautés d'OptimCE, consultable avec un compte, en montre une partie. N'attendez pas le pair-à-pair pour agir : aucun calendrier n'est annoncé.
 
@@ -201,7 +201,7 @@ Une fois la forme choisie, reste la question la plus concrète : avec qui. Parce
 1. **Oui, on peut payer son électricité moins cher sans changer de fournisseur** — mais l'économie ne porte que sur la composante énergie des kWh partagés, soit une fraction de 38,5 % de la facture.
 2. **« Partage d'énergie » n'est pas synonyme de « communauté d'énergie ».** Il existe trois formes, et les deux plus simples — le pair-à-pair et le même bâtiment — n'exigent aucune personne morale.
 3. **La configuration la plus rentable est le partage au sein d'un même bâtiment** : terme proportionnel supprimé à Bruxelles, réduit de 80 % en Wallonie.
-4. **Bruxelles est la seule région où les trois formes fonctionnent** : 36 communautés autorisées au 10 novembre 2026, participants plus que doublés en un an, compteur intelligent gratuit, plateforme BEST et facilitateur public.
+4. **Bruxelles est la seule région où les trois formes fonctionnent** : 36 communautés autorisées au 10 novembre 2026, participants plus que doublés en un an, compteur intelligent gratuit et plateforme BEST ; le facilitateur public est suspendu depuis le 3 septembre 2026.
 5. **En Wallonie, le pair-à-pair est légalement prévu depuis 2022 mais toujours inopérant** faute d'arrêté d'exécution. Sept opérations de partage recensées par la CWaPE en mars 2025.
 6. **En Flandre, le cadre est ouvert mais l'avantage réseau est nul**, et certains fournisseurs facturent des frais aux participants.
 7. **Un pourcentage sans son périmètre, sa région et sa date ne vaut rien** — y compris dans cet article, où chaque chiffre porte sa source et son millésime.

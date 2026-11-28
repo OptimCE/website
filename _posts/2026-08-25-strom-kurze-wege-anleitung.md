@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: de
 ref: local-electricity-short-circuit
 pillar: facture-electricite
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /de/ratgeber/strom-kurze-wege-anleitung/
 faq:
   - q: "Kann ich in Wallonien den Strom meines Nachbarn gegenüber kaufen?"
@@ -269,7 +269,7 @@ Zurück zum Ausgangsparadox. 3 478 Höfe auf kurzem Weg bei Lebensmitteln, 13 En
 
 Die CWaPE sagt nichts anderes. In ihrer im Frühjahr 2025 abgegebenen Stellungnahme, als die Region erst vier Teilungsvorgänge innerhalb eines Gebäudes und drei in Gemeinschaften zählte, stellte die Regulierungsbehörde fest, dass „diese neuen Vorrichtungen nicht den erhofften Erfolg finden“ und dass die Zugänglichkeitsziele der Richtlinie „nicht erreicht werden“. Die von ihr aufgezählten Hindernisse sind eher verwaltungstechnisch als technisch: Schwerfälligkeit der Verfahren, Komplexität des Rechtsrahmens, restriktiver Status der Erzeugungsanlagen, ungeeignete Marktprozesse. Zu ihren Empfehlungen zählen die Fertigstellung des Peer-to-Peer-Rahmens, die Verwaltungsvereinfachung und die Benennung eines eigenen Facilitators.
 
-Der regionale Kontrast bestätigt die Diagnose. In Brüssel, wo das Teilen von öffentlicher Begleitung, automatisiertem Datenaustausch und günstigerer Tarifbehandlung profitiert, hatte Brugel bis Mitte 2026 34 Energiegemeinschaften genehmigt (36 am 10. November 2026), mit rund **1 417 Teilnehmenden** — gegenüber **126** in Wallonien, auf einem dreimal bevölkerungsreicheren Gebiet.
+Der regionale Kontrast bestätigt die Diagnose. In Brüssel, wo das Teilen von automatisiertem Datenaustausch und günstigerer Tarifbehandlung profitiert und lange von öffentlicher Begleitung profitierte (seit dem 3. September 2026 ausgesetzt), hatte Brugel bis Mitte 2026 34 Energiegemeinschaften genehmigt (36 am 10. November 2026), mit rund **1 417 Teilnehmenden** — gegenüber **126** in Wallonien, auf einem dreimal bevölkerungsreicheren Gebiet.
 
 Es ist also weder mangelnde Bereitschaft noch ein Problem lokaler Kultur. Wallonien hat mit seinen Höfen bewiesen, dass es kurze Wege im großen Maßstab beherrscht. **Was ihm noch fehlt, ist der Rahmen, der einen kurzen Weg beim Strom so einfach macht wie eine Einkaufsgruppe.**
 

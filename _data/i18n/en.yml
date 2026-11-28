@@ -264,6 +264,7 @@ grd_tool:
       tariffs: "Distribution tariffs on the Brugel website (in French and Dutch)"
       tariffs_url: "https://brugel.brussels/themes/tarifs-de-distribution-12"
       sharing: "Brugel explains energy sharing in Brussels on a dedicated website. OptimCE currently covers the Walloon framework: Brussels is planned, but not yet implemented."
+      guide: "Energy sharing in Brussels: forms, steps, network cost"
       sharing_link: "Energy sharing, on the Brugel website (in French and Dutch)"
       sharing_url: "https://energysharing.brugel.brussels/"
     VLA:

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">Der am wenigsten lokale Teilnehmer bestimmt den Tarif</title><desc id="d">Schema von vier ineinanderliegenden Perimetern, die 2026 den Netztarif für geteilten Strom in Brüssel bestimmen. In der Mitte der Perimeter A, selbes Gebäude: 2,80 Cent Netzkosten je geteilte Kilowattstunde in Hochlastzeiten und eine Bilanz von plus 29,80 Euro im Jahr für 500 geteilte Kilowattstunden. Darum herum der Perimeter B, selbe Niederspannungskabine: 6,53 Cent und plus 11,13 Euro. Dann der Perimeter C, selbes Elia-Umspannwerk: 9,39 Cent und minus 3,18 Euro. Ganz außen der Perimeter D, verschiedene Elia-Umspannwerke: 11,54 Cent, wie ohne Teilung, und minus 13,90 Euro. Jede Bilanz zieht den Zählterm von 13,90 Euro im Jahr ab, der für jeden Teilnehmer berechnet wird. Ein Banner erinnert daran, dass der am wenigsten lokale Teilnehmer den Typ der gesamten Teilung bestimmt. Beträge ohne MwSt., Niederspannungsanschluss von höchstens 56 kVA, Berechnungen von OptimCE auf Grundlage der Tarifliste 2026 von Brugel.</desc>
+<rect width="800" height="560" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="40" y="48" font-size="22" fill="#212529" font-weight="700">Der am wenigsten lokale Teilnehmer bestimmt den Tarif</text>
+<text x="40" y="74" font-size="15" fill="#495057" font-weight="400">Netzkosten einer geteilten kWh in Brüssel 2026, Hochlastzeiten, ohne MwSt.</text>
+<rect x="40" y="96" width="480" height="372" rx="12" fill="#ECEFF1" stroke="#DEE2E6"/>
+<text x="60" y="122" font-size="15" fill="#212529" font-weight="700">D — verschiedene Elia-Umspannwerke</text>
+<text x="60" y="142" font-size="13" fill="#212529" font-weight="400">11,54 c€/kWh · 500 kWh/Jahr: −13,90 €</text>
+<rect x="60" y="156" width="440" height="296" rx="10" fill="#81C784"/>
+<text x="80" y="182" font-size="15" fill="#0E120E" font-weight="700">C — dasselbe Elia-Umspannwerk</text>
+<text x="80" y="202" font-size="13" fill="#0E120E" font-weight="400">9,39 c€/kWh · 500 kWh/Jahr: −3,18 €</text>
+<rect x="80" y="216" width="400" height="220" rx="8" fill="#43A047"/>
+<text x="100" y="242" font-size="15" fill="#0E120E" font-weight="700">B — dieselbe Niederspannungskabine</text>
+<text x="100" y="262" font-size="13" fill="#0E120E" font-weight="400">6,53 c€/kWh · 500 kWh/Jahr: +11,13 €</text>
+<rect x="100" y="276" width="360" height="144" rx="8" fill="#1B5E20"/>
+<text x="124" y="308" font-size="17" fill="#FFFFFF" font-weight="700">A — dasselbe Gebäude</text>
+<text x="124" y="346" font-size="28" fill="#FFFFFF" font-weight="700">2,80 c€/kWh</text>
+<text x="124" y="378" font-size="15" fill="#FFFFFF" font-weight="600">500 kWh/Jahr: +29,80 €</text>
+<rect x="540" y="96" width="230" height="372" rx="12" fill="#FFFFFF" stroke="#DEE2E6"/>
+<text x="560" y="126" font-size="13" fill="#495057" font-weight="700">Ohne Teilen</text>
+<text x="560" y="152" font-size="20" fill="#212529" font-weight="700">11,54 c€/kWh</text>
+<text x="560" y="188" font-size="13" fill="#495057" font-weight="700">Zusätzlich, überall</text>
+<text x="560" y="214" font-size="20" fill="#212529" font-weight="700">13,90 € pro Jahr</text>
+<text x="560" y="236" font-size="13" fill="#212529" font-weight="400">und Teilnehmer</text>
+<text x="560" y="256" font-size="13" fill="#495057" font-weight="400">(Mess- und Zählterm)</text>
+<text x="560" y="290" font-size="13" fill="#495057" font-weight="700">Bilanz für 500 kWh</text>
+<text x="560" y="316" font-size="13" fill="#212529" font-weight="400">Ersparnis − 13,90 €</text>
+<text x="560" y="350" font-size="13" fill="#495057" font-weight="700">Lohnt sich ab</text>
+<text x="560" y="376" font-size="13" fill="#212529" font-weight="400">A 159 · B 278 · C 648 kWh</text>
+<text x="560" y="396" font-size="13" fill="#212529" font-weight="400">D: nie</text>
+<rect x="40" y="484" width="730" height="40" rx="8" fill="#e8f5e9"/>
+<text x="60" y="509" font-size="14" fill="#1b5e20" font-weight="600">Ein einziger weiter entfernter Teilnehmer stuft das ganze Teilen herab (A &lt; B &lt; C &lt; D).</text>
+<text x="40" y="548" font-size="11" fill="#495057" font-weight="400">Quelle: Brugel-Tarifliste „Partages d'énergie“ 2026, Niederspannung ≤ 56 kVA; Berechnungen von OptimCE.</text>
+</g>
+</svg>

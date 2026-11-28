@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: en
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /en/guides/energy-communities-belgium/
 ---
 
@@ -57,15 +57,15 @@ The **CEC** (*Communauté d'Énergie Citoyenne*) comes from Directive 2019/944 a
 
 ### CEL — Local Energy Community
 
-Specific to the **Brussels-Capital Region**, the **CEL** (*Communauté d'Énergie Locale*) is overseen by BRUGEL and operated technically by Sibelga. It targets **multi-building neighbourhood-scale** configurations and accepts both renewable and cogeneration sources. It can also extend into ancillary activities: storage, EV charging, flexibility services.
+Specific to the **Brussels-Capital Region**, the **CEL** (*Communauté d'Énergie Locale*) is overseen by BRUGEL and operated technically by Sibelga. It targets **multi-building neighbourhood-scale** configurations. It shares only renewable electricity and is limited to producing, consuming, storing and sharing within the community (Article 28septies of the Brussels electricity ordinance). Its distinctive feature: the installations may belong to the community or its members, or be used under a right of use, which allows a third-party investor.
 
 ### Quick comparison
 
 | Criterion | CER | CEC | CEL |
 |---|---|---|---|
 | Legal basis (EU) | 2018/2001 | 2019/944 | 2019/944 + Brussels framework |
-| Energy sources | Renewable only | All | All |
-| Energy shared | Electricity + heat | Electricity | Electricity (+ services) |
+| Energy sources | Renewable only | All | Renewable only |
+| Energy shared | Electricity + heat | Electricity | Electricity |
 | Geographic perimeter | Limited (proximity) | None | Neighbourhood, multi-building |
 | Regions | Wallonia, Brussels, Flanders | Wallonia, Brussels, Flanders | Brussels only |
 
@@ -138,9 +138,13 @@ Through the **smart meters** rolled out by the DSOs, which transmit data every *
 >
 > Choosing between CER and CEC, framing the project, notifying the CWaPE, receiving the acknowledgement, and launching the sharing with the DSO.
 
-> **Coming soon — Brussels and Flanders**
+> **[Energy sharing in Brussels: the guide](/en/guides/energy-sharing-brussels/)**
 >
-> The procedures on the **BRUGEL / Sibelga** (Brussels) and **Vlaamse Nutsregulator / Fluvius** (Flanders) sides will be covered in dedicated guides. Stay tuned.
+> The three forms of sharing in Brussels, the steps with Brugel and Sibelga, the network cost by perimeter and the differences with Wallonia.
+
+> **Coming soon — Flanders**
+>
+> The procedures on the **Vlaamse Nutsregulator / Fluvius** side will be covered in a dedicated guide. Stay tuned.
 
 ## Want to join an energy community?
 
@@ -150,9 +154,13 @@ Through the **smart meters** rolled out by the DSOs, which transmit data every *
 >
 > Who can join, where to find an open operation (OptimCE directory, SPW facilitator, Énergie commune), step-by-step enrolment and points to check before you sign.
 
-> **Coming soon — Brussels and Flanders**
+> **[Energy sharing in Brussels: the guide](/en/guides/energy-sharing-brussels/)**
 >
-> Joining procedures in **Brussels** (BRUGEL / Sibelga) and **Flanders** (Vlaamse Nutsregulator / Fluvius) will be covered in dedicated guides. Stay tuned.
+> The three forms of sharing in Brussels, the steps with Brugel and Sibelga, the network cost by perimeter and the differences with Wallonia.
+
+> **Coming soon — Flanders**
+>
+> Joining procedures in **Flanders** (Vlaamse Nutsregulator / Fluvius) will be covered in a dedicated guide. Stay tuned.
 
 ## Sources
 

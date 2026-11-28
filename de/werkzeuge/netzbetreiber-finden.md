@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 faq:
   - q: "Welcher Netzbetreiber ist für mich zuständig?"
     a: "Geben Sie Ihre Postleitzahl in das Werkzeug oben auf dieser Seite ein: Es zeigt den Strom- und den Gasnetzbetreiber Ihrer Gemeinde an. Umfasst die Postleitzahl mehrere Gemeinden oder wechselt der Netzbetreiber von einem Ortsteil zum anderen, fragt das Werkzeug nach. Zur Kontrolle sehen Sie auf Ihrer Jahresabrechnung für Strom nach: Bei einem Haushalt nennt sie den Namen und die Telefonnummer des Netzbetreibers, den Sie bei einer Störung anrufen."
@@ -242,6 +242,8 @@ den wallonischen Rahmen ab; Brüssel und Flandern sind geplant, aber noch nicht 
 ([Funktionen]({{ 'features' | ref_url }})). Für die Wallonie erklären unsere Ratgeber, wie Sie
 [einer Energiegemeinschaft beitreten]({{ 'join-energy-community-wallonia' | ref_url }}) oder
 [eine gründen]({{ 'create-energy-community-wallonia' | ref_url }}).
+Für Brüssel beschreibt [„Energie teilen in Brüssel: der Ratgeber“]({{ 'energy-sharing-brussels' | ref_url }})
+die Formen des Teilens, die Schritte bei Sibelga und Brugel und die Netzkosten auf geteilten Strom.
 
 ## Woher stammen die Daten?
 

@@ -10,7 +10,7 @@ lang: fr
 ref: local-electricity-short-circuit
 pillar: facture-electricite
 permalink: /guides/electricite-circuit-court-mode-emploi/
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 faq:
   - q: "Puis-je acheter l'électricité de mon voisin d'en face en Wallonie ?"
     a: "Non, pas en août 2026. Cette forme d'échange s'appelle le pair-à-pair et c'est la plus simple des quatre : deux compteurs, un prix convenu, rien d'autre. Elle est prévue par le décret wallon du 5 mai 2022, mais elle reste inopérante faute d'arrêté d'exécution. ORES l'écrit sans détour sur sa page dédiée : il n'est pas encore possible actuellement de partager son énergie en pair à pair, et le cadre législatif n'est pas encore finalisé. Ce qu'un Wallon peut faire aujourd'hui, c'est partager au sein d'un même bâtiment, ou rejoindre une communauté d'énergie constituée en personne morale et autorisée par la CWaPE. En pratique, le mot quartier désigne donc soit votre immeuble, soit une association que quelqu'un a créée, pas la maison d'en face."
@@ -269,7 +269,7 @@ Revenons au paradoxe de départ. 3 478 fermes en circuit court alimentaire, 13 c
 
 La CWaPE ne dit pas autre chose. Dans son avis rendu au printemps 2025, alors que la Région ne comptait encore que quatre opérations de partage intra-bâtiment et trois en communauté, le régulateur constatait que « ces nouveaux dispositifs ne rencontrent pas le succès escompté » et que les objectifs d'accessibilité de la directive « ne sont pas atteints ». Les obstacles qu'il énumérait sont administratifs avant d'être techniques : lourdeur des procédures, complexité du cadre juridique, statut restrictif des installations de production, processus de marché inadaptés. Parmi ses recommandations figurent la finalisation du cadre pair-à-pair, la simplification administrative et la désignation d'un facilitateur dédié.
 
-Le contraste régional confirme le diagnostic. À Bruxelles, où le partage bénéficie d'une facilitation publique, d'une automatisation des échanges de données et d'un traitement tarifaire plus favorable, Brugel avait autorisé 34 communautés d'énergie à la mi-2026 (36 au 10 novembre 2026), pour environ **1 417 participants** — contre **126** en Wallonie, sur un territoire trois fois plus peuplé.
+Le contraste régional confirme le diagnostic. À Bruxelles, où le partage bénéficie d'une automatisation des échanges de données et d'un traitement tarifaire plus favorable, et a longtemps bénéficié d'un facilitateur public, suspendu depuis le 3 septembre 2026, Brugel avait autorisé 34 communautés d'énergie à la mi-2026 (36 au 10 novembre 2026), pour environ **1 417 participants** — contre **126** en Wallonie, sur un territoire trois fois plus peuplé.
 
 Ce n'est donc ni un déficit d'appétence ni un problème de culture locale. La Wallonie a démontré, avec ses fermes, qu'elle savait faire du circuit court à grande échelle. **Ce qu'elle n'a pas encore, c'est le cadre qui rend le circuit court énergétique aussi simple à monter qu'un groupement d'achat.**
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Energie teilen im Mehrparteienhaus"
 date: 2026-08-27 06:00:00 +0200
-last_modified_at: 2026-10-11 10:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric, OptimCE"
 excerpt: "616 135 Wohnungen in Brüssel und Wallonien liegen in einem Mehrparteienhaus. Im Februar 2025 zählte die CWaPE vier Teilungsaktivitäten innerhalb desselben Gebäudes in Wallonien. Vier. Am Energierecht liegt es nicht: Es verlangt eine Vereinbarung und ein Formular, ohne Rechtsperson und ohne Genehmigung. Entschieden wird in Wahrheit durch drei Artikel aus Buch 3 des Zivilgesetzbuches — wer die Module besitzen darf, mit welcher Mehrheit, und wie lange der Verwalter unterschreiben darf."
 description: "Drei Artikel des Zivilgesetzbuchs entscheiden, ob Ihr Gebäude Strom teilen kann: Eigentum an den Modulen, Mehrheit in der Versammlung, Mandat des Verwalters."
@@ -302,7 +302,7 @@ Projekte, die scheitern, irren fast nie in der Technik. Sie irren in der Reihenf
 |---|---|---|
 | **T‑12 Monate** | Ein Miteigentümer oder der Beirat meldet den Punkt dem Verwalter | Schriftliche Vorschläge müssen mindestens drei Wochen vor dem satzungsmäßigen Versammlungszeitraum eingehen |
 | **T‑11** | Elektrischen Perimeter und Verbrauchshistorie beim Netzbetreiber anfordern | Ohne Lastgänge ist jede Kalkulation eine Meinung |
-| **T‑10** | Den kostenlosen regionalen Facilitator einschalten | Er liefert Werkzeuge zur Wirtschaftlichkeitsanalyse sowie Vereinbarungs- und Rechnungsmuster |
+| **T‑10** | Die Muster des regionalen Facilitators nutzen (Dienst seit dem 3. September 2026 ausgesetzt) | Seine Vereinbarungs- und Satzungsmuster bleiben online |
 | **T‑9** | **Die Eigentumskonstruktion wählen** | Diese Wahl allein bestimmt die zu erreichende Mehrheit: 2/3 oder 4/5 |
 | **T‑8 bis T‑5** | Angebote, Finanzierungsplan, Simulation von Schlüssel und absorbierbarer Menge | Eine Versammlung stimmt über eine Zahl ab, nicht über eine Absicht |
 | **T‑4** | Einladung, mindestens fünfzehn Tage vor der Versammlung | Das Scheitern am Quorum und die zweite Versammlung nach fünfzehn Tagen einplanen |

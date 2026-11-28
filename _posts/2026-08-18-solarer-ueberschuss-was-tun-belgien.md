@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: de
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /de/ratgeber/solarer-ueberschuss-was-tun-belgien/
 faq:
   - q: "Welche Option bringt je investiertem Euro am meisten für einen Solarüberschuss?"
@@ -200,7 +200,7 @@ Die Verfügbarkeit hängt wiederum vollständig von Ihrer Region ab.
 |---|---|---|
 | **Wallonien** | dasselbe Gebäude oder Energiegemeinschaft (CER/CEC) — **Person zu Person bleibt unwirksam** | kommunizierender Zähler, Verzicht auf die Kompensation, 80 % Nachlass auf den proportionalen Term im selben Gebäude |
 | **Flandern** | **Verkauf von Person zu Person seit 2022**, Teilen im Gebäude, Gemeinschaft, Teilen mit sich selbst | digitaler Zähler, Messregime auf Viertelstundenbasis, beide Punkte in der Flämischen Region, mögliche Jahrespauschale des Lieferanten je Zugangspunkt |
-| **Brüssel** | Teilen im Gebäude, zwischen Gebäuden, Energiegemeinschaft | Anmeldung bei Sibelga für jede Teilung, Genehmigung von Brugel nur für Gemeinschaften, Nähetarife der Typen A bis D, Austrittsfrist seit dem 1. Januar 2026 auf 24 Stunden verkürzt |
+| **Brüssel** | Teilen im Gebäude, zwischen Gebäuden, Energiegemeinschaft | Anmeldung bei Sibelga für jede Teilung, Genehmigung von Brugel nur für Gemeinschaften, Nähetarife der Typen A bis D, Austritt aus einer Gemeinschaft seit dem 1. Januar 2026 binnen 24 Stunden (drei Wochen Kündigungsfrist im selben Gebäude) |
 
 In allen drei Regionen gilt eine Regel unverändert: **Netzkosten, Abgaben und Mehrwertsteuer bleiben geschuldet** auf geteilte Kilowattstunden, denn sie sind sehr wohl über das öffentliche Netz gelaufen. Das Teilen ersetzt die Energiekomponente, mehr nicht. Die einzige wallonische Tarifausnahme ist das Teilen innerhalb desselben Gebäudes, das im ORES-Tarif 2026 einen Nachlass von 80 % auf den proportionalen Term genießt.
 
@@ -308,7 +308,7 @@ Das hängt vollständig von Ihrer Region ab, und darin liegt die wichtigste belg
 - [Vlaamse Nutsregulator — Capaciteitstarief](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/capaciteitstarief) — Berechnung auf den Durchschnitt der letzten zwölf monatlichen Viertelstundenspitzen, Untergrenze von 2,5 kW und durchschnittliche Kosten von rund 53,39 € je kW und Jahr ohne Mehrwertsteuer für 2026.
 - [Vlaamse Nutsregulator — Energie teilen und Energie verkaufen](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/energieprijzen-en-facturen/energiedelen-en-energie-verkopen) — die in Flandern zugelassenen Formen des Teilens und Verkaufens, Pflicht zum digitalen Zähler und zum Messregime auf Viertelstundenbasis, Beschränkung auf die Flämische Region.
 - [Fluvius — Was bringt das Energieteilen?](https://www.fluvius.be/nl/groene-energie/energiedelen/wat-brengt-het-op) — Teilen und Verkauf von Person zu Person wirken nur auf die Energiekomponente; Netzkosten, Abgaben und Steuern bleiben geschuldet, und manche Lieferanten verlangen eine Jahrespauschale je Zugangspunkt.
-- [Brugel — Energy Sharing, häufige Fragen](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — Anmeldung jeder Teilung bei Sibelga, Brugel-Genehmigung nur für Energiegemeinschaften, Nähetypen A bis D und Verkürzung der Austrittsfrist auf 24 Stunden zum 1. Januar 2026.
+- [Brugel — Energy Sharing, häufige Fragen](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — Anmeldung jeder Teilung bei Sibelga, Brugel-Genehmigung nur für Energiegemeinschaften, Nähetypen A bis D und Austritt aus einer Gemeinschaft binnen 24 Stunden ab dem 1. Januar 2026, drei Wochen Kündigungsfrist für die anderen Formen.
 - [Brüssel Umwelt — Photovoltaikmodule: neue Maßnahmen 2026 für die Grünstromzertifikate](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — Zuteilungskoeffizienten für seit dem 1. April 2026 in Betrieb genommene Anlagen und Pflicht zum RESCert-PV-Zertifikat seit dem 1. Januar 2026.
 - [CWaPE — Energie teilen](https://www.cwape.be/node/5618) — Definition des Teilens, Regel derselben Viertelstunde, freie Wahl des Aufteilungsschlüssels und Genehmigungsrolle der CWaPE.
 - [SPW Énergie — Energiegemeinschaften und Energieteilen innerhalb desselben Gebäudes](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — in Wallonien anerkannte Formen des Teilens, Pflicht zu einem fernausgelesenen Doppelflusszähler auf Viertelstundenbasis und Fortbestand von Netzkosten und Abgaben auf geteilten Strom.

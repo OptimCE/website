@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: nl
 ref: local-electricity-short-circuit
 pillar: facture-electricite
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /nl/gidsen/elektriciteit-korte-keten-handleiding/
 faq:
   - q: "Kan ik in Wallonië de stroom van mijn overbuur kopen?"
@@ -269,7 +269,7 @@ Terug naar de aanvankelijke paradox. 3 478 boerderijen in de korte keten voor vo
 
 De CWaPE zegt niets anders. In haar advies van het voorjaar 2025, toen het Gewest nog maar vier operaties van delen binnen een gebouw en drie in gemeenschappen telde, stelde de regulator vast dat “deze nieuwe regelingen niet het verhoopte succes kennen” en dat de toegankelijkheidsdoelstellingen van de richtlijn “niet worden bereikt”. De hindernissen die zij opsomde, zijn eerder administratief dan technisch: zwaarte van de procedures, complexiteit van het juridische kader, restrictief statuut van de productie-installaties, ongeschikte marktprocessen. Tot haar aanbevelingen behoren de afronding van het peer-to-peerkader, de administratieve vereenvoudiging en de aanstelling van een specifieke facilitator.
 
-Het regionale contrast bevestigt de diagnose. In Brussel, waar het delen geniet van publieke begeleiding, geautomatiseerde gegevensuitwisseling en een gunstiger tariefbehandeling, had Brugel medio 2026 34 energiegemeenschappen vergund (36 op 10 november 2026), met ongeveer **1 417 deelnemers** — tegenover **126** in Wallonië, op een grondgebied met drie keer meer inwoners.
+Het regionale contrast bevestigt de diagnose. In Brussel, waar het delen geniet van geautomatiseerde gegevensuitwisseling en een gunstiger tariefbehandeling, en lang publieke begeleiding kreeg (sinds 3 september 2026 opgeschort), had Brugel medio 2026 34 energiegemeenschappen vergund (36 op 10 november 2026), met ongeveer **1 417 deelnemers** — tegenover **126** in Wallonië, op een grondgebied met drie keer meer inwoners.
 
 Het gaat dus noch om een gebrek aan bereidheid, noch om een probleem van lokale cultuur. Wallonië heeft met zijn boerderijen aangetoond dat het korte ketens op grote schaal aankan. **Wat het nog niet heeft, is het kader dat een korte keten voor stroom even eenvoudig maakt om op te zetten als een aankoopgroep.**
 

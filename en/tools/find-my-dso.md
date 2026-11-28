@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 faq:
   - q: "How do I find out who my distribution network operator is?"
     a: "Enter your postcode in the tool at the top of this page: it shows your municipality's distribution system operator (DSO) for electricity and the one for gas. If the postcode covers several municipalities, or if the operator changes from one section of the municipality to another, the tool asks you to specify. To check, look at your annual electricity statement: for a household, it gives the name and phone number of the network operator to call in the event of a power cut."
@@ -234,6 +234,9 @@ Walloon framework; Brussels and Flanders are planned, but not yet implemented
 ([features]({{ 'features' | ref_url }})). In Wallonia, our guides explain how to
 [join an energy community]({{ 'join-energy-community-wallonia' | ref_url }}) or
 [create one]({{ 'create-energy-community-wallonia' | ref_url }}).
+In Brussels, [“Energy sharing in Brussels: the guide”]({{ 'energy-sharing-brussels' | ref_url }})
+covers the forms of sharing, the steps with Sibelga and Brugel, and the network cost on shared
+electricity.
 
 ## Where do the data come from?
 

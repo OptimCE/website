@@ -10,7 +10,7 @@ lang: fr
 ref: energy-communities-belgium
 pillar: communautes-energie
 permalink: /guides/communautes-energie-belgique/
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 ---
 
 Les communautés d'énergie sont au cœur de la transition énergétique en Belgique. Encadrées par l'Union européenne et déclinées par chaque région — Wallonie, Bruxelles, Flandre — elles permettent à des citoyens, des entreprises et des autorités locales de produire, partager et consommer leur propre énergie. Cet article passe en revue les trois formes officielles (CER, CEC, CEL), explique comment fonctionne le partage d'énergie, présente les acteurs clés et résume les bénéfices financiers et écologiques.
@@ -57,15 +57,15 @@ La **CEC** découle de la directive 2019/944 et offre un cadre plus souple :
 
 ### CEL — Communauté d'Énergie Locale
 
-Spécifique à la **Région de Bruxelles-Capitale**, la **CEL** est encadrée par BRUGEL et opérée techniquement par Sibelga. Elle s'adresse aux configurations **multi-bâtiments à l'échelle d'un quartier** et accepte aussi bien les sources renouvelables que la cogénération. Elle peut s'étendre à des activités annexes : stockage, recharge de véhicules électriques, services de flexibilité.
+Spécifique à la **Région de Bruxelles-Capitale**, la **CEL** est encadrée par BRUGEL et opérée techniquement par Sibelga. Elle s'adresse aux configurations **multi-bâtiments à l'échelle d'un quartier**. Elle ne partage que de l'électricité renouvelable et se limite à produire, consommer, stocker et partager en son sein (article 28septies de l'ordonnance électricité). Sa particularité : les installations peuvent appartenir à la communauté ou à ses membres, ou faire l'objet d'un simple droit d'usage, ce qui admet le tiers-investisseur.
 
 ### Comparaison rapide
 
 | Critère | CER | CEC | CEL |
 |---|---|---|---|
 | Base légale (UE) | 2018/2001 | 2019/944 | 2019/944 + cadre bruxellois |
-| Sources d'énergie | Renouvelables uniquement | Toutes | Toutes |
-| Énergie partagée | Électricité + chaleur | Électricité | Électricité (+ services) |
+| Sources d'énergie | Renouvelables uniquement | Toutes | Renouvelables uniquement |
+| Énergie partagée | Électricité + chaleur | Électricité | Électricité |
 | Périmètre géographique | Limité (proximité) | Aucun | Quartier, multi-bâtiments |
 | Régions | Wallonie, Bruxelles, Flandre | Wallonie, Bruxelles, Flandre | Bruxelles uniquement |
 
@@ -138,9 +138,13 @@ Via les **compteurs communicants** (smart meters) déployés par les GRD, qui tr
 >
 > Choix entre CER et CEC, cadrage du projet, notification à la CWaPE, accusé de réception et démarrage du partage avec le GRD.
 
-> **Bientôt — Bruxelles et Flandre**
+> **[Partage d'énergie à Bruxelles : le guide](/guides/partage-energie-bruxelles/)**
 >
-> Les procédures côté **BRUGEL / Sibelga** (Bruxelles) et **Vlaamse Nutsregulator / Fluvius** (Flandre) feront l'objet de guides dédiés. Restez à l'écoute.
+> Les trois formes de partage bruxelloises, les démarches auprès de Brugel et de Sibelga, le coût du réseau selon le périmètre et les différences avec la Wallonie.
+
+> **Bientôt — Flandre**
+>
+> Les procédures côté **Vlaamse Nutsregulator / Fluvius** feront l'objet d'un guide dédié. Restez à l'écoute.
 
 ## Vous voulez rejoindre une communauté d'énergie ?
 
@@ -150,9 +154,13 @@ Via les **compteurs communicants** (smart meters) déployés par les GRD, qui tr
 >
 > Qui peut adhérer, où trouver une opération ouverte (annuaire OptimCE, facilitateur SPW, Énergie commune), démarches pas à pas et points de vigilance avant de signer.
 
-> **Bientôt — Bruxelles et Flandre**
+> **[Partage d'énergie à Bruxelles : le guide](/guides/partage-energie-bruxelles/)**
 >
-> Les modalités pour rejoindre une communauté à **Bruxelles** (BRUGEL / Sibelga) et en **Flandre** (Vlaamse Nutsregulator / Fluvius) feront l'objet de guides dédiés. Restez à l'écoute.
+> Les trois formes de partage bruxelloises, les démarches auprès de Brugel et de Sibelga, le coût du réseau selon le périmètre et les différences avec la Wallonie.
+
+> **Bientôt — Flandre**
+>
+> Les modalités pour rejoindre une communauté en **Flandre** (Vlaamse Nutsregulator / Fluvius) feront l'objet d'un guide dédié. Restez à l'écoute.
 
 ## Sources
 

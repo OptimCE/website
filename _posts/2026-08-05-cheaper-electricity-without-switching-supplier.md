@@ -2,7 +2,7 @@
 layout: post
 title: "Cheaper electricity without switching supplier"
 date: 2026-08-05 04:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "Every guide to saving on electricity ends with the same sentence: compare, then switch supplier. Yet one mechanism lowers the bill without cancelling anything — energy sharing. The question is not whether it is legal: it is, in all three regions. It is whether it is available where you live, and two numbers frame the answer: 36 authorised communities in Brussels and 13 notified in Wallonia, only six of which share, in November 2026."
 description: "Energy sharing lowers your bill without cancelling your contract. What it is really worth, and which Belgian region can actually offer it to you."
@@ -107,7 +107,7 @@ The take-up figures come from two distinct counters, which should not be added t
 
 The list of authorised communities, maintained by Brugel, gives the measure of the movement: from the first authorisation on 16 May 2023 — *Illuminons notre quartier* — to the most recent, *Sun Is Up 2*, on 17 September 2026, there are **36 authorised communities**, including *Brupower*, authorised on 17 April 2024. Authorisations are accelerating: a handful in 2023, around fifteen in 2025.
 
-Two infrastructure elements partly explain this lead. First, replacing your meter with a smart meter is **free** for sharing participants. Second, since June 2026 the **BEST** platform — Brussels Energy Sharing Tool, developed by the non-profit Simply Energy with support from Bruxelles Environnement — has automated the administrative management and invoicing of sharing. On top of that comes a **free “Energy Sharing and Communities” facilitator**, available to any Brussels resident. Another change on 1 January 2026: the notice period for leaving an energy community has been cut to **24 hours**, which materially lowers the perceived risk of joining.
+Two infrastructure elements partly explain this lead. First, replacing your meter with a smart meter is **free** for sharing participants. Second, since June 2026 the **BEST** platform — Brussels Energy Sharing Tool, developed by the non-profit Simply Energy with support from Bruxelles Environnement — has automated the administrative management and invoicing of sharing. A **free “Energy Sharing and Communities” facilitator** also supported projects; it has been suspended since 3 September 2026. Another change on 1 January 2026: the notice period for leaving an energy community has been cut to **24 hours**, which materially lowers the perceived risk of joining.
 
 ### Wallonia: legal on paper, almost non-existent in practice
 
@@ -186,7 +186,7 @@ What is moving: the order of 5 February 2026 amended the 2023 framework, the num
 
 ## Where to start, region by region
 
-**If you live in Brussels.** Contact the “Energy Sharing and Communities” facilitator at Bruxelles Environnement — the service is free. Check the map of ongoing projects on Brugel's site to see whether an operation already exists in your neighbourhood, and confirm with Sibelga that your smart meter is in place: replacement is free for participants. If you are in a co-ownership with a roof, look at perimeter A before anything else: it is the most advantageous regime in the country.
+**If you live in Brussels.** The “Energy Sharing and Communities” facilitator at Bruxelles Environnement has been suspended since 3 September 2026: start from our [guide to energy sharing in Brussels](/en/guides/energy-sharing-brussels/), which lists the steps and the contacts still open. Check the map of ongoing projects on Brugel's site to see whether an operation already exists in your neighbourhood, and confirm with Sibelga that your smart meter is in place: replacement is free for participants. If you are in a co-ownership with a roof, look at perimeter A before anything else: it is the most advantageous regime in the country.
 
 **If you live in Wallonia.** First check whether your building allows same-building sharing — the only configuration combining no legal entity with the 80 % reduction of the proportional term. Failing that, look for an open sharing operation nearby; the SPW facilitator can point you to one, and OptimCE's community directory, open to anyone with an account, shows some of them. Do not wait for peer-to-peer before acting: no timetable has been announced.
 
@@ -201,7 +201,7 @@ Once the form is chosen, the most concrete question remains: with whom. Because 
 1. **Yes, you can pay less for electricity without switching supplier** — but the saving only applies to the energy component of shared kWh, a fraction of 38.5 % of the bill.
 2. **“Energy sharing” is not a synonym for “energy community”.** There are three forms, and the two simplest — peer-to-peer and same-building — require no legal entity.
 3. **The most profitable configuration is same-building sharing**: proportional term removed in Brussels, cut by 80 % in Wallonia.
-4. **Brussels is the only region where all three forms work**: 36 authorised communities as of 10 November 2026, participants more than doubled in a year, free smart meter, the BEST platform and a public facilitator.
+4. **Brussels is the only region where all three forms work**: 36 authorised communities as of 10 November 2026, participants more than doubled in a year, free smart meter and the BEST platform; the public facilitator has been suspended since 3 September 2026.
 5. **In Wallonia, peer-to-peer has been legally provided for since 2022 but is still inoperative** for lack of an implementing order. Seven sharing operations counted by the CWaPE in March 2025.
 6. **In Flanders the framework is open but the network advantage is nil**, and some suppliers charge participants extra fees.
 7. **A percentage without its perimeter, region and date is worthless** — including in this article, where every figure carries its source and its vintage.

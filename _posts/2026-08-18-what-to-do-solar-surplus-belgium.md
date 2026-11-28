@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: en
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /en/guides/what-to-do-solar-surplus-belgium/
 faq:
   - q: "Which option delivers the most per euro invested for a solar surplus?"
@@ -200,7 +200,7 @@ Availability, meanwhile, depends entirely on your region.
 |---|---|---|
 | **Wallonia** | same building, or energy community (CER/CEC) — **peer-to-peer remains inoperative** | smart meter, waiver of compensation, 80 % reduction of the proportional term within the same building |
 | **Flanders** | **person-to-person selling since 2022**, building sharing, community, sharing with yourself | digital meter, quarter-hourly metering regime, both points in the Flemish Region, possible annual supplier fee per access point |
-| **Brussels** | building sharing, between buildings, energy community | declaration to Sibelga for any sharing, Brugel authorisation for communities only, proximity tariff types A to D, exit notice cut to 24 hours since 1 January 2026 |
+| **Brussels** | building sharing, between buildings, energy community | declaration to Sibelga for any sharing, Brugel authorisation for communities only, proximity tariff types A to D, leaving a community takes 24 hours since 1 January 2026 (three weeks' notice in a shared building) |
 
 In all three regions, one rule does not move: **network charges, levies and VAT remain due** on shared kilowatt-hours, since they did travel across the public grid. Sharing replaces the energy component, nothing else. The only Walloon tariff exception is sharing within the same building, which enjoys an 80 % reduction of the proportional term on the 2026 ORES schedule.
 
@@ -308,7 +308,7 @@ It depends entirely on your region, and this is the main Belgian inequality on t
 - [Vlaamse Nutsregulator — Capaciteitstarief](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/capaciteitstarief) — calculation on the average of the last twelve monthly quarter-hourly peaks, 2.5 kW floor and average cost of about €53.39 per kW per year excluding VAT for 2026.
 - [Vlaamse Nutsregulator — Energy sharing and energy selling](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/energieprijzen-en-facturen/energiedelen-en-energie-verkopen) — the forms of sharing and selling allowed in Flanders, the digital meter and quarter-hourly metering requirements, and the restriction to the Flemish Region.
 - [Fluvius — What does energy sharing bring?](https://www.fluvius.be/nl/groene-energie/energiedelen/wat-brengt-het-op) — sharing and person-to-person selling affect only the energy component; network charges, levies and taxes remain due, and some suppliers charge an annual fee per access point.
-- [Brugel — Energy Sharing FAQ](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — declaration of any sharing to Sibelga, Brugel authorisation reserved for energy communities, proximity tariff types A to D and the reduction of the exit notice to 24 hours on 1 January 2026.
+- [Brugel — Energy Sharing FAQ](https://energysharing.brugel.brussels/blog/energy-sharing-18/faq-539) — declaration of any sharing to Sibelga, Brugel authorisation reserved for energy communities, proximity tariff types A to D and a 24-hour exit from a community from 1 January 2026, three weeks' notice for the other forms.
 - [Brussels Environment — Solar panels: new green certificate measures in 2026](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — award coefficients applying to installations commissioned since 1 April 2026 and the RESCert PV certificate requirement since 1 January 2026.
 - [CWaPE — Energy sharing](https://www.cwape.be/node/5618) — definition of sharing, the same-quarter-hour rule, freedom to choose an allocation key and the CWaPE's authorisation role.
 - [SPW Énergie — Energy communities and sharing within the same building](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — forms of sharing recognised in Wallonia, the requirement for a remotely read quarter-hourly dual-flow meter and the fact that network charges and levies remain due on shared electricity.

@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: de
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-11-27 06:00:00 +0100
 permalink: /de/ratgeber/energiegemeinschaften-belgien/
 ---
 
@@ -57,15 +57,15 @@ Die **CEC** (*Communauté d'Énergie Citoyenne*, deutsch *Bürgerenergiegemeinsc
 
 ### CEL — Lokale Energiegemeinschaft
 
-Spezifisch für die **Region Brüssel-Hauptstadt** untersteht die **CEL** (*Communauté d'Énergie Locale*) der Aufsicht von BRUGEL und wird technisch von Sibelga betrieben. Sie richtet sich an **Konfigurationen mit mehreren Gebäuden auf Quartiersebene** und akzeptiert sowohl erneuerbare als auch Kraft-Wärme-Kopplungs-Quellen. Sie kann sich auch auf Nebentätigkeiten erstrecken: Speicherung, Laden von Elektrofahrzeugen, Flexibilitätsdienste.
+Spezifisch für die **Region Brüssel-Hauptstadt** untersteht die **CEL** (*Communauté d'Énergie Locale*) der Aufsicht von BRUGEL und wird technisch von Sibelga betrieben. Sie richtet sich an **Konfigurationen mit mehreren Gebäuden auf Quartiersebene**. Sie teilt nur erneuerbaren Strom und beschränkt sich darauf, innerhalb der Gemeinschaft zu erzeugen, zu verbrauchen, zu speichern und zu teilen (Artikel 28septies der Brüsseler Elektrizitätsordonnanz). Ihre Besonderheit: Die Anlagen können der Gemeinschaft oder ihren Mitgliedern gehören oder über ein bloßes Nutzungsrecht genutzt werden, was einen Drittinvestor zulässt.
 
 ### Schnellvergleich
 
 | Kriterium | CER | CEC | CEL |
 |---|---|---|---|
 | Rechtsgrundlage (EU) | 2018/2001 | 2019/944 | 2019/944 + Brüsseler Rahmen |
-| Energiequellen | Nur erneuerbar | Alle | Alle |
-| Geteilte Energie | Strom + Wärme | Strom | Strom (+ Dienste) |
+| Energiequellen | Nur erneuerbar | Alle | Nur erneuerbar |
+| Geteilte Energie | Strom + Wärme | Strom | Strom |
 | Geografischer Perimeter | Begrenzt (Nähe) | Keiner | Quartier, Multi-Gebäude |
 | Regionen | Wallonie, Brüssel, Flandern | Wallonie, Brüssel, Flandern | Nur Brüssel |
 
@@ -138,9 +138,13 @@ Flandern verfügt über einen gleichwertigen Rahmen unter Aufsicht der **Vlaamse
 >
 > Wahl zwischen CER und CEC, Projektstrukturierung, Meldung bei der CWaPE, Empfangsbestätigung und Start der Teilung mit dem Netzbetreiber.
 
-> **Demnächst — Brüssel und Flandern**
+> **[Energie teilen in Brüssel: der Ratgeber](/de/ratgeber/energie-teilen-bruessel/)**
 >
-> Die Verfahren auf Seite von **BRUGEL / Sibelga** (Brüssel) und **Vlaamse Nutsregulator / Fluvius** (Flandern) werden in eigenen Leitfäden behandelt. Bleiben Sie dran.
+> Die drei Formen des Teilens in Brüssel, die Schritte bei Brugel und Sibelga, die Netzkosten je Perimeter und die Unterschiede zur Wallonie.
+
+> **Demnächst — Flandern**
+>
+> Die Verfahren auf Seite von **Vlaamse Nutsregulator / Fluvius** werden in einem eigenen Leitfaden behandelt. Bleiben Sie dran.
 
 ## Möchten Sie einer Energiegemeinschaft beitreten?
 
@@ -150,9 +154,13 @@ Flandern verfügt über einen gleichwertigen Rahmen unter Aufsicht der **Vlaamse
 >
 > Wer beitreten kann, wo eine offene Operation finden (OptimCE-Verzeichnis, SPW-Facilitator, Énergie commune), Beitrittsschritte und Punkte zur Beachtung vor der Unterzeichnung.
 
-> **Demnächst — Brüssel und Flandern**
+> **[Energie teilen in Brüssel: der Ratgeber](/de/ratgeber/energie-teilen-bruessel/)**
 >
-> Die Modalitäten für den Beitritt in **Brüssel** (BRUGEL / Sibelga) und in **Flandern** (Vlaamse Nutsregulator / Fluvius) werden in eigenen Leitfäden behandelt. Bleiben Sie dran.
+> Die drei Formen des Teilens in Brüssel, die Schritte bei Brugel und Sibelga, die Netzkosten je Perimeter und die Unterschiede zur Wallonie.
+
+> **Demnächst — Flandern**
+>
+> Die Modalitäten für den Beitritt in **Flandern** (Vlaamse Nutsregulator / Fluvius) werden in einem eigenen Leitfaden behandelt. Bleiben Sie dran.
 
 ## Quellen
 
