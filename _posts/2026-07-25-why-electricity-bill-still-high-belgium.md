@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: en
 ref: why-electricity-bill-stays-high
 pillar: facture-electricite
-last_modified_at: 2026-08-05 10:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /en/guides/why-electricity-bill-still-high-belgium/
 faq:
   - q: "Why is my electricity bill not falling even though energy prices have dropped?"
@@ -19,7 +19,7 @@ faq:
   - q: "Are network costs rising in Belgium in 2026?"
     a: "In two regions out of three. In Wallonia, the increase in distribution costs is estimated at 4 to 8 % for an average dual-rate consumer, or roughly 305 to 387 € per year. In Brussels, about 6 %, or 25 € more per year, with a Sibelga capacity term jumping 14 %. In Flanders, by contrast, electricity distribution tariffs fall by about 4 %, some twenty euros less per year. Network costs are not a one-way ratchet."
   - q: "Are excise duties on electricity falling in 2026?"
-    a: "Yes. The programme law passed by the Chamber on 29 May 2026 cuts the excise duty on electricity from 50.33 €/MWh to 46 €/MWh on 1 August 2026, on a declining path to 2029, and abolishes the energy contribution. But the order of magnitude is modest: around 40 € per year of saving for a standard household by 2029, up to 110 € for one with a heat pump and an electric vehicle. Meanwhile, excise duties on gas and heating oil go up."
+    a: "Yes. The programme law passed by the Chamber on 29 May 2026 cuts the excise duty on electricity from 50.33 €/MWh to 46 €/MWh on 1 August 2026, on a declining path to 2029, and abolishes the energy contribution. But the order of magnitude is modest: around 40 € per year of saving for a standard household by 2029, up to 110 € for one with a heat pump and an electric vehicle. Meanwhile, excise duties on gas and heating oil go up. The law of 25 October 2026 then sped up the cut: 42.20 €/MWh since 1 November 2026, then 39.20 € in 2027, 36.20 € in 2028 and 34.20 € in 2029. The 40 € estimate, made on the former trajectory, is therefore a minimum."
   - q: "How do I know whether I am overpaying for electricity?"
     a: "Compare your offer. It is the only genuinely competitive block of the bill, and the gap between the cheapest and the most expensive offer exceeds 200 € per year for a typical 3,500 kWh household. Then check your network tariff formula — single-rate, dual-rate or incentive pricing — and when you consume, because in Wallonia the new 2026 time bands and the Impact tariff change the maths for large shiftable loads."
   - q: "Does energy sharing reduce network costs and taxes?"
@@ -122,7 +122,7 @@ The third block — around a quarter of the bill — is the most opaque, and 202
 
 Today the excise duty on electricity stands at **50.33 €/MWh**, which works out at roughly **166 € per year** for a 3,500 kWh household, on an average bill of 1,200 € (Test-Achats, February 2026). The programme law passed by the Chamber on **29 May 2026** organises a shift of excise duties from electricity towards fossil fuels: on **1 August 2026** the electricity excise falls to **46 €/MWh** and keeps declining until 2029, while duties on gas and heating oil rise (RTBF, June 2026). The same reform **abolishes the energy contribution** ([Inforgazelec](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/), June 2026).
 
-One point of honesty: **the published trajectories do not agree from one source to another** on the year-by-year amounts, depending on whether they cover the total excise or only the special excise duty once the energy contribution has been absorbed into it. We therefore quote only the August 2026 step and the direction of travel. For an amount you can rely on, refer to the rates published by [SPF Finances](https://finances.belgium.be/fr/douanes_accises).
+**Update of 2 December 2026.** The trajectory is now set by law. The special excise duty on household electricity has been 46 €/MWh since 1 August 2026 ([programme law of 30 May 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel)), then, under the [law of 25 October 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel) published in the Belgian Official Gazette on 30 October, **42.20 €/MWh since 1 November 2026**, 39.20 € in 2027, 36.20 € in 2028 and 34.20 € in 2029. Protected customers pay 1 €/MWh.
 
 What is solid is the order of magnitude for a household: around **40 € of saving per year by 2029**, and up to **110 €** for a household with a heat pump and an electric vehicle — but **40 to 80 € more per year on gas from 2026** (Engie, February 2026). Economist Philippe Defeyt sums it up bluntly: sums so small they "will be lost in the other variations" (RTBF, June 2026). Set that against the 25 € rise in Brussels network costs or the 4 to 8 % in Wallonia, and the sum is quickly done.
 
@@ -199,7 +199,7 @@ In two regions out of three. In **Wallonia**, the increase in distribution costs
 
 ### Are excise duties on electricity falling in 2026?
 
-Yes. The programme law passed by the Chamber on 29 May 2026 cuts the excise duty on electricity from **50.33 €/MWh to 46 €/MWh on 1 August 2026**, on a declining path to 2029, and abolishes the energy contribution. But the order of magnitude is modest: around **40 € per year** of saving for a standard household by 2029, up to 110 € for one with a heat pump and an electric vehicle. Meanwhile, excise duties on gas and heating oil go up.
+Yes. The programme law passed by the Chamber on 29 May 2026 cuts the excise duty on electricity from **50.33 €/MWh to 46 €/MWh on 1 August 2026**, on a declining path to 2029, and abolishes the energy contribution. But the order of magnitude is modest: around **40 € per year** of saving for a standard household by 2029, up to 110 € for one with a heat pump and an electric vehicle. Meanwhile, excise duties on gas and heating oil go up. The law of 25 October 2026 then sped up the cut: 42.20 €/MWh since 1 November 2026, then 39.20 € in 2027, 36.20 € in 2028 and 34.20 € in 2029. The 40 € estimate, made on the former trajectory, is therefore a minimum.
 
 ### How do I know whether I am overpaying for electricity?
 
@@ -221,6 +221,7 @@ As a general rule, **no**. The CWaPE is explicit: all network fees, together wit
 - [Test-Achats — Incentive electricity pricing in Wallonia](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/dossier/tarification-incitative-electricite) — +8 % distribution tariffs in 2026, new dual-rate bands, ECO/MEDIUM/PIC bands and the costed water-heater case (November 2025).
 - [Test-Achats — Consequences of the excise duty reform](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/news/belgique-reforme-accises-consequences-facture-energie) — excise duty of 50.33 €/MWh, i.e. 166 € per year for 3,500 kWh, on an average bill of 1,200 € (February 2026).
 - [RTBF — What will the energy excise reform cost you?](https://www.rtbf.be/article/gaz-mazout-electricite-combien-la-reforme-des-accises-sur-l-energie-va-t-elle-vous-couter-testez-notre-calculateur-11737675) — Chamber vote of 29 May 2026, entry into force on 1 August 2026, move to 46 €/MWh and the path to 2029 (June 2026).
+- [Justel — Law of 25 October 2026 on the energy norm](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel) and [Justel — Programme law of 30 May 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel) (French) — special excise duty on household electricity: 46 €/MWh on 1 August 2026, 42.20 €/MWh on 1 November 2026, then 39.20, 36.20 and 34.20 €/MWh from 2027 to 2029. Accessed 2 December 2026.
 - [Inforgazelec — Reform of the special excise duty and abolition of the energy contribution](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/) — abolition of the energy contribution in August 2026 and an alternative trajectory for the special excise duty (June 2026).
 - [Inforgazelec — Brussels network tariffs in 2026](https://www.inforgazelec.be/fr/tarifs-reseau-bruxelles-2026/) — Sibelga at 5.72 and 3.43 c€/kWh, capacity term at 47.24 € (+14 %), Elia transmission at 2.144 c€/kWh (January 2026).
 - [Engie — Energy 2026: what changes for your budget](https://www.engie.be/fr/blog/agir-pour-la-planete/energie-2026-changements-budget/) — 2026 changes per region (+4 to 8 % in Wallonia, +6 % in Brussels, −4 % in Flanders) and excise effects per household profile (February 2026).

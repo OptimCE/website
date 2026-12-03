@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d">
+<title id="t">In winter, the heat pump runs and the roof sleeps</title><desc id="d">Bar chart over the twelve months of the year. For each month, a green bar shows the consumption of an air-to-water heat pump that uses 4,094 kWh a year, hot water included, and an orange bar the output of 4 kilowatt-peak solar panels that produce 3,800 kWh a year in Wallonia. The green bars are tall in winter and almost flat in summer: 677 kWh in January, 646 in December, 77 in July. The orange bars do the opposite: 113 kWh in December, 133 in January, 460 in July. The panels only produce more than the pump uses from April to September. A grey band marks November to February: the pump uses 2,405 kWh, the panels produce 601 kWh. Even if every solar kilowatt-hour went to the pump, it would cover 25% at best over these four months, 17% in December. Sources: CWaPE profile P_DcPAC, RMI degree-day normals at Uccle, monthly output shape computed with PVGIS in Namur.</desc>
+<rect width="800" height="560" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">In winter, the heat pump runs and the roof sleeps</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">Air-to-water heat pump (4,094 kWh a year) and 4 kWp solar panels (3,800 kWh a year), month by month</text>
+<text x="84" y="122" font-size="10" fill="#6c757d" font-weight="700">KWH PER MONTH</text>
+<rect x="84.0" y="140" width="112.7" height="240" fill="#F1F3F5"/>
+<rect x="647.3" y="140" width="112.7" height="240" fill="#F1F3F5"/>
+<text x="140.3" y="154" font-size="9.5" fill="#495057" font-weight="700" text-anchor="middle">November to February</text>
+<text x="703.7" y="154" font-size="9.5" fill="#495057" font-weight="700" text-anchor="middle">November to February</text>
+<line x1="84" y1="320.0" x2="760" y2="320.0" stroke="#CED4DA" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="77" y="323.0" font-size="9.5" fill="#868E96" font-weight="400" text-anchor="end">200</text>
+<line x1="84" y1="260.0" x2="760" y2="260.0" stroke="#CED4DA" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="77" y="263.0" font-size="9.5" fill="#868E96" font-weight="400" text-anchor="end">400</text>
+<line x1="84" y1="200.0" x2="760" y2="200.0" stroke="#CED4DA" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="77" y="203.0" font-size="9.5" fill="#868E96" font-weight="400" text-anchor="end">600</text>
+<line x1="84" y1="380" x2="760" y2="380" stroke="#ADB5BD" stroke-width="1"/>
+<rect x="92.0" y="176.9" width="19.2" height="203.1" fill="#2e7d32"/>
+<rect x="113.2" y="340.1" width="19.2" height="39.9" fill="#F59E0B"/>
+<text x="112.2" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Jan</text>
+<text x="101.6" y="171.9" font-size="9" fill="#1b5e20" font-weight="700" text-anchor="middle">677</text>
+<text x="122.7" y="335.1" font-size="9" fill="#495057" font-weight="700" text-anchor="middle">133</text>
+<rect x="148.3" y="198.8" width="19.2" height="181.2" fill="#2e7d32"/>
+<rect x="169.5" y="320.9" width="19.2" height="59.1" fill="#F59E0B"/>
+<text x="168.5" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Feb</text>
+<rect x="204.7" y="230.9" width="19.2" height="149.1" fill="#2e7d32"/>
+<rect x="225.8" y="279.8" width="19.2" height="100.2" fill="#F59E0B"/>
+<text x="224.8" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Mar</text>
+<rect x="261.0" y="277.7" width="19.2" height="102.3" fill="#2e7d32"/>
+<rect x="282.2" y="251.0" width="19.2" height="129.0" fill="#F59E0B"/>
+<text x="281.2" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Apr</text>
+<rect x="317.3" y="323.9" width="19.2" height="56.1" fill="#2e7d32"/>
+<rect x="338.5" y="242.0" width="19.2" height="138.0" fill="#F59E0B"/>
+<text x="337.5" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">May</text>
+<rect x="373.7" y="347.3" width="19.2" height="32.7" fill="#2e7d32"/>
+<rect x="394.8" y="242.3" width="19.2" height="137.7" fill="#F59E0B"/>
+<text x="393.8" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Jun</text>
+<rect x="430.0" y="356.9" width="19.2" height="23.1" fill="#2e7d32"/>
+<rect x="451.2" y="242.0" width="19.2" height="138.0" fill="#F59E0B"/>
+<text x="450.2" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Jul</text>
+<rect x="486.3" y="356.6" width="19.2" height="23.4" fill="#2e7d32"/>
+<rect x="507.5" y="254.3" width="19.2" height="125.7" fill="#F59E0B"/>
+<text x="506.5" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Aug</text>
+<rect x="542.7" y="342.2" width="19.2" height="37.8" fill="#2e7d32"/>
+<rect x="563.8" y="268.7" width="19.2" height="111.3" fill="#F59E0B"/>
+<text x="562.8" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Sep</text>
+<rect x="599.0" y="297.8" width="19.2" height="82.2" fill="#2e7d32"/>
+<rect x="620.2" y="300.8" width="19.2" height="79.2" fill="#F59E0B"/>
+<text x="619.2" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Oct</text>
+<rect x="655.3" y="236.6" width="19.2" height="143.4" fill="#2e7d32"/>
+<rect x="676.5" y="332.3" width="19.2" height="47.7" fill="#F59E0B"/>
+<text x="675.5" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Nov</text>
+<rect x="711.7" y="186.2" width="19.2" height="193.8" fill="#2e7d32"/>
+<rect x="732.8" y="346.1" width="19.2" height="33.9" fill="#F59E0B"/>
+<text x="731.8" y="396" font-size="9.5" fill="#6c757d" font-weight="400" text-anchor="middle">Dec</text>
+<text x="721.3" y="181.2" font-size="9" fill="#1b5e20" font-weight="700" text-anchor="middle">646</text>
+<text x="742.4" y="341.1" font-size="9" fill="#495057" font-weight="700" text-anchor="middle">113</text>
+<rect x="84" y="414" width="12" height="12" fill="#2e7d32"/>
+<text x="102" y="424" font-size="11" fill="#495057" font-weight="400">Heat pump consumption</text>
+<rect x="262" y="414" width="12" height="12" fill="#F59E0B"/>
+<text x="280" y="424" font-size="11" fill="#495057" font-weight="400">Solar panel output</text>
+<text x="140" y="476" font-size="30" fill="#1b5e20" font-weight="700" text-anchor="middle">25%</text>
+<text x="140" y="494" font-size="9.5" fill="#495057" font-weight="400" text-anchor="middle">at best, from November to February,</text>
+<text x="140" y="508" font-size="9.5" fill="#495057" font-weight="400" text-anchor="middle">if every solar kWh went to the pump</text>
+<text x="300" y="466" font-size="10" fill="#6c757d" font-weight="700">NOVEMBER TO FEBRUARY</text>
+<text x="300" y="484" font-size="12" fill="#212529" font-weight="400">The pump uses 2,405 kWh,</text>
+<text x="300" y="501" font-size="12" fill="#212529" font-weight="400">the roof produces 601.</text>
+<text x="60" y="532" font-size="9" fill="#6c757d" font-weight="400">CWaPE profile P_DcPAC (2025) · RMI degree-days, Uccle, 1981-2010 · PVGIS v5.3 shape, Namur</text>
+<text x="760" y="532" font-size="9" fill="#6c757d" font-weight="400" text-anchor="end">optimce.be</text>
+</g>
+</svg>

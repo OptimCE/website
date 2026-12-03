@@ -2,6 +2,7 @@
 layout: post
 title: "Tarif de distribution en Wallonie : 5 GRD comparés"
 date: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "À consommation égale, la partie réseau de la facture varie de près d'un quart d'un gestionnaire wallon à l'autre : 400 € par an à l'AIEG, 495 € à l'AIESH pour 3 500 kWh. Le calcul refait sur les profils de la CWaPE, en bihoraire et au tarif Impact, ce qui explique l'écart, et ce que vous pouvez faire à la place de changer de GRD."
 description: "Tarif de distribution d'électricité en Wallonie : ce que paie un même ménage chez ORES, RESA, AIEG, AIESH et REW en 2026, et d'où viennent les écarts."
@@ -130,6 +131,8 @@ Quand la consommation double, l'écart en euros double aussi.
 *Hypothèses : profils P_DcVE1 (7 380 kWh, recharge à domicile) et P_DcPAC (7 502 kWh, pompe à chaleur air-eau) de la CWaPE ; colonnes « bihoraire » sans rien changer, colonnes « Impact déplacé » avec la consommation déplacée calculée par la CWaPE. Distribution par an, TVA comprise, hors transport.*
 
 Pour la voiture électrique, 167 € séparent l'AIEG de l'AIESH en bihoraire. Mais un ménage de l'AIESH qui passe au tarif Impact et recharge la nuit paie 617 €, moins qu'un ménage de l'AIEG resté en bihoraire sans rien changer (697 €).
+
+Pour la pompe à chaleur seule, sans le reste du ménage, le calcul par formule et ce que rapporte le préchauffage sont dans [« Pompe à chaleur : quelle facture d'électricité ? »](/guides/pompe-a-chaleur-facture-electricite/).
 
 ### Prosumers sans compteur communicant
 

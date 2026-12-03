@@ -2,6 +2,7 @@
 layout: post
 title: "Home battery: the price and the alternative"
 date: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "A 5 kWh home battery costs 850 € per kilowatt-hour installed; a 15 kWh one costs 600. That is the only Belgian price grid published by an organisation that sells nothing. None of the three regions pays a subsidy. And in Wallonia, declaring that battery to your grid operator — a legal obligation, not a choice — can break the compensation cycle of a pre-2024 installation, depending on which operator you happen to depend on. The regulator wrote it down in black and white on 26 March 2026. Which leaves the question nobody asks: what if you already share?"
 description: "850 € per kilowatt-hour, no subsidy anywhere, and a mandatory declaration that can break your compensation. What a battery really costs in Wallonia."
@@ -269,7 +270,7 @@ One warning is needed, however, for prosumers under compensation: the CWaPE expl
 
 **Autonomy during an outage.** Wanting to hold out for a few hours without the grid is a legitimate need. It is simply not a profitability calculation, and it should be budgeted as insurance: nobody asks an insurance policy to pay for itself. Note, however, that not all batteries support islanded operation — it is an option, and often a paid one.
 
-**A very large shiftable load.** Heat pump, electric vehicle charged at home, swimming pool: beyond a certain volume, the surplus pool becomes wide enough for a battery to work at full capacity all year. The calculation changes, and it must be redone with your own figures rather than ours.
+**A very large shiftable load.** Heat pump, electric vehicle charged at home, swimming pool: beyond a certain volume, the surplus pool becomes wide enough for a battery to work at full capacity all year. The calculation changes, and it must be redone with your own figures rather than ours. For a heat pump the catch is seasonal: it uses most in winter, when there is little surplus, as [“Heat pump: what it adds to your electricity bill”](/en/guides/heat-pump-electricity-bill/) shows.
 
 **What is not an argument.** Replacing an undersized connection, peak shaving in Wallonia — where the residential capacity term is 0 €/kW — or the idea that a battery would exempt you from the prosumer tariff. None of the three holds.
 

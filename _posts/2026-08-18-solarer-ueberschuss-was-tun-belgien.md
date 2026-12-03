@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: de
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /de/ratgeber/solarer-ueberschuss-was-tun-belgien/
 faq:
   - q: "Welche Option bringt je investiertem Euro am meisten für einen Solarüberschuss?"
@@ -132,7 +132,7 @@ Anders gesagt: **Bei gleichem Warmwasser nimmt ein Wärmepumpenboiler rund dreim
 
 Läuft Ihr Speicher bereits im Schwachlasttarif, beträgt der Gewinn nicht 37 Cent, sondern die Differenz zwischen Voll- und Schwachlastpreis. In Wallonien läuft seit dem 1. Januar 2026 ein Schwachlastfenster von 11 bis 17 Uhr — genau die Sonnenstunden — und der optionale Impact-Tarif legt dort sein ECO-Band. Ein Speicher, der bereits auf dieses Fenster programmiert ist, bezieht also schon den günstigsten Strom des Netzes: Die Aufnahme des Überschusses spart ihm nur noch die Energiekomponente, die Abgaben und die Mehrwertsteuer, in der Größenordnung von **20 bis 24 c€/kWh**. Die Amortisation verschiebt sich damit von ein bis zwei auf zwei bis drei Jahre. Sie bleibt die beste des Feldes.
 
-Bei den Förderungen unterstützt Wallonien den Wärmepumpenboiler über die Primes Habitation, unter der Bedingung eines vorherigen Wohnungsaudits, doch **das laufende Regime schließt am 30. September 2026**: Danach gilt ein neues System. Flandern deckt das Gerät über Mijn VerbouwPremie ab, zum 1. März 2026 reformiert. Brüssel hat keine wirksame Prämie mehr: Das Renolution-Portal weist darauf hin, dass es bislang keine Regierungsentscheidung über etwaige neue Formen finanzieller Unterstützung für Renovierungen gibt. Ein Solarrouter selbst wird nirgends gefördert — und braucht das auch nicht.
+Bei den Förderungen fördert Wallonien den Wärmepumpenboiler nicht mehr für sich allein: **Die Regelung der Primes Habitation ist am 30. September 2026 ausgelaufen.** Seit dem 1. Oktober lässt sich das Gerät nur noch im Rahmen einer Renovierung über das Rénopack oder Rénoprêt finanzieren, die Wohnungen mit Energieausweis G, F oder E vorbehalten ist. Flandern deckt das Gerät über Mijn VerbouwPremie ab, zum 1. März 2026 reformiert. Brüssel hat keine wirksame Prämie mehr: Das Renolution-Portal weist darauf hin, dass es bislang keine Regierungsentscheidung über etwaige neue Formen finanzieller Unterstützung für Renovierungen gibt. Ein Solarrouter selbst wird nirgends gefördert — und braucht das auch nicht.
 
 ## Option 3 — Das Elektroauto: der größte Speicher, die größte Bremse
 
@@ -312,7 +312,7 @@ Das hängt vollständig von Ihrer Region ab, und darin liegt die wichtigste belg
 - [Brüssel Umwelt — Photovoltaikmodule: neue Maßnahmen 2026 für die Grünstromzertifikate](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — Zuteilungskoeffizienten für seit dem 1. April 2026 in Betrieb genommene Anlagen und Pflicht zum RESCert-PV-Zertifikat seit dem 1. Januar 2026.
 - [CWaPE — Energie teilen](https://www.cwape.be/node/5618) — Definition des Teilens, Regel derselben Viertelstunde, freie Wahl des Aufteilungsschlüssels und Genehmigungsrolle der CWaPE.
 - [SPW Énergie — Energiegemeinschaften und Energieteilen innerhalb desselben Gebäudes](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — in Wallonien anerkannte Formen des Teilens, Pflicht zu einem fernausgelesenen Doppelflusszähler auf Viertelstundenbasis und Fortbestand von Netzkosten und Abgaben auf geteilten Strom.
-- [SPW Logement — Die Primes Habitation, befristete Förderregelung vom 14.02.2025 bis 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — Einreichungsfrist und Rolle des vorherigen Wohnungsaudits.
+- [SPW Logement — Die Primes Habitation, befristete Förderregelung vom 14.02.2025 bis 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — Ende der Regelung am 30. September 2026. [Wallex — Erlass der Wallonischen Regierung vom 24. September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) — Rénopack, CO2-arme Warmwassersysteme unter den förderfähigen Arbeiten, Energieausweis G, F oder E. Abgerufen am 2. Dezember 2026.
 - [Renolution — das Brüsseler Renovierungsportal](https://renolution.brussels/fr) — Fehlen einer Regierungsentscheidung über neue Formen finanzieller Unterstützung für Renovierungen in Brüssel.
 - [Vlaanderen — Mijn VerbouwPremie](https://www.vlaanderen.be/mijn-verbouwpremie) — Reform der Regelung zum 1. März 2026, mit Hauptwirkung auf selbstnutzende Eigentümer der beiden höchsten Einkommenskategorien.
 - [CREG — Energiepreise für Haushalte, Feststellungen April 2026](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — Gewicht der Energiekomponente an der gesamten Stromrechnung, verwendet zur Schätzung der marginalen Ersparnis einer aufgenommenen statt eingespeisten Kilowattstunde.

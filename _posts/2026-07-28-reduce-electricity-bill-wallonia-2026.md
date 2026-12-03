@@ -2,9 +2,9 @@
 layout: post
 title: "Reduce your electricity bill: Wallonia 2026"
 date: 2026-07-28 10:00:00 +0200
-last_modified_at: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric from OptimCE"
-excerpt: "The official comparator, the new Impact tariff, the social tariff, the 30 September grant deadline, self-consumption and energy sharing: ten Walloon levers costed from the ORES 2026 tariff schedule approved by CWaPE. Six of them cost nothing. For each one, the realistic annual saving, the condition to meet and the lead time."
+excerpt: "The official comparator, the new Impact tariff, the social tariff, the Rénopack and Rénoprêt loans, self-consumption and energy sharing: ten Walloon levers costed from the ORES 2026 tariff schedule approved by CWaPE. Six of them cost nothing. For each one, the realistic annual saving, the condition to meet and the lead time."
 description: "Ten concrete, costed and sourced levers to cut your electricity bill in Wallonia in 2026 — from the official comparator to energy sharing."
 tags: [guide, administrative, community]
 lang: en
@@ -18,8 +18,8 @@ faq:
     a: "It is the incentive-based distribution tariff available in Wallonia since 2026. It splits the day into three bands: ECO from 11:00 to 17:00 and from 01:00 to 07:00, MEDIUM from 07:00 to 11:00 and from 22:00 to 01:00, PIC from 17:00 to 22:00, seven days a week. On the ORES 2026 schedule approved by CWaPE, the proportional term is 2.71 c€/kWh in ECO, 8.13 in MEDIUM and 13.54 in PIC — a ratio of one to five. The tariff is optional, reversible, and restricted to connections of 56 kVA or less fitted with a smart meter whose communication function is active. It rewards genuine load shifting: a household whose consumption is concentrated between 17:00 and 22:00 would pay more."
   - q: "What are the new dual-rate time bands in Wallonia in 2026?"
     a: "Since 2026 the bands are identical every day, weekends included. Off-peak: 11:00 to 17:00 and 22:00 to 07:00. Peak: 07:00 to 11:00 and 17:00 to 22:00. Off-peak hours therefore cover 15 hours out of 24, or 62.5% of the time, against 55% under the previous split, and the middle of the day — when solar output is highest — moves into off-peak. Do not confuse these bands with the Impact tariff bands, which are different."
-  - q: "Until when can Walloon Habitation grants be claimed?"
-    a: "The temporary support scheme runs from 14 February 2025 to 30 September 2026. Every application — audit and works, final invoice included — must be filed by that date at the latest. A housing audit carried out under this scheme secures your entitlement for eight years, even if the works come later. From 1 October 2026 a new scheme takes over, built around a strengthened Rénopack and Rénoprêt, with announced priority for the worst-performing homes; it was only adopted at first reading on 16 July 2026 and its final amounts have not yet been published."
+  - q: "Do the Habitation grants still exist in Wallonia?"
+    a: "No. The temporary Habitation grant scheme ended on 30 September 2026. Since 1 October 2026, regional renovation support comes through two interest-free loans: the Rénopack, with a reduction of the amount to repay of 45, 35 or 10% depending on income (50, 40 and 15% with eco-materials), and the Rénoprêt, open in particular to income category C4. They are reserved for homes with an EPC label of G or F whose works reach at least D, and for E homes that reach at least C, with a housing audit less than a year old. Households that started a project before 14 February 2025 can still, under conditions, apply for a grant under the former schemes until 30 September 2027."
   - q: "Is the prosumer tariff expensive in Wallonia, and can it be avoided?"
     a: "On the ORES 2026 schedule the prosumer tariff is €80.98 per kWe of net deliverable capacity, or roughly €324 a year excluding VAT for a 4 kWe installation. It applies only to prosumers whose meter does not record actual gross withdrawals from the grid. With a smart meter, billing becomes proportional to electricity actually drawn, and total network costs are capped at the amount calculated on net withdrawals plus the prosumer tariff — so the system automatically applies whichever formula is more favourable. Compensation remains secured until 31 December 2030 for installations commissioned before 1 January 2024."
   - q: "Does energy sharing really reduce the bill in Wallonia?"
@@ -47,7 +47,7 @@ A word on the figures. Most articles on this subject recycle second-hand estimat
 | 4 | Activate your smart meter | €0 | indirect | request to the DSO |
 | 5 | Shift and flatten consumption | €0 to €400 | ≈ €100 and up | genuine flexibility |
 | 6 | Claim the social tariff | €0 | **≈ €400** | protected-customer status |
-| 7 | Habitation grants and housing audit | €0 to €456 | depends on the works | **apply before 30/09/2026** |
+| 7 | Rénopack, Rénoprêt and housing audit | audit can be financed by the loan | depends on the works | **home rated G, F or E** |
 | 8 | Solar and collective self-consumption | investment | **€324** prosumer charge at stake | a roof or a shared building |
 | 9 | Energy sharing and communities | €0 to low | **≈ €145** for 500 kWh shared | a sharing operation nearby |
 | 10 | Walloon Energy Desks | €0 | all of the above, applied to your case | one phone call |
@@ -127,7 +127,7 @@ The loads that shift easily and weigh heavily:
 - **The electric water heater** — the best candidate by far, fully programmable, no impact on comfort.
 - **Washing machine, tumble dryer and dishwasher** — delayed start, a function every appliance has had for fifteen years.
 - **The electric car** — the most rewarding load to move, and the easiest: overnight or midday charging is a setting, not a sacrifice.
-- **The heat pump** — trickier, but nudging the pre-heating window is often enough to clear the PIC band.
+- **The heat pump** — trickier, but nudging the pre-heating window is often enough to clear the PIC band. What that is worth, costed on the CWaPE profile: [“Heat pump: what it adds to your electricity bill”](/en/guides/heat-pump-electricity-bill/).
 
 The single most expensive habit, conversely: **running several of those loads together between 17:00 and 22:00**.
 
@@ -147,17 +147,16 @@ One misconception to clear up while we are here, because it is still widely repe
 
 The reflex to have: **if your situation has changed** — job loss, separation, a new allowance coming into force, moving into social housing — the social tariff does not always trigger by itself. That is worth a phone call. And if the bill has already become unpayable, the social tariff is only one piece of a wider system: [“Energy poverty in Wallonia: available support”](/en/guides/energy-poverty-wallonia-support/) maps what the CPAS can open, from MEBAR to the Social Heating Fund.
 
-## 7. Habitation grants: the window closes on 30 September 2026
+## 7. Rénopack and Rénoprêt: the Habitation grants have ended
 
-This is the most concrete deadline of the year, and the one many Walloon households will discover too late.
+The Habitation grant scheme ended on **30 September 2026** ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)). Since **1 October 2026**, regional renovation support comes through two interest-free loans, granted by the Walloon social credit company (Société wallonne du Crédit social) or, for large families, by the Fonds du Logement ([Wallonie.be](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre)):
 
-The current Habitation grant scheme is a **temporary support scheme running from 14 February 2025 to 30 September 2026**. Every application — audit and works, **final invoice included** — must be submitted by that date ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)).
+- the **Rénopack**, part of which does not have to be repaid: 45%, 35% or 10% depending on the income category, raised to 50, 40 and 15% if the insulation uses eco-materials ([decree of 24 September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096));
+- the **Rénoprêt**, interest-free or at a preferential rate, open in particular to income category C4.
 
-The compulsory gateway is the **housing audit**: an approved auditor visits your home, produces a report and a prioritised list of works. It conditions almost every grant; only roof interventions — covering, frame, roof and attic insulation, rainwater collection — are exempt. The audit itself is subsidised, with a grant that varies by income bracket.
+Support is now reserved for **energy sieves**: homes with an EPC label of G or F whose works reach at least D, and E homes that reach at least C. The **housing audit**, carried out or updated less than a year before the application, sets the starting label and the works; it can itself be financed by the loan. For category C1, the lender can estimate the label without a recent audit.
 
-**What matters if you are hesitating:** an audit carried out under the current scheme **secures your entitlement for eight years**. You are therefore not obliged to complete the works before the deadline — but you must have started the process.
-
-From **1 October 2026** a new scheme takes over, built around a strengthened Rénopack and Rénoprêt — a 0% loan with part of the capital written off, rather than a direct grant — with announced priority for the worst-performing homes. One point of honesty: **that new scheme was only adopted at first reading by the Walloon Government, on 16 July 2026.** The final amounts, ceilings and conditions have not been published. Do not base an investment decision on the figures circulating: check the state of the text at the time you read this.
+Households that started a project before 14 February 2025 can still, under conditions, apply for a grant under the former schemes until **30 September 2027** ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires)).
 
 ## 8. Self-consumption: the rate matters more than the capacity
 
@@ -204,7 +203,7 @@ The Walloon public service runs **16 offices across the Region and a team of 40 
 
 What they do, and few people know it: answer questions on heating, insulation, renewable generation and electrical appliances; **simulate supplier options**; assess a photovoltaic investment; follow up a permit application; and occasionally visit your home. First contact goes through the freephone number **1718**.
 
-If you make only one call from this article, make it that one — especially before 30 September for the grants.
+If you make only one call from this article, make it that one — especially if you are considering a Rénopack: the Guichets Énergie are among the services that support applicants.
 
 ## What to remember
 
@@ -212,7 +211,7 @@ There is no single move that halves a Walloon bill. There is a sequence, and it 
 
 1. **Today, for free** — check your eligibility for the social tariff, then compare your offer on CompaCWaPE. Those two steps take an hour and cover the largest amounts in this whole article.
 2. **This week** — request activation of your smart meter, then check whether the revised dual-rate or the Impact tariff fits your hours. A reprogrammed water heater is worth about €124 a year.
-3. **Before 30 September 2026** — if works are anywhere in your plans, even distant ones, get the housing audit done. It secures your entitlement for eight years.
+3. **Before any works** — if your home is rated G, F or E, get the housing audit done: it opens the Rénopack or Rénoprêt, and must be less than a year old when you apply.
 4. **Only then** — self-consumption, storage, energy sharing. These are the most structural levers, but also the slowest, and they are sized far better once the first four are settled.
 
 Two closing warnings. **The savings do not stack**: the social tariff already puts you at the best price on the market and makes offer comparison moot, and a water heater can only be shifted once. And **none of this happens automatically** — not the Impact tariff, not the grants, not the regional social tariff, not sharing. The Walloon bill rewards initiative, not patience.
@@ -237,9 +236,9 @@ It is the incentive-based distribution tariff available in Wallonia since 2026. 
 
 Since 2026 the bands are identical every day, weekends included. **Off-peak: 11:00 to 17:00 and 22:00 to 07:00. Peak: 07:00 to 11:00 and 17:00 to 22:00.** Off-peak hours therefore cover 15 hours out of 24, or 62.5% of the time, against 55% under the previous split, and the middle of the day — when solar output is highest — moves into off-peak. Do not confuse these bands with the Impact tariff bands, which are different.
 
-### Until when can Walloon Habitation grants be claimed?
+### Do the Habitation grants still exist in Wallonia?
 
-The temporary support scheme runs from 14 February 2025 to **30 September 2026**. Every application — audit and works, final invoice included — must be filed by that date at the latest. A housing audit carried out under this scheme **secures your entitlement for eight years**, even if the works come later. From 1 October 2026 a new scheme takes over, built around a strengthened Rénopack and Rénoprêt, with announced priority for the worst-performing homes; it was only adopted at first reading on 16 July 2026 and its final amounts have not yet been published.
+No. The temporary Habitation grant scheme ended on 30 September 2026. Since 1 October 2026, regional renovation support comes through two interest-free loans: the Rénopack, with a reduction of the amount to repay of 45, 35 or 10% depending on income (50, 40 and 15% with eco-materials), and the Rénoprêt, open in particular to income category C4. They are reserved for homes with an EPC label of G or F whose works reach at least D, and for E homes that reach at least C, with a housing audit less than a year old. Households that started a project before 14 February 2025 can still, under conditions, apply for a grant under the former schemes until 30 September 2027.
 
 ### Is the prosumer tariff expensive in Wallonia, and can it be avoided?
 
@@ -260,7 +259,7 @@ It acts on the **energy component**, not on network costs or taxes, which remain
 - [CREG — Energy prices for households, April 2026 findings](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — 16.40% rise in the energy component of fixed contracts in one month and a fixed-versus-variable risk premium reaching 50%.
 - [ORES — Impact, a new tariff for flexible consumers](https://www.ores.be/comprendre-ma-facture/impact) — three time bands, access conditions, optional status, and a €224 saving example for a flexible family compared with the single rate.
 - [ORES — Photovoltaic installations commissioned before 1 January 2024](https://www.ores.be/particulier/compensation-avant-0101) — automatic compensation until 31 December 2030, flat or proportional tariff depending on the meter, and automatic application of the more favourable formula.
-- [SPW Logement — Habitation grants, temporary support scheme 14/02/2025 – 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — application deadline, the role of the housing audit and the works exempt from it.
+- [SPW Logement — Habitation grants, temporary support scheme 14/02/2025 – 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — end of the scheme on 30 September 2026. [SPW Logement — Works grants: the new transitional measures](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires) — applications under the former schemes until 30 September 2027 for projects started before 14 February 2025. [Wallex — Walloon Government decree of 24 September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) and [Wallonie.be — The new support scheme comes into force on 1 October](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre) — Rénopack and Rénoprêt, EPC labels targeted, reduction rates, audit less than a year old, support from the Guichets Énergie. Accessed 2 December 2026.
 - [SPW Économie — Home automation equipment grant](https://economie.wallonie.be/demandes/3890_beneficier-d-une-prime-pour-l-installation-d-equipements-de-domotique.html) — 40% of eligible spending, capped at €400, for smart energy metering and management equipment.
 - [SPW Énergie — Walloon Energy Desks](https://energie.wallonie.be/home/contacts/guichets-energie-wallonie.html) — 16 offices and 40 consultants, personalised, neutral and entirely free technical advice, freephone 1718.
 - [I am Beezy — Electricity prices in Belgium 2026: five suppliers compared](https://blog.iambeezy.app/fr/prix-electricite-belgique-comparatif-5-fournisseurs-kwh-be-2026/) — gap between offers exceeding €200 a year for a 3,500 kWh profile (May 2026).

@@ -2,6 +2,7 @@
 layout: post
 title: "Verteilungstarife in der Wallonie: 5 im Vergleich"
 date: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric von OptimCE"
 excerpt: "Bei gleichem Verbrauch unterscheidet sich der Netzanteil der Stromrechnung in der Wallonie um fast ein Viertel, je nach Netzbetreiber: 400 € im Jahr bei der AIEG, 495 € bei der AIESH für 3 500 kWh. Die Rechnung auf Grundlage der Profile der CWaPE, im Zweitarif und im Impact-Tarif, die Gründe für den Abstand und was Sie tun können, statt den Netzbetreiber zu wechseln."
 description: "Stromverteilungstarife in der Wallonie: was derselbe Haushalt 2026 bei ORES, RESA, AIEG, AIESH und REW zahlt, und woher die Unterschiede kommen."
@@ -130,6 +131,8 @@ Wenn sich der Verbrauch verdoppelt, verdoppelt sich auch der Abstand in Euro.
 *Annahmen: Profile P_DcVE1 (7 380 kWh, Laden zu Hause) und P_DcPAC (7 502 kWh, Luft-Wasser-Wärmepumpe) der CWaPE; Spalten „Zweitarif“ ohne Änderung, Spalten „Impact verlagert“ mit der von der CWaPE berechneten Verlagerung. Verteilung pro Jahr, einschließlich Mehrwertsteuer, ohne Übertragung.*
 
 Beim Elektroauto liegen im Zweitarif 167 € zwischen der AIEG und der AIESH. Ein Haushalt der AIESH, der zum Impact-Tarif wechselt und nachts lädt, zahlt aber 617 €, weniger als ein Haushalt der AIEG, der im Zweitarif bleibt und nichts ändert (697 €).
+
+Für die Wärmepumpe allein, ohne den übrigen Haushalt, stehen die Rechnung je Formel und der Ertrag des Vorheizens in [„Wärmepumpe: Was sie auf der Stromrechnung kostet“](/de/ratgeber/waermepumpe-stromrechnung/).
 
 ### Prosumer ohne Smart Meter
 

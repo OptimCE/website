@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: nl
 ref: why-electricity-bill-stays-high
 pillar: facture-electricite
-last_modified_at: 2026-08-05 10:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /nl/gidsen/waarom-elektriciteitsfactuur-hoog-blijft-belgie/
 faq:
   - q: "Waarom daalt mijn elektriciteitsfactuur niet terwijl de energieprijzen zijn gezakt?"
@@ -19,7 +19,7 @@ faq:
   - q: "Stijgen de nettarieven in België in 2026?"
     a: "In twee van de drie gewesten. In Wallonië wordt de stijging van de distributiekosten geschat op 4 tot 8 % voor een gemiddelde tweevoudige afnemer, of ongeveer 305 tot 387 euro per jaar. In Brussel gaat het om ongeveer 6 %, of 25 euro meer per jaar, met een capaciteitsterm bij Sibelga die 14 % hoger gaat. In Vlaanderen dalen de distributienettarieven voor elektriciteit daarentegen met ongeveer 4 %, een twintigtal euro minder per jaar. Nettarieven zijn dus geen eenrichtingsverkeer."
   - q: "Dalen de accijnzen op elektriciteit in 2026?"
-    a: "Ja. De programmawet die de Kamer op 29 mei 2026 goedkeurde, verlaagt de accijns op elektriciteit van 50,33 euro per MWh naar 46 euro per MWh op 1 augustus 2026, met een dalend traject tot 2029, en schaft de energiebijdrage af. Maar de grootteorde is bescheiden: ongeveer 40 euro besparing per jaar voor een standaardgezin tegen 2029, tot 110 euro met een warmtepomp en een elektrische wagen. Tegelijk stijgen de accijnzen op gas en stookolie."
+    a: "Ja. De programmawet die de Kamer op 29 mei 2026 goedkeurde, verlaagt de accijns op elektriciteit van 50,33 euro per MWh naar 46 euro per MWh op 1 augustus 2026, met een dalend traject tot 2029, en schaft de energiebijdrage af. Maar de grootteorde is bescheiden: ongeveer 40 euro besparing per jaar voor een standaardgezin tegen 2029, tot 110 euro met een warmtepomp en een elektrische wagen. Tegelijk stijgen de accijnzen op gas en stookolie. De wet van 25 oktober 2026 versnelde de daling daarna: 42,20 €/MWh sinds 1 november 2026, daarna 39,20 € in 2027, 36,20 € in 2028 en 34,20 € in 2029. De raming van 40 €, gemaakt op het vroegere traject, is dus een minimum."
   - q: "Hoe weet ik of ik te veel betaal voor mijn elektriciteit?"
     a: "Vergelijk uw contract. Het is het enige echt concurrentiële blok van de factuur, en het verschil tussen het goedkoopste en het duurste aanbod loopt op tot meer dan 200 euro per jaar voor een typisch gezin van 3 500 kWh. Controleer daarna uw tariefformule voor het net — enkelvoudig, tweevoudig of incentiverende tarifering — en het moment waarop u verbruikt, want in Wallonië veranderen de nieuwe uurblokken van 2026 en het Impact-tarief de rekening voor grote verplaatsbare verbruikers."
   - q: "Verlaagt energiedelen de nettarieven en de taksen?"
@@ -122,7 +122,7 @@ Het derde blok — ongeveer een kwart van de factuur — is het meest ondoorzich
 
 Vandaag bedraagt de accijns op elektriciteit **50,33 €/MWh**, wat neerkomt op ongeveer **166 € per jaar** voor een gezin van 3 500 kWh, op een gemiddelde factuur van 1 200 € (Test-Aankoop, februari 2026). De programmawet die de Kamer op **29 mei 2026** goedkeurde, organiseert een verschuiving van accijnzen van elektriciteit naar fossiele brandstoffen: op **1 augustus 2026** zakt de accijns op elektriciteit naar **46 €/MWh** en blijft die dalen tot 2029, terwijl de accijnzen op gas en stookolie stijgen (RTBF, juni 2026). Dezelfde hervorming **schaft de energiebijdrage af** ([Inforgazelec](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/), juni 2026).
 
-Een punt van eerlijkheid: **de gepubliceerde trajecten stemmen niet overeen van bron tot bron** voor de bedragen jaar per jaar, afhankelijk van of ze de totale accijns betreffen of alleen de bijzondere accijns nadat de energiebijdrage erin is opgenomen. We vermelden hier dus enkel de trap van augustus 2026 en de richting van de daling. Voor een bedrag waarop u zich kunt beroepen, verwijzen we naar de tarieven die de [FOD Financiën](https://finances.belgium.be/nl/douane_accijnzen) publiceert.
+**Bijgewerkt op 2 december 2026.** Het traject ligt nu wettelijk vast. De bijzondere accijns op elektriciteit voor gezinnen bedraagt 46 €/MWh sinds 1 augustus 2026 ([programmawet van 30 mei 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel)), daarna volgens de [wet van 25 oktober 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel), op 30 oktober bekendgemaakt in het Belgisch Staatsblad, **42,20 €/MWh sinds 1 november 2026**, 39,20 € in 2027, 36,20 € in 2028 en 34,20 € in 2029. Beschermde afnemers betalen 1 €/MWh.
 
 Wat wél vaststaat, is de grootteorde voor een gezin: ongeveer **40 € besparing per jaar tegen 2029**, en tot **110 €** voor een gezin met een warmtepomp en een elektrische wagen — maar **40 tot 80 € meer per jaar op gas vanaf 2026** (Engie, februari 2026). Econoom Philippe Defeyt vat het onomwonden samen: bedragen zo klein dat ze “verloren gaan in de andere schommelingen” (RTBF, juni 2026). Zet dat naast de 25 € stijging van de Brusselse netkosten of de 4 tot 8 % in Wallonië, en de rekening is snel gemaakt.
 
@@ -199,7 +199,7 @@ In twee van de drie gewesten. In **Wallonië** wordt de stijging van de distribu
 
 ### Dalen de accijnzen op elektriciteit in 2026?
 
-Ja. De programmawet die de Kamer op 29 mei 2026 goedkeurde, verlaagt de accijns op elektriciteit van **50,33 €/MWh naar 46 €/MWh op 1 augustus 2026**, met een dalend traject tot 2029, en schaft de energiebijdrage af. Maar de grootteorde is bescheiden: ongeveer **40 € besparing per jaar** voor een standaardgezin tegen 2029, tot 110 € met een warmtepomp en een elektrische wagen. Tegelijk stijgen de accijnzen op gas en stookolie.
+Ja. De programmawet die de Kamer op 29 mei 2026 goedkeurde, verlaagt de accijns op elektriciteit van **50,33 €/MWh naar 46 €/MWh op 1 augustus 2026**, met een dalend traject tot 2029, en schaft de energiebijdrage af. Maar de grootteorde is bescheiden: ongeveer **40 € besparing per jaar** voor een standaardgezin tegen 2029, tot 110 € met een warmtepomp en een elektrische wagen. Tegelijk stijgen de accijnzen op gas en stookolie. De wet van 25 oktober 2026 versnelde de daling daarna: 42,20 €/MWh sinds 1 november 2026, daarna 39,20 € in 2027, 36,20 € in 2028 en 34,20 € in 2029. De raming van 40 €, gemaakt op het vroegere traject, is dus een minimum.
 
 ### Hoe weet ik of ik te veel betaal voor mijn elektriciteit?
 
@@ -221,6 +221,7 @@ Als algemene regel **niet**. De CWaPE is expliciet: alle netkosten, samen met de
 - [Test-Aankoop — Incentiverende tarifering van elektriciteit in Wallonië](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/dossier/tarification-incitative-electricite) — +8 % distributienettarieven in 2026, nieuwe uurblokken, ECO/MEDIUM/PIC en het becijferde geval van de elektrische boiler (november 2025).
 - [Test-Aankoop — De gevolgen van de accijnshervorming](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/news/belgique-reforme-accises-consequences-facture-energie) — accijns van 50,33 €/MWh, of 166 € per jaar voor 3 500 kWh, op een gemiddelde factuur van 1 200 € (februari 2026).
 - [RTBF — Wat gaat de accijnshervorming u kosten?](https://www.rtbf.be/article/gaz-mazout-electricite-combien-la-reforme-des-accises-sur-l-energie-va-t-elle-vous-couter-testez-notre-calculateur-11737675) — stemming in de Kamer op 29 mei 2026, inwerkingtreding op 1 augustus 2026, overgang naar 46 €/MWh en traject tot 2029 (juni 2026).
+- [Justel — Wet van 25 oktober 2026 betreffende de energienorm](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel) en [Justel — Programmawet van 30 mei 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel) — bijzondere accijns op elektriciteit voor gezinnen: 46 €/MWh op 1 augustus 2026, 42,20 €/MWh op 1 november 2026, daarna 39,20, 36,20 en 34,20 €/MWh van 2027 tot 2029. Geraadpleegd op 2 december 2026.
 - [Inforgazelec — Hervorming van de bijzondere accijns en afschaffing van de energiebijdrage](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/) — afschaffing van de energiebijdrage in augustus 2026 en een afwijkend traject voor de bijzondere accijns (juni 2026).
 - [Inforgazelec — Nettarieven in Brussel in 2026](https://www.inforgazelec.be/fr/tarifs-reseau-bruxelles-2026/) — Sibelga aan 5,72 en 3,43 c€/kWh, capaciteitsterm aan 47,24 € (+14 %), transmissie Elia aan 2,144 c€/kWh (januari 2026).
 - [Engie — Energie 2026: wat verandert voor uw budget](https://www.engie.be/fr/blog/agir-pour-la-planete/energie-2026-changements-budget/) — evoluties 2026 per gewest (+4 tot 8 % in Wallonië, +6 % in Brussel, −4 % in Vlaanderen) en effect van de accijnzen per gezinsprofiel (februari 2026).

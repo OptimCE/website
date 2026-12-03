@@ -8,12 +8,12 @@ ref: pillar-facture-electricite
 pillar: facture-electricite
 permalink: /en/guides/electricity-bill/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-02
 sections:
   - title: "Understanding your bill"
     refs: [why-electricity-bill-stays-high, read-electricity-bill-belgium, regularisation-bill-too-high]
   - title: "Reducing your bill"
-    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
+    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, heat-pump-electricity-bill, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
   - title: "Support and the origin of your electricity"
     refs: [energy-poverty-wallonia-support, green-electricity-claims, local-electricity-short-circuit]
 ---
@@ -25,7 +25,7 @@ To reduce it, order matters and the savings do not add up; [our costed Walloon l
 
 - first check your entitlement to the social tariff, automatic for most of those entitled — but increased-reimbursement status alone no longer qualifies;
 - then compare your offer, the only truly negotiable block, on a public comparison tool (CompaCWaPE, CREG Scan);
-- shift before you cut: in Wallonia, the middle of the day is now off-peak on the dual-rate tariff, and the optional Impact tariff rewards genuine shifting.
+- shift before you cut: in Wallonia, the middle of the day is now off-peak on the dual-rate tariff, and the optional Impact tariff rewards genuine shifting, including for [a heat pump]({{ "heat-pump-electricity-bill" | ref_url }}), which adds about 4,000 kWh a year.
 
 Energy sharing comes on top: a share of local output is allocated to you and billed at a price agreed between participants, without switching supplier or installing anything. It only acts on the energy component of the shared kilowatt-hours, with network costs and taxes still due. In Wallonia, only sharing within the same building earns an 80 % reduction on the proportional terms of the network tariff, and a household on the social tariff must give it up on the shared portion. Peer-to-peer sharing between neighbours, for its part, remains inoperative in Wallonia for lack of an implementing order. Also check your supplier's possible fees: they can wipe out the gain on small volumes. [Our regional test]({{ "cheaper-electricity-without-switching-supplier" | ref_url }}) shows where sharing is available; with an OptimCE account, the application's community directory shows the operations their managers have made public.
 

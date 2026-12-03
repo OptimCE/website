@@ -8,12 +8,12 @@ ref: pillar-facture-electricite
 pillar: facture-electricite
 permalink: /guides/facture-electricite/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-02
 sections:
   - title: "Comprendre sa facture"
     refs: [why-electricity-bill-stays-high, read-electricity-bill-belgium, regularisation-bill-too-high]
   - title: "Réduire sa facture"
-    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
+    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, heat-pump-electricity-bill, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
   - title: "Aides et origine de l'électricité"
     refs: [energy-poverty-wallonia-support, green-electricity-claims, local-electricity-short-circuit]
 ---
@@ -25,7 +25,7 @@ Pour la réduire, l'ordre compte et les gains ne s'additionnent pas ; [nos levie
 
 - vérifiez d'abord votre droit au tarif social, automatique pour la plupart des ayants droit — mais le seul statut BIM n'y donne plus droit ;
 - comparez ensuite votre offre, seul bloc réellement négociable, sur un comparateur public (CompaCWaPE, CREG Scan) ;
-- déplacez avant de réduire : en Wallonie, le milieu de journée est désormais en heures creuses du bihoraire, et le tarif Impact, optionnel, récompense le déplacement réel.
+- déplacez avant de réduire : en Wallonie, le milieu de journée est désormais en heures creuses du bihoraire, et le tarif Impact, optionnel, récompense le déplacement réel, y compris pour [une pompe à chaleur]({{ "heat-pump-electricity-bill" | ref_url }}), qui ajoute environ 4 000 kWh par an.
 
 Le partage d'énergie s'y ajoute : une part d'une production locale vous est attribuée et facturée à un prix convenu entre participants, sans changer de fournisseur ni rien installer. Il n'agit que sur la composante énergie des kilowattheures partagés, coûts de réseau et taxes restant dus. En Wallonie, seul le partage au sein d'un même bâtiment bénéficie d'une réduction de 80 % sur les termes proportionnels du tarif de réseau, et un ménage au tarif social doit y renoncer sur la part partagée. Le pair-à-pair entre voisins reste, lui, inopérant en Wallonie, faute d'arrêté d'exécution. Vérifiez aussi les frais éventuels de votre fournisseur : ils peuvent annuler le gain sur de petits volumes. [Notre test des régions]({{ "cheaper-electricity-without-switching-supplier" | ref_url }}) montre où le partage est accessible ; avec un compte OptimCE, l'annuaire des communautés de l'application montre les opérations que leurs gestionnaires ont rendues publiques.
 

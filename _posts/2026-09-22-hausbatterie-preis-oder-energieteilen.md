@@ -2,6 +2,7 @@
 layout: post
 title: "Hausbatterie: Preis und Alternative"
 date: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric von OptimCE"
 excerpt: "Eine Hausbatterie mit 5 kWh kostet 850 € je installierter Kilowattstunde, eine mit 15 kWh nur 600. Das ist die einzige belgische Preisübersicht einer Organisation, die nichts verkauft. Keine der drei Regionen zahlt eine Prämie. Und in Wallonien kann die Meldung dieser Batterie an den Netzbetreiber — eine gesetzliche Pflicht, keine Wahl — den Kompensationszyklus einer Anlage von vor 2024 unterbrechen, je nachdem, welchem Netzbetreiber Sie zugeordnet sind. Der Regulator hat das am 26. März 2026 schwarz auf weiß festgehalten. Bleibt die Frage, die niemand stellt: und wenn Sie bereits teilen?"
 description: "850 € je Kilowattstunde, keine Prämie, und eine Pflichtmeldung, die Ihre Kompensation unterbrechen kann. Was eine Hausbatterie wirklich kostet."
@@ -269,7 +270,7 @@ Eine Warnung ist allerdings für Prosumer unter der Kompensation angebracht: Die
 
 **Die Autonomie bei einem Stromausfall.** Einige Stunden ohne Netz durchhalten zu wollen, ist ein berechtigtes Bedürfnis. Es ist schlicht keine Rentabilitätsrechnung, und es sollte wie eine Versicherung budgetiert werden: Von einer Versicherung verlangt niemand, dass sie sich amortisiert. Beachten Sie allerdings, dass nicht jede Batterie den Inselbetrieb beherrscht — das ist eine Option, und oft eine kostenpflichtige.
 
-**Ein sehr großer verschiebbarer Verbrauch.** Wärmepumpe, zu Hause geladenes Elektroauto, Schwimmbad: Ab einem bestimmten Volumen wird der Überschussvorrat groß genug, damit eine Batterie das ganze Jahr über voll ausgelastet arbeitet. Die Rechnung ändert sich, und sie ist mit Ihren eigenen Zahlen neu aufzustellen, nicht mit unseren.
+**Ein sehr großer verschiebbarer Verbrauch.** Wärmepumpe, zu Hause geladenes Elektroauto, Schwimmbad: Ab einem bestimmten Volumen wird der Überschussvorrat groß genug, damit eine Batterie das ganze Jahr über voll ausgelastet arbeitet. Die Rechnung ändert sich, und sie ist mit Ihren eigenen Zahlen neu aufzustellen, nicht mit unseren. Bei einer Wärmepumpe gibt es eine jahreszeitliche Einschränkung: Sie verbraucht vor allem im Winter, wenn der Überschuss fehlt, wie [„Wärmepumpe: Was sie auf der Stromrechnung kostet“](/de/ratgeber/waermepumpe-stromrechnung/) zeigt.
 
 **Was kein Argument ist.** Der Ersatz eines unterdimensionierten Anschlusses, das Kappen der Leistungsspitze in Wallonien — wo der Kapazitätsterm für Haushalte bei 0 €/kW liegt — oder die Vorstellung, eine Batterie befreie vom Prosumertarif. Keines der drei trägt.
 

@@ -2119,6 +2119,33 @@
     en: []
     de: []
     nl: []
+- slug: pompe-a-chaleur
+  page_slug:
+    fr: pompe-a-chaleur
+    en: heat-pump
+    de: waermepumpe
+    nl: warmtepomp
+  categorie: technique
+  pilier: facture-electricite
+  tags: [chauffage, pompe-a-chaleur, rendement]
+  source_nom: "Énergie+"
+  source_url: "https://energieplus-lesite.be/concevoir/chauffage/chauffage-par-pompe-a-chaleur/choisir-la-source-de-chaleur/"
+  terme:
+    fr: "Pompe à chaleur"
+    en: "Heat pump"
+    de: "Wärmepumpe"
+    nl: "Warmtepomp"
+  definition:
+    fr: "Appareil de chauffage qui prélève de la chaleur dans l'air extérieur, le sol ou l'eau et la restitue dans le logement, pour le chauffage et souvent l'eau chaude. Il consomme de l'électricité pour ce transfert, environ trois fois moins que la chaleur fournie pour une pompe air-eau mesurée sur le terrain. Sa consommation se concentre en hiver."
+    en: "A heating appliance that takes heat from the outdoor air, the ground or water and releases it inside the home, for space heating and often hot water. It uses electricity for this transfer, about three times less than the heat it delivers for an air-to-water heat pump measured in the field. Its consumption is concentrated in winter."
+    de: "Heizgerät, das der Außenluft, dem Boden oder dem Wasser Wärme entzieht und sie im Haus abgibt, für die Heizung und oft das Warmwasser. Für diese Übertragung verbraucht es Strom, bei im Feld gemessenen Luft-Wasser-Wärmepumpen etwa ein Drittel der gelieferten Wärme. Sein Verbrauch konzentriert sich auf den Winter."
+    nl: "Verwarmingstoestel dat warmte onttrekt aan de buitenlucht, de bodem of water en die in de woning afgeeft, voor de verwarming en vaak het warm water. Voor die overdracht verbruikt het elektriciteit, bij in de praktijk gemeten lucht-waterwarmtepompen ongeveer een derde van de geleverde warmte. Het verbruik concentreert zich in de winter."
+  alias:
+    fr: ["pompes à chaleur"]
+    en: ["heat pumps"]
+    de: ["Wärmepumpen"]
+    nl: ["warmtepompen"]
+
 - slug: pouvoir-organisateur
   page_slug:
     fr: pouvoir-organisateur
@@ -2186,10 +2213,10 @@
     de: "Wohnungsprämie"
     nl: "Woonpremie"
   definition:
-    fr: "Aide régionale wallonne à la rénovation du logement, conditionnée à un audit logement préalable. Le régime de soutien temporaire court jusqu'au 30 septembre 2026 ; un nouveau régime articulé autour du Rénopack et du Rénoprêt doit prendre le relais au 1er octobre 2026."
-    en: "Walloon regional support for home renovation, conditional on a prior housing audit. The temporary support scheme runs until 30 September 2026; a new scheme built around the Rénopack and Rénoprêt is due to take over on 1 October 2026."
-    de: "Wallonische Regionalbeihilfe für die Wohnungsrenovierung, die ein vorheriges Wohnungsaudit voraussetzt. Die befristete Förderregelung läuft bis zum 30. September 2026; eine neue Regelung rund um Rénopack und Rénoprêt soll am 1. Oktober 2026 übernehmen."
-    nl: "Waalse gewestelijke steun voor woningrenovatie, afhankelijk van een voorafgaande woningaudit. De tijdelijke steunregeling loopt tot 30 september 2026; een nieuwe regeling rond de Rénopack en de Rénoprêt zou het op 1 oktober 2026 moeten overnemen."
+    fr: "Ancienne aide régionale wallonne à la rénovation du logement, conditionnée à un audit logement préalable. Son dernier régime, temporaire, a pris fin le 30 septembre 2026 ; depuis le 1er octobre 2026, l'aide passe par les prêts Rénopack et Rénoprêt, réservés aux logements au label PEB G, F ou E."
+    en: "Former Walloon regional support for home renovation, conditional on a prior housing audit. Its last, temporary scheme ended on 30 September 2026; since 1 October 2026, support comes through the Rénopack and Rénoprêt loans, reserved for homes with an EPC label of G, F or E."
+    de: "Frühere wallonische Regionalbeihilfe für die Wohnungsrenovierung, die ein vorheriges Wohnungsaudit voraussetzte. Ihre letzte, befristete Regelung ist am 30. September 2026 ausgelaufen; seit dem 1. Oktober 2026 läuft die Förderung über die Darlehen Rénopack und Rénoprêt, die Wohnungen mit Energieausweis G, F oder E vorbehalten sind."
+    nl: "Vroegere Waalse gewestelijke steun voor woningrenovatie, afhankelijk van een voorafgaande woningaudit. De laatste, tijdelijke regeling liep af op 30 september 2026; sinds 1 oktober 2026 loopt de steun via de leningen Rénopack en Rénoprêt, voorbehouden aan woningen met EPB-label G, F of E."
   alias:
     fr: ["primes Habitation"]
     en: ["Habitation grants"]
@@ -2458,6 +2485,33 @@
     en: ["power diverter", "surplus diverter"]
     de: ["Überschussregler", "Solar-Router"]
     nl: ["overschotsturing", "zonne-router"]
+
+- slug: scop
+  page_slug:
+    fr: coefficient-de-performance-saisonnier
+    en: seasonal-coefficient-of-performance
+    de: jahresarbeitszahl
+    nl: seizoensprestatiecoefficient
+  categorie: technique
+  pilier: facture-electricite
+  tags: [rendement, pompe-a-chaleur, chauffage]
+  source_nom: "Règlement (UE) n° 813/2013"
+  source_url: "https://eur-lex.europa.eu/eli/reg/2013/813/oj"
+  terme:
+    fr: "Coefficient de performance saisonnier"
+    en: "Seasonal coefficient of performance"
+    de: "Jahresarbeitszahl"
+    nl: "Seizoensgebonden prestatiecoëfficiënt"
+  definition:
+    fr: "Rendement moyen d'une pompe à chaleur sur toute une saison de chauffe : la chaleur fournie divisée par l'électricité consommée sur l'année. Celui des fiches produits est mesuré selon le règlement européen 813/2013, dans le climat de Strasbourg, pour une eau de chauffage à 35 °C ou à 55 °C. Sur le terrain, les pompes air-eau mesurées tournent autour de 3."
+    en: "The average efficiency of a heat pump over a whole heating season: the heat delivered divided by the electricity used over the year. The figure on product sheets is measured under EU Regulation 813/2013, in the climate of Strasbourg, with heating water at 35 °C or 55 °C. In the field, the air-to-water heat pumps measured average around 3."
+    de: "Durchschnittliche Effizienz einer Wärmepumpe über eine ganze Heizperiode: die gelieferte Wärme geteilt durch den im Jahr verbrauchten Strom. Der Wert auf Produktdatenblättern (SCOP) wird nach der EU-Verordnung 813/2013 im Klima von Straßburg bei 35 °C oder 55 °C Heizwassertemperatur gemessen. Im Feld gemessene Luft-Wasser-Wärmepumpen liegen um 3."
+    nl: "Gemiddeld rendement van een warmtepomp over een volledig stookseizoen: de geleverde warmte gedeeld door de elektriciteit die over het jaar wordt verbruikt. De waarde op productfiches wordt gemeten volgens de Europese verordening 813/2013, in het klimaat van Straatsburg, met verwarmingswater van 35 °C of 55 °C. In de praktijk gemeten lucht-waterwarmtepompen liggen rond 3."
+  alias:
+    fr: ["SCOP"]
+    en: ["SCOP"]
+    de: ["SCOP", "JAZ"]
+    nl: ["SCOP", "seizoensprestatiefactor"]
 
 - slug: sibelga
   page_slug:

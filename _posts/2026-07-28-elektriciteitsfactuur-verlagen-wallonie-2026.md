@@ -2,9 +2,9 @@
 layout: post
 title: "Elektriciteitsfactuur verlagen: Wallonië 2026"
 date: 2026-07-28 10:00:00 +0200
-last_modified_at: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric van OptimCE"
-excerpt: "Officiële vergelijker, nieuw Impact-tarief, sociaal tarief, premiedeadline van 30 september, zelfverbruik en energiedelen: tien Waalse hefbomen, berekend op basis van de door de CWaPE goedgekeurde ORES-tarieflijst 2026. Zes ervan kosten niets. Voor elke hefboom de realistische jaarwinst, de voorwaarde en de doorlooptijd."
+excerpt: "Officiële vergelijker, nieuw Impact-tarief, sociaal tarief, Rénopack en Rénoprêt, zelfverbruik en energiedelen: tien Waalse hefbomen, berekend op basis van de door de CWaPE goedgekeurde ORES-tarieflijst 2026. Zes ervan kosten niets. Voor elke hefboom de realistische jaarwinst, de voorwaarde en de doorlooptijd."
 description: "Tien concrete, becijferde en gestaafde hefbomen om uw elektriciteitsfactuur in Wallonië te verlagen in 2026 — van de officiële vergelijker tot energiedelen."
 tags: [guide, administrative, community]
 lang: nl
@@ -18,8 +18,8 @@ faq:
     a: "Het is het stimulerende distributietarief dat sinds 2026 in Wallonië beschikbaar is. Het verdeelt de dag in drie blokken: ECO van 11 tot 17 uur en van 1 tot 7 uur, MEDIUM van 7 tot 11 uur en van 22 tot 1 uur, PIC van 17 tot 22 uur, zeven dagen op zeven. Volgens de door de CWaPE goedgekeurde ORES-tarieflijst 2026 bedraagt de proportionele term 2,71 c€/kWh in ECO, 8,13 in MEDIUM en 13,54 in PIC — een verhouding van één op vijf. Het tarief is optioneel, omkeerbaar en voorbehouden aan aansluitingen tot 56 kVA met een digitale meter waarvan de communicatiefunctie geactiveerd is. Het beloont werkelijke verschuiving: een gezin waarvan het verbruik zich tussen 17 en 22 uur concentreert, zou meer betalen."
   - q: "Wat zijn de nieuwe uurblokken van het tweevoudig tarief in Wallonië in 2026?"
     a: "Sinds 2026 zijn de blokken elke dag identiek, weekend inbegrepen. Daluren: van 11 tot 17 uur en van 22 tot 7 uur. Piekuren: van 7 tot 11 uur en van 17 tot 22 uur. De daluren beslaan dus 15 van de 24 uren, oftewel 62,5 % van de tijd tegenover 55 % voorheen, en het midden van de dag — wanneer zonnepanelen het meest produceren — verhuist naar de daluren. Verwar deze blokken niet met die van het Impact-tarief, die anders liggen."
-  - q: "Tot wanneer kunt u de Waalse woonpremies aanvragen?"
-    a: "De tijdelijke steunregeling loopt van 14 februari 2025 tot 30 september 2026. Alle aanvragen — audit zowel als werken, eindfactuur inbegrepen — moeten uiterlijk op die datum ingediend zijn. Een woningaudit die onder deze regeling wordt uitgevoerd, veilig uw rechten voor acht jaar, ook als de werken later volgen. Vanaf 1 oktober 2026 neemt een nieuwe regeling het over, opgebouwd rond een versterkte Rénopack en Rénoprêt, met aangekondigde voorrang voor de minst energiezuinige woningen. Die werd op 16 juli 2026 slechts in eerste lezing goedgekeurd en de definitieve bedragen zijn nog niet gepubliceerd."
+  - q: "Bestaan de Waalse woonpremies nog?"
+    a: "Nee. De tijdelijke steunregeling van de woonpremies liep af op 30 september 2026. Sinds 1 oktober 2026 loopt de Waalse renovatiesteun via twee renteloze leningen: de Rénopack, met een vermindering van het terug te betalen bedrag met 45, 35 of 10 % naargelang het inkomen (50, 40 en 15 % met ecomaterialen), en de Rénoprêt, onder meer voor inkomenscategorie C4. Ze zijn voorbehouden aan woningen met EPB-label G of F waarvan de werken minstens D halen, en aan woningen E die minstens C halen, met een woningaudit van minder dan een jaar oud. Gezinnen die vóór 14 februari 2025 een project startten, kunnen onder voorwaarden nog tot 30 september 2027 een premie aanvragen volgens de vroegere regelingen."
   - q: "Is het prosumententarief duur in Wallonië en kunt u het vermijden?"
     a: "Volgens de ORES-tarieflijst 2026 bedraagt het prosumententarief 80,98 €/kWe netto ontwikkelbaar vermogen, oftewel ongeveer 324 € per jaar exclusief btw voor een installatie van 4 kWe. Het geldt alleen voor prosumenten van wie de meter de werkelijke bruto-afname van het net niet registreert. Met een digitale meter wordt proportioneel aan het werkelijke verbruik gefactureerd, en het totaal van de netkosten wordt afgetopt op het bedrag berekend op de netto-afname vermeerderd met het prosumententarief — het systeem past dus automatisch de voordeligste formule toe. De compensatie blijft verworven tot 31 december 2030 voor installaties die vóór 1 januari 2024 in dienst zijn genomen."
   - q: "Verlaagt energiedelen de factuur in Wallonië echt?"
@@ -47,7 +47,7 @@ Een woord over de cijfers. De meeste artikels over dit onderwerp schrijven ramin
 | 4 | Uw digitale meter activeren | 0 € | onrechtstreeks | aanvraag bij de netbeheerder |
 | 5 | Verbruik verschuiven en afvlakken | 0 tot 400 € | ≈ 100 € en meer | echte flexibiliteit |
 | 6 | Het sociaal tarief laten gelden | 0 € | **≈ 400 €** | statuut van beschermde klant |
-| 7 | Woonpremies en woningaudit | 0 tot 456 € | afhankelijk van de werken | **aanvraag vóór 30/09/2026** |
+| 7 | Rénopack, Rénoprêt en woningaudit | audit financierbaar met de lening | afhankelijk van de werken | **woning met label G, F of E** |
 | 8 | Zonne- en collectief zelfverbruik | investering | **324 €** prosumententarief op het spel | een dak of een gedeeld gebouw |
 | 9 | Energiedelen en gemeenschap | 0 € tot laag | **≈ 145 €** voor 500 gedeelde kWh | een deeloperatie in de buurt |
 | 10 | Energieloketten van Wallonië | 0 € | al het bovenstaande, op uw geval toegepast | één telefoontje |
@@ -127,7 +127,7 @@ De posten die moeiteloos verschuiven en zwaar wegen:
 - **De elektrische boiler** — veruit de beste kandidaat, volledig programmeerbaar, zonder comfortverlies.
 - **Wasmachine, droogkast en vaatwasser** — uitgesteld starten, een functie die elk toestel al vijftien jaar heeft.
 - **De elektrische wagen** — de meest lonende post om te verschuiven, en de gemakkelijkste: 's nachts of midden op de dag laden is een instelling, geen opoffering.
-- **De warmtepomp** — delicater, maar een lichte verschuiving van het voorverwarmen volstaat vaak om uit het PIC-blok te blijven.
+- **De warmtepomp** — delicater, maar een lichte verschuiving van het voorverwarmen volstaat vaak om uit het PIC-blok te blijven. Wat dat oplevert, berekend op het CWaPE-profiel: [“Warmtepomp: hoeveel op uw elektriciteitsfactuur?”](/nl/gidsen/warmtepomp-elektriciteitsfactuur/).
 
 De duurste gewoonte, omgekeerd: **meerdere van die posten tegelijk laten draaien tussen 17 en 22 uur**.
 
@@ -147,17 +147,16 @@ Meteen ook een hardnekkig misverstand uit de wereld, want het circuleert nog vol
 
 De reflex die u zich moet aanmeten: **als uw situatie verandert** — jobverlies, scheiding, ingang van een uitkering, intrek in een sociale woning — springt het sociaal tarief niet altijd vanzelf aan. Dat is een telefoontje waard. En als de factuur al onbetaalbaar is geworden, is het sociaal tarief maar één onderdeel van een ruimer geheel: [“Energiearmoede in Wallonië: welke steun?”](/nl/gidsen/energiearmoede-wallonie-steun/) brengt in kaart wat het OCMW kan openen, van MEBAR tot het Sociaal Verwarmingsfonds.
 
-## 7. Woonpremies: het venster sluit op 30 september 2026
+## 7. Rénopack en Rénoprêt: de woonpremies zijn afgelopen
 
-Dit is de meest concrete deadline van het jaar, en degene die veel Waalse gezinnen te laat zullen ontdekken.
+De regeling van de woonpremies liep af op **30 september 2026** ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)). Sinds **1 oktober 2026** loopt de Waalse renovatiesteun via twee renteloze leningen, toegekend door de Waalse sociale kredietmaatschappij (Société wallonne du Crédit social) of, voor grote gezinnen, door het Fonds du Logement ([Wallonie.be](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre)):
 
-De huidige regeling van de woonpremies is een **tijdelijke steunregeling die loopt van 14 februari 2025 tot 30 september 2026**. Alle aanvragen — audit zowel als werken, **eindfactuur inbegrepen** — moeten uiterlijk op die datum ingediend zijn ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)).
+- de **Rénopack**, waarvan een deel niet moet worden terugbetaald: 45 %, 35 % of 10 % naargelang de inkomenscategorie, verhoogd tot 50, 40 en 15 % als de isolatie met ecomaterialen gebeurt ([besluit van 24 september 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096));
+- de **Rénoprêt**, renteloos of tegen een voorkeurrente, onder meer voor inkomenscategorie C4.
 
-Het verplichte doorgangspunt is de **woningaudit**: een erkende auditor bezoekt uw woning en stelt een verslag op met een volgorde van de werken. Die audit is voorwaarde voor nagenoeg elke premie; alleen ingrepen aan het dak — dakbedekking, gebinte, isolatie van dak en zolder, opvang van regenwater — zijn ervan vrijgesteld. De audit zelf wordt gesubsidieerd, met een premie die varieert naargelang de inkomenscategorie.
+De steun is voortaan voorbehouden aan **slecht geïsoleerde woningen**: woningen met EPB-label G of F waarvan de werken minstens D halen, en woningen E die minstens C halen. De **woningaudit**, uitgevoerd of bijgewerkt minder dan een jaar vóór de aanvraag, legt het vertreklabel en de werken vast; ze kan zelf met de lening worden gefinancierd. Voor categorie C1 kan de kredietverstrekker het label zonder recente audit schatten.
 
-**Wat telt als u twijfelt:** een audit uitgevoerd onder de huidige regeling **veiligstelt uw rechten voor acht jaar**. U bent dus niet verplicht de werken vóór de vervaldatum uit te voeren — maar u moet de procedure wel in gang hebben gezet.
-
-Vanaf **1 oktober 2026** neemt een nieuwe regeling het over, opgebouwd rond een versterkte Rénopack en Rénoprêt — een lening aan 0 % waarvan een deel van het kapitaal wordt kwijtgescholden, in plaats van een rechtstreekse premie — met aangekondigde voorrang voor de minst energiezuinige woningen. Een bedenking uit eerlijkheid: **die nieuwe regeling werd op 16 juli 2026 slechts in eerste lezing goedgekeurd door de Waalse Regering.** De definitieve bedragen, plafonds en modaliteiten zijn nog niet gepubliceerd. Neem geen investeringsbeslissing op basis van de cijfers die circuleren: ga de stand van de tekst na op het moment dat u dit leest.
+Gezinnen die vóór 14 februari 2025 een project startten, kunnen onder voorwaarden nog tot **30 september 2027** een premie aanvragen volgens de vroegere regelingen ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires)).
 
 ## 8. Zelfverbruik: de graad telt meer dan het vermogen
 
@@ -204,7 +203,7 @@ De Waalse Overheidsdienst houdt **16 loketten verspreid over het hele Gewest en 
 
 Wat ze doen, en wat weinigen weten: antwoorden op vragen over verwarming, isolatie, hernieuwbare productie en elektrische toestellen; **leveranciersopties simuleren**; een investering in zonnepanelen beoordelen; een vergunningsaanvraag opvolgen; en soms bij u langskomen. Het eerste contact verloopt via het groene nummer **1718**.
 
-Als u uit dit artikel maar één telefoontje pleegt, laat het dan dat zijn — zeker vóór 30 september voor de premies.
+Als u uit dit artikel maar één telefoontje pleegt, laat het dan dat zijn — zeker als u een Rénopack overweegt: de Guichets Énergie horen bij de diensten die aanvragers begeleiden.
 
 ## Wat u moet onthouden
 
@@ -212,7 +211,7 @@ Er bestaat geen enkele ingreep die een Waalse factuur halveert. Er bestaat wel e
 
 1. **Vandaag, gratis** — ga uw recht op het sociaal tarief na, en vergelijk daarna uw aanbod op CompaCWaPE. Die twee stappen kosten een uur en dekken de hoogste bedragen van dit hele artikel.
 2. **Deze week** — vraag de activering van uw digitale meter aan, en kijk daarna of het herziene tweevoudig tarief dan wel het Impact-tarief bij uw uren past. Een geherprogrammeerde boiler is ongeveer 124 € per jaar waard.
-3. **Vóór 30 september 2026** — staan er werken in uw plannen, hoe ver weg ook, laat dan de woningaudit uitvoeren. Die veiligstelt uw rechten acht jaar lang.
+3. **Vóór werken** — heeft uw woning label G, F of E, laat dan de woningaudit uitvoeren: die opent de Rénopack of Rénoprêt en mag bij de aanvraag niet ouder zijn dan een jaar.
 4. **Pas daarna** — zelfverbruik, opslag, energiedelen. Dat zijn de meest structurele hefbomen, maar ook de traagste, en ze laten zich veel beter dimensioneren zodra de eerste vier geregeld zijn.
 
 Twee waarschuwingen tot slot. **De winsten stapelen niet**: het sociaal tarief plaatst u al op de beste marktprijs en maakt het vergelijken van aanbiedingen zinloos, en een boiler kunt u maar één keer verschuiven. En **niets hiervan gebeurt automatisch** — niet het Impact-tarief, niet de premies, niet het regionale sociaal tarief, niet het delen. De Waalse factuur beloont het initiatief, niet het geduld.
@@ -237,9 +236,9 @@ Het is het stimulerende distributietarief dat sinds 2026 in Wallonië beschikbaa
 
 Sinds 2026 zijn de blokken elke dag identiek, weekend inbegrepen. **Daluren: van 11 tot 17 uur en van 22 tot 7 uur. Piekuren: van 7 tot 11 uur en van 17 tot 22 uur.** De daluren beslaan dus 15 van de 24 uren, oftewel 62,5 % van de tijd tegenover 55 % voorheen, en het midden van de dag — wanneer zonnepanelen het meest produceren — verhuist naar de daluren. Verwar deze blokken niet met die van het Impact-tarief, die anders liggen.
 
-### Tot wanneer kunt u de Waalse woonpremies aanvragen?
+### Bestaan de Waalse woonpremies nog?
 
-De tijdelijke steunregeling loopt van 14 februari 2025 tot **30 september 2026**. Alle aanvragen — audit zowel als werken, eindfactuur inbegrepen — moeten uiterlijk op die datum ingediend zijn. Een woningaudit die onder deze regeling wordt uitgevoerd, **veiligstelt uw rechten voor acht jaar**, ook als de werken later volgen. Vanaf 1 oktober 2026 neemt een nieuwe regeling het over, opgebouwd rond een versterkte Rénopack en Rénoprêt, met aangekondigde voorrang voor de minst energiezuinige woningen. Die werd op 16 juli 2026 slechts in eerste lezing goedgekeurd en de definitieve bedragen zijn nog niet gepubliceerd.
+Nee. De tijdelijke steunregeling van de woonpremies liep af op 30 september 2026. Sinds 1 oktober 2026 loopt de Waalse renovatiesteun via twee renteloze leningen: de Rénopack, met een vermindering van het terug te betalen bedrag met 45, 35 of 10 % naargelang het inkomen (50, 40 en 15 % met ecomaterialen), en de Rénoprêt, onder meer voor inkomenscategorie C4. Ze zijn voorbehouden aan woningen met EPB-label G of F waarvan de werken minstens D halen, en aan woningen E die minstens C halen, met een woningaudit van minder dan een jaar oud. Gezinnen die vóór 14 februari 2025 een project startten, kunnen onder voorwaarden nog tot 30 september 2027 een premie aanvragen volgens de vroegere regelingen.
 
 ### Is het prosumententarief duur in Wallonië en kunt u het vermijden?
 
@@ -260,7 +259,7 @@ Het werkt op de **energiecomponent**, niet op de netkosten of de heffingen, die 
 - [CREG — Energieprijzen voor gezinnen, vaststellingen april 2026](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — stijging van 16,40 % van de energiecomponent van vaste contracten in één maand en risicopremie vast tegenover variabel tot 50 %.
 - [ORES — Impact, een nieuw tarief voor flexibele verbruikers](https://www.ores.be/comprendre-ma-facture/impact) — drie uurblokken, toegangsvoorwaarden, optioneel karakter en een besparingsvoorbeeld van 224 € voor een flexibel gezin ten opzichte van het enkelvoudig tarief.
 - [ORES — Fotovoltaïsche installaties in dienst genomen vóór 1 januari 2024](https://www.ores.be/particulier/compensation-avant-0101) — automatische compensatie tot 31 december 2030, forfaitair of proportioneel tarief naargelang de meter, en automatische toepassing van de voordeligste formule.
-- [SPW Logement — Woonpremies, tijdelijke steunregeling 14.02.2025 – 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — indieningstermijn, rol van de woningaudit en werken die ervan vrijgesteld zijn.
+- [SPW Logement — Woonpremies, tijdelijke steunregeling 14.02.2025 – 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — einde van de regeling op 30 september 2026. [SPW Logement — Premies voor werken: de nieuwe overgangsmaatregelen](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires) — aanvragen volgens de vroegere regelingen tot 30 september 2027 voor projecten gestart vóór 14 februari 2025. [Wallex — Besluit van de Waalse Regering van 24 september 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) en [Wallonie.be — Het nieuwe steunstelsel treedt in werking op 1 oktober](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre) — Rénopack en Rénoprêt, beoogde EPB-labels, verminderingspercentages, audit van minder dan een jaar, begeleiding door de Guichets Énergie. Geraadpleegd op 2 december 2026.
 - [SPW Économie — Premie voor de installatie van domotica-apparatuur](https://economie.wallonie.be/demandes/3890_beneficier-d-une-prime-pour-l-installation-d-equipements-de-domotique.html) — 40 % van de in aanmerking komende uitgaven, geplafonneerd op 400 €, voor apparatuur voor slimme energiemeting en -beheer.
 - [SPW Énergie — Energieloketten van Wallonië](https://energie.wallonie.be/home/contacts/guichets-energie-wallonie.html) — 16 loketten en 40 consulenten, persoonlijk, neutraal en volledig gratis technisch advies, groen nummer 1718.
 - [I am Beezy — Elektriciteitsprijzen in België 2026: vijf leveranciers vergeleken](https://blog.iambeezy.app/fr/prix-electricite-belgique-comparatif-5-fournisseurs-kwh-be-2026/) — verschil tussen aanbiedingen van meer dan 200 € per jaar voor een profiel van 3 500 kWh (mei 2026).

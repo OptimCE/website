@@ -2,9 +2,9 @@
 layout: post
 title: "Stromrechnung senken: Wallonien 2026"
 date: 2026-07-28 10:00:00 +0200
-last_modified_at: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric, OptimCE"
-excerpt: "Offizieller Vergleichsrechner, neuer Impact-Tarif, Sozialtarif, Prämienfrist am 30. September, Eigenverbrauch und Energieteilung: zehn wallonische Hebel, berechnet auf Grundlage der von der CWaPE genehmigten ORES-Tarifliste 2026. Sechs davon kosten nichts. Für jeden Hebel die realistische Jahresersparnis, die Bedingung und die Vorlaufzeit."
+excerpt: "Offizieller Vergleichsrechner, neuer Impact-Tarif, Sozialtarif, Rénopack und Rénoprêt, Eigenverbrauch und Energieteilung: zehn wallonische Hebel, berechnet auf Grundlage der von der CWaPE genehmigten ORES-Tarifliste 2026. Sechs davon kosten nichts. Für jeden Hebel die realistische Jahresersparnis, die Bedingung und die Vorlaufzeit."
 description: "Zehn konkrete, belegte Hebel zur Senkung der Stromrechnung in Wallonien 2026 — vom offiziellen Vergleichsrechner bis zur Energieteilung."
 tags: [guide, administrative, community]
 lang: de
@@ -18,8 +18,8 @@ faq:
     a: "Es ist der seit 2026 in Wallonien verfügbare anreizorientierte Verteilungstarif. Er teilt den Tag in drei Zeitbänder: ECO von 11 bis 17 Uhr und von 1 bis 7 Uhr, MEDIUM von 7 bis 11 Uhr und von 22 bis 1 Uhr, PIC von 17 bis 22 Uhr, sieben Tage die Woche. Nach der von der CWaPE genehmigten ORES-Tarifliste 2026 beträgt der proportionale Term 2,71 c€/kWh in ECO, 8,13 in MEDIUM und 13,54 in PIC — ein Verhältnis von eins zu fünf. Der Tarif ist optional, umkehrbar und Anschlüssen bis 56 kVA mit einem intelligenten Zähler vorbehalten, dessen Kommunikationsfunktion aktiviert ist. Er belohnt tatsächliche Lastverschiebung: Ein Haushalt, dessen Verbrauch sich zwischen 17 und 22 Uhr ballt, zahlt mehr."
   - q: "Wie lauten die neuen Zweitarif-Zeitfenster in Wallonien 2026?"
     a: "Seit 2026 sind die Zeitfenster an allen Tagen gleich, Wochenende eingeschlossen. Schwachlastzeiten: von 11 bis 17 Uhr und von 22 bis 7 Uhr. Hochlastzeiten: von 7 bis 11 Uhr und von 17 bis 22 Uhr. Die Schwachlastzeiten umfassen damit 15 von 24 Stunden, also 62,5 % der Zeit gegenüber zuvor 55 %, und die Tagesmitte — jene Stunden mit der höchsten Solarerzeugung — fällt nun in die Schwachlastzeit. Verwechseln Sie diese Zeitfenster nicht mit denen des Impact-Tarifs, die anders liegen."
-  - q: "Bis wann können die wallonischen Wohnungsprämien beantragt werden?"
-    a: "Die befristete Förderregelung läuft vom 14. Februar 2025 bis zum 30. September 2026. Sämtliche Anträge — Audit wie Arbeiten, Schlussrechnung eingeschlossen — müssen spätestens zu diesem Datum eingereicht werden. Ein unter dieser Regelung durchgeführtes Wohnungsaudit sichert Ihre Ansprüche für acht Jahre, auch wenn die Arbeiten später erfolgen. Ab dem 1. Oktober 2026 übernimmt eine neue Regelung rund um einen verstärkten Rénopack und Rénoprêt, mit angekündigtem Vorrang für die energetisch schwächsten Wohnungen. Sie wurde am 16. Juli 2026 lediglich in erster Lesung angenommen, die endgültigen Beträge liegen noch nicht vor."
+  - q: "Gibt es die Wohnungsprämien in der Wallonie noch?"
+    a: "Nein. Die befristete Förderregelung der Wohnungsprämien ist am 30. September 2026 ausgelaufen. Seit dem 1. Oktober 2026 läuft die regionale Renovierungsförderung über zwei zinslose Darlehen: das Rénopack mit einer Verringerung des Rückzahlungsbetrags um 45, 35 oder 10 % je nach Einkommen (50, 40 und 15 % mit Ökomaterialien) und das Rénoprêt, unter anderem für die Einkommenskategorie C4. Sie sind Wohnungen mit Energieausweis G oder F vorbehalten, deren Arbeiten mindestens D erreichen, sowie Wohnungen E, die mindestens C erreichen, mit einem Wohnungsaudit, das weniger als ein Jahr alt ist. Haushalte, die vor dem 14. Februar 2025 ein Projekt begonnen hatten, können unter Bedingungen noch bis zum 30. September 2027 eine Prämie nach den früheren Regelungen beantragen."
   - q: "Ist der Prosumer-Tarif in Wallonien teuer und lässt er sich vermeiden?"
     a: "Nach der ORES-Tarifliste 2026 beträgt der Prosumer-Tarif 80,98 €/kWe netto verfügbarer Leistung, also rund 324 € jährlich ohne MwSt. für eine 4-kWe-Anlage. Er gilt nur für Prosumer, deren Zähler die tatsächlichen Bruttoentnahmen aus dem Netz nicht erfasst. Mit einem intelligenten Zähler wird proportional zum tatsächlichen Bezug abgerechnet, und die gesamten Netzkosten werden auf den auf Nettoentnahmen berechneten Betrag zuzüglich des Prosumer-Tarifs gedeckelt — das System wendet also automatisch die günstigere Formel an. Die Kompensation bleibt bis zum 31. Dezember 2030 für Anlagen erhalten, die vor dem 1. Januar 2024 in Betrieb genommen wurden."
   - q: "Senkt die Energieteilung die Rechnung in Wallonien wirklich?"
@@ -47,7 +47,7 @@ Ein Wort zu den Zahlen. Die meisten Artikel zum Thema schreiben Schätzungen aus
 | 4 | Intelligenten Zähler aktivieren | 0 € | indirekt | Antrag beim Netzbetreiber |
 | 5 | Verbrauch verschieben und glätten | 0 bis 400 € | ≈ 100 € und mehr | echte Flexibilität |
 | 6 | Sozialtarif geltend machen | 0 € | **≈ 400 €** | Status als geschützter Kunde |
-| 7 | Wohnungsprämien und Wohnungsaudit | 0 bis 456 € | je nach Arbeiten | **Antrag vor dem 30.09.2026** |
+| 7 | Rénopack, Rénoprêt und Wohnungsaudit | Audit über das Darlehen finanzierbar | je nach Arbeiten | **Wohnung mit Label G, F oder E** |
 | 8 | Solarer und kollektiver Eigenverbrauch | Investition | **324 €** Prosumer-Tarif im Spiel | Dach oder geteiltes Gebäude |
 | 9 | Energieteilung und Gemeinschaft | 0 € bis gering | **≈ 145 €** für 500 geteilte kWh | eine Teilungsoperation in der Nähe |
 | 10 | Energieschalter der Wallonie | 0 € | alles Vorstehende, auf Ihren Fall angewandt | ein Anruf |
@@ -127,7 +127,7 @@ Die Verbraucher, die sich mühelos verschieben lassen und stark ins Gewicht fall
 - **Der elektrische Warmwasserboiler** — mit Abstand der beste Kandidat, vollständig programmierbar, ohne Komforteinbuße.
 - **Waschmaschine, Trockner und Geschirrspüler** — Startzeitvorwahl, eine Funktion, die jedes Gerät seit fünfzehn Jahren hat.
 - **Das Elektroauto** — der lohnendste Verbraucher zum Verschieben und der einfachste: Laden in der Nacht oder zur Tagesmitte ist eine Einstellung, kein Verzicht.
-- **Die Wärmepumpe** — heikler, doch ein leicht vorgezogenes Aufheizfenster genügt oft, um das PIC-Band zu verlassen.
+- **Die Wärmepumpe** — heikler, doch ein leicht vorgezogenes Aufheizfenster genügt oft, um das PIC-Band zu verlassen. Was das bringt, berechnet auf dem CWaPE-Profil: [„Wärmepumpe: Was sie auf der Stromrechnung kostet“](/de/ratgeber/waermepumpe-stromrechnung/).
 
 Die teuerste Gewohnheit umgekehrt: **mehrere dieser Verbraucher gleichzeitig zwischen 17 und 22 Uhr laufen zu lassen**.
 
@@ -147,17 +147,16 @@ Ein hartnäckiger Irrtum sei gleich ausgeräumt, denn er kursiert weiterhin star
 
 Der Reflex, den man sich aneignen sollte: **Wenn sich Ihre Lage ändert** — Arbeitsplatzverlust, Trennung, Beginn einer Zulage, Einzug in eine Sozialwohnung — springt der Sozialtarif nicht immer von selbst an. Das ist einen Anruf wert. Und wenn die Rechnung bereits unbezahlbar geworden ist, ist der Sozialtarif nur ein Baustein eines größeren Gefüges: [„Energiearmut in Wallonien: Hilfen im Überblick“](/de/ratgeber/energiearmut-wallonien-hilfen/) verzeichnet, was das ÖSHZ öffnen kann, von MEBAR bis zum Sozialen Heizfonds.
 
-## 7. Wohnungsprämien: Das Fenster schließt sich am 30. September 2026
+## 7. Rénopack und Rénoprêt: Die Wohnungsprämien sind ausgelaufen
 
-Dies ist die konkreteste Frist des Jahres und diejenige, die viele wallonische Haushalte zu spät entdecken werden.
+Die Regelung der Wohnungsprämien ist am **30. September 2026** ausgelaufen ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)). Seit dem **1. Oktober 2026** läuft die regionale Renovierungsförderung über zwei zinslose Darlehen, vergeben von der Wallonischen Sozialkreditgesellschaft (Société wallonne du Crédit social) oder, für kinderreiche Familien, vom Fonds du Logement ([Wallonie.be](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre)):
 
-Die derzeitige Regelung der Wohnungsprämien ist eine **befristete Förderregelung vom 14. Februar 2025 bis zum 30. September 2026**. Sämtliche Anträge — Audit wie Arbeiten, **Schlussrechnung eingeschlossen** — müssen bis zu diesem Datum eingereicht werden ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)).
+- das **Rénopack**, von dem ein Teil nicht zurückgezahlt werden muss: 45 %, 35 % oder 10 % je nach Einkommenskategorie, erhöht auf 50, 40 und 15 %, wenn die Dämmung mit Ökomaterialien erfolgt ([Erlass vom 24. September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096));
+- das **Rénoprêt**, zinslos oder zu einem Vorzugszins, unter anderem für die Einkommenskategorie C4.
 
-Der obligatorische Durchgangspunkt ist das **Wohnungsaudit**: Ein zugelassener Auditor besichtigt Ihre Wohnung und erstellt einen Bericht mit einer Rangfolge der Arbeiten. Es ist Voraussetzung für nahezu jede Prämie; nur Eingriffe am Dach — Eindeckung, Dachstuhl, Dämmung von Dach und Speicher, Regenwasserableitung — sind davon befreit. Das Audit selbst wird bezuschusst, mit einer nach Einkommensklasse gestaffelten Prämie.
+Die Förderung ist nun **schlecht gedämmten Wohnungen** vorbehalten: Wohnungen mit Energieausweis G oder F, deren Arbeiten mindestens D erreichen, und Wohnungen E, die mindestens C erreichen. Das **Wohnungsaudit**, durchgeführt oder aktualisiert weniger als ein Jahr vor dem Antrag, legt das Ausgangslabel und die Arbeiten fest; es kann selbst über das Darlehen finanziert werden. Für die Kategorie C1 kann der Darlehensgeber das Label ohne aktuelles Audit schätzen.
 
-**Was zählt, wenn Sie zögern:** Ein unter der derzeitigen Regelung durchgeführtes Audit **sichert Ihre Ansprüche für acht Jahre**. Sie müssen die Arbeiten also nicht vor Fristablauf ausführen — wohl aber das Verfahren angestoßen haben.
-
-Ab dem **1. Oktober 2026** übernimmt eine neue Regelung, aufgebaut auf einem verstärkten Rénopack und Rénoprêt — einem zinslosen Darlehen, bei dem ein Teil des Kapitals erlassen wird, statt einer direkten Prämie — mit angekündigtem Vorrang für die energetisch schwächsten Wohnungen. Eine Anmerkung der Redlichkeit: **Diese neue Regelung wurde von der Wallonischen Regierung am 16. Juli 2026 lediglich in erster Lesung angenommen.** Endgültige Beträge, Obergrenzen und Modalitäten sind noch nicht veröffentlicht. Treffen Sie keine Investitionsentscheidung auf Basis der kursierenden Zahlen, sondern prüfen Sie den Stand des Textes zum Zeitpunkt Ihrer Lektüre.
+Haushalte, die vor dem 14. Februar 2025 ein Projekt begonnen hatten, können unter Bedingungen noch bis zum **30. September 2027** eine Prämie nach den früheren Regelungen beantragen ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires)).
 
 ## 8. Eigenverbrauch: Die Quote zählt mehr als die Leistung
 
@@ -204,7 +203,7 @@ Der Öffentliche Dienst der Wallonie betreibt **16 Anlaufstellen in der gesamten
 
 Was sie tun, und kaum jemand weiß es: Fragen zu Heizung, Dämmung, erneuerbarer Erzeugung und Elektrogeräten beantworten; **Lieferantenoptionen simulieren**; eine Photovoltaik-Investition bewerten; einen Genehmigungsantrag begleiten; und gelegentlich zu Ihnen nach Hause kommen. Der erste Kontakt läuft über die grüne Nummer **1718**.
 
-Wenn Sie aus diesem Artikel nur einen Anruf tätigen, dann diesen — besonders vor dem 30. September wegen der Prämien.
+Wenn Sie aus diesem Artikel nur einen Anruf tätigen, dann diesen — besonders, wenn Sie ein Rénopack in Betracht ziehen: Die Guichets Énergie gehören zu den Diensten, die Antragsteller begleiten.
 
 ## Was Sie mitnehmen sollten
 
@@ -212,7 +211,7 @@ Es gibt keinen einzelnen Schritt, der eine wallonische Rechnung halbiert. Es gib
 
 1. **Heute, kostenlos** — prüfen Sie Ihren Anspruch auf den Sozialtarif und vergleichen Sie anschließend Ihr Angebot über CompaCWaPE. Diese beiden Schritte dauern eine Stunde und decken die höchsten Beträge des gesamten Artikels ab.
 2. **Diese Woche** — beantragen Sie die Aktivierung Ihres intelligenten Zählers und prüfen Sie dann, ob der neue Zweitarif oder der Impact-Tarif zu Ihren Zeiten passt. Ein umprogrammierter Warmwasserboiler ist rund 124 € im Jahr wert.
-3. **Vor dem 30. September 2026** — falls Arbeiten in Ihren Plänen stehen, und seien sie fern, lassen Sie das Wohnungsaudit durchführen. Es sichert Ihre Ansprüche acht Jahre lang.
+3. **Vor Arbeiten** — ist Ihre Wohnung mit G, F oder E eingestuft, lassen Sie das Wohnungsaudit durchführen: Es öffnet das Rénopack oder Rénoprêt und darf bei der Antragstellung nicht älter als ein Jahr sein.
 4. **Erst danach** — Eigenverbrauch, Speicher, Energieteilung. Das sind die strukturell stärksten Hebel, aber auch die langsamsten, und sie lassen sich weit besser dimensionieren, wenn die ersten vier geregelt sind.
 
 Zwei abschließende Warnungen. **Die Vorteile summieren sich nicht**: Der Sozialtarif setzt Sie bereits auf den besten Marktpreis und macht den Angebotsvergleich gegenstandslos, und ein Warmwasserboiler lässt sich nur einmal verschieben. Und **nichts davon geschieht automatisch** — weder der Impact-Tarif noch die Prämien, weder der regionale Sozialtarif noch die Teilung. Die wallonische Rechnung belohnt Initiative, nicht Geduld.
@@ -237,9 +236,9 @@ Es ist der seit 2026 in Wallonien verfügbare anreizorientierte Verteilungstarif
 
 Seit 2026 sind die Zeitfenster an allen Tagen gleich, Wochenende eingeschlossen. **Schwachlastzeiten: von 11 bis 17 Uhr und von 22 bis 7 Uhr. Hochlastzeiten: von 7 bis 11 Uhr und von 17 bis 22 Uhr.** Die Schwachlastzeiten umfassen damit 15 von 24 Stunden, also 62,5 % der Zeit gegenüber zuvor 55 %, und die Tagesmitte — jene Stunden mit der höchsten Solarerzeugung — fällt nun in die Schwachlastzeit. Verwechseln Sie diese Zeitfenster nicht mit denen des Impact-Tarifs, die anders liegen.
 
-### Bis wann können die wallonischen Wohnungsprämien beantragt werden?
+### Gibt es die Wohnungsprämien in der Wallonie noch?
 
-Die befristete Förderregelung läuft vom 14. Februar 2025 bis zum **30. September 2026**. Sämtliche Anträge — Audit wie Arbeiten, Schlussrechnung eingeschlossen — müssen spätestens zu diesem Datum eingereicht werden. Ein unter dieser Regelung durchgeführtes Wohnungsaudit **sichert Ihre Ansprüche für acht Jahre**, auch wenn die Arbeiten später erfolgen. Ab dem 1. Oktober 2026 übernimmt eine neue Regelung rund um einen verstärkten Rénopack und Rénoprêt, mit angekündigtem Vorrang für die energetisch schwächsten Wohnungen. Sie wurde am 16. Juli 2026 lediglich in erster Lesung angenommen, die endgültigen Beträge liegen noch nicht vor.
+Nein. Die befristete Förderregelung der Wohnungsprämien ist am 30. September 2026 ausgelaufen. Seit dem 1. Oktober 2026 läuft die regionale Renovierungsförderung über zwei zinslose Darlehen: das Rénopack mit einer Verringerung des Rückzahlungsbetrags um 45, 35 oder 10 % je nach Einkommen (50, 40 und 15 % mit Ökomaterialien) und das Rénoprêt, unter anderem für die Einkommenskategorie C4. Sie sind Wohnungen mit Energieausweis G oder F vorbehalten, deren Arbeiten mindestens D erreichen, sowie Wohnungen E, die mindestens C erreichen, mit einem Wohnungsaudit, das weniger als ein Jahr alt ist. Haushalte, die vor dem 14. Februar 2025 ein Projekt begonnen hatten, können unter Bedingungen noch bis zum 30. September 2027 eine Prämie nach den früheren Regelungen beantragen.
 
 ### Ist der Prosumer-Tarif in Wallonien teuer und lässt er sich vermeiden?
 
@@ -260,7 +259,7 @@ Sie wirkt auf die **Energiekomponente**, nicht auf Netzkosten und Abgaben, die a
 - [CREG — Energiepreise für Haushalte, Feststellungen April 2026](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — Anstieg der Energiekomponente fester Verträge um 16,40 % in einem Monat und Risikoprämie zwischen fest und variabel von bis zu 50 %.
 - [ORES — Impact, ein neuer Tarif für flexible Verbraucher](https://www.ores.be/comprendre-ma-facture/impact) — drei Zeitbänder, Zugangsbedingungen, optionaler Charakter sowie ein Einsparbeispiel von 224 € für eine flexible Familie gegenüber dem Eintarif.
 - [ORES — Photovoltaikanlagen mit Inbetriebnahme vor dem 1. Januar 2024](https://www.ores.be/particulier/compensation-avant-0101) — automatische Kompensation bis zum 31. Dezember 2030, pauschaler oder proportionaler Tarif je nach Zähler und automatische Anwendung der günstigeren Formel.
-- [SPW Logement — Wohnungsprämien, befristete Förderregelung 14.02.2025 – 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — Antragsfrist, Rolle des Wohnungsaudits und davon befreite Arbeiten.
+- [SPW Logement — Wohnungsprämien, befristete Förderregelung 14.02.2025 – 30.09.2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — Ende der Regelung am 30. September 2026. [SPW Logement — Arbeitsprämien: die neuen Übergangsmaßnahmen](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires) — Anträge nach den früheren Regelungen bis zum 30. September 2027 für vor dem 14. Februar 2025 begonnene Projekte. [Wallex — Erlass der Wallonischen Regierung vom 24. September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) und [Wallonie.be — Das neue Fördersystem tritt am 1. Oktober in Kraft](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre) — Rénopack und Rénoprêt, betroffene Energieausweis-Labels, Ermäßigungssätze, Audit jünger als ein Jahr, Begleitung durch die Guichets Énergie. Abgerufen am 2. Dezember 2026.
 - [SPW Économie — Prämie für die Installation von Hausautomationsgeräten](https://economie.wallonie.be/demandes/3890_beneficier-d-une-prime-pour-l-installation-d-equipements-de-domotique.html) — 40 % der förderfähigen Ausgaben, gedeckelt auf 400 €, für Geräte zur intelligenten Messung und Steuerung von Energie.
 - [SPW Énergie — Energieschalter der Wallonie](https://energie.wallonie.be/home/contacts/guichets-energie-wallonie.html) — 16 Anlaufstellen und 40 Berater, persönliche, neutrale und vollständig kostenlose technische Beratung, grüne Nummer 1718.
 - [I am Beezy — Strompreise in Belgien 2026: fünf Lieferanten im Vergleich](https://blog.iambeezy.app/fr/prix-electricite-belgique-comparatif-5-fournisseurs-kwh-be-2026/) — Spanne zwischen den Angeboten von über 200 € pro Jahr bei einem Profil von 3 500 kWh (Mai 2026).

@@ -2,6 +2,7 @@
 layout: post
 title: "Thuisbatterij: de prijs en het alternatief"
 date: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "Een thuisbatterij van 5 kWh kost 850 € per geïnstalleerde kilowattuur, een van 15 kWh kost er 600. Dat is het enige Belgische prijsoverzicht van een organisatie die niets verkoopt. Geen van de drie gewesten betaalt een premie. En in Wallonië kan het aangeven van die batterij bij de netbeheerder — een wettelijke verplichting, geen keuze — de compensatiecyclus van een installatie van vóór 2024 breken, afhankelijk van de netbeheerder waaronder u valt. De regulator schreef het op 26 maart 2026 zwart op wit neer. Blijft de vraag die niemand stelt: en als u al deelt?"
 description: "850 € per kilowattuur, geen premie, en een verplichte melding die uw compensatie kan breken. Wat een thuisbatterij echt kost in Wallonië."
@@ -269,7 +270,7 @@ Eén waarschuwing is echter nodig voor prosumenten onder de compensatie: de CWaP
 
 **De autonomie bij een stroomonderbreking.** Enkele uren zonder net willen doorkomen is een legitieme behoefte. Het is gewoonweg geen rendabiliteitsberekening, en het hoort als een verzekering te worden begroot: van een verzekering vraagt niemand dat ze zichzelf terugbetaalt. Let er wel op dat niet elke batterij eilandwerking ondersteunt — dat is een optie, en vaak een betalende.
 
-**Een zeer groot verplaatsbaar verbruik.** Warmtepomp, elektrische wagen die thuis wordt geladen, zwembad: vanaf een bepaald volume wordt de overschotvoorraad breed genoeg opdat een batterij het hele jaar op volle capaciteit werkt. De berekening verandert, en ze moet met uw eigen cijfers opnieuw worden gemaakt, niet met de onze.
+**Een zeer groot verplaatsbaar verbruik.** Warmtepomp, elektrische wagen die thuis wordt geladen, zwembad: vanaf een bepaald volume wordt de overschotvoorraad breed genoeg opdat een batterij het hele jaar op volle capaciteit werkt. De berekening verandert, en ze moet met uw eigen cijfers opnieuw worden gemaakt, niet met de onze. Voor een warmtepomp is er een seizoensnuance: ze verbruikt vooral in de winter, wanneer het overschot ontbreekt, zoals [“Warmtepomp: hoeveel op uw elektriciteitsfactuur?”](/nl/gidsen/warmtepomp-elektriciteitsfactuur/) toont.
 
 **Wat geen argument is.** Het vervangen van een onderbemeten aansluiting, het afvlakken van de piek in Wallonië — waar de residentiële capaciteitsterm op 0 €/kW staat — of het idee dat een batterij u van het prosumententarief zou vrijstellen. Geen van de drie houdt stand.
 

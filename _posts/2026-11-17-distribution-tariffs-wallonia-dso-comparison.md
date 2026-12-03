@@ -2,6 +2,7 @@
 layout: post
 title: "Distribution tariffs in Wallonia: 5 DSOs compared"
 date: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "For the same consumption, the grid part of a Walloon electricity bill varies by almost a quarter from one operator to the next: 400 € a year with AIEG, 495 € with AIESH for 3,500 kWh. The calculation redone on the regulator's profiles, on the dual rate and the Impact tariff, what explains the gap, and what you can do instead of changing DSO."
 description: "Electricity distribution tariffs in Wallonia: what the same household pays with ORES, RESA, AIEG, AIESH and REW in 2026, and where the gap comes from."
@@ -130,6 +131,8 @@ When consumption doubles, so does the gap in euros.
 *Assumptions: the CWaPE's P_DcVE1 (7,380 kWh, home charging) and P_DcPAC (7,502 kWh, air-to-water heat pump) profiles; “dual rate” columns with nothing changed, “Impact shifted” columns with the use shifted as calculated by the CWaPE. Distribution per year, including VAT, transmission excluded.*
 
 For the electric car, 167 € separate AIEG from AIESH on the dual rate. But an AIESH household that moves to the Impact tariff and charges at night pays 617 €, less than an AIEG household that stays on the dual rate and changes nothing (697 €).
+
+For the heat pump alone, without the rest of the household, the calculation by formula and what preheating saves are in [“Heat pump: what it adds to your electricity bill”](/en/guides/heat-pump-electricity-bill/).
 
 ### Prosumers without a smart meter
 

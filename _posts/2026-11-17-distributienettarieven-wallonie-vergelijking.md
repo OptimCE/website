@@ -2,6 +2,7 @@
 layout: post
 title: "Nettarieven Wallonië: 5 netbeheerders vergeleken"
 date: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "Bij hetzelfde verbruik verschilt het netdeel van de Waalse elektriciteitsfactuur bijna een kwart van de ene netbeheerder tot de andere: 400 € per jaar bij AIEG, 495 € bij AIESH voor 3 500 kWh. De berekening op de profielen van de Waalse regulator, met het tweevoudig tarief en het Impact-tarief, de oorzaken van het verschil, en hoe het zit in Vlaanderen en Brussel."
 description: "Distributienettarieven in Wallonië: wat hetzelfde gezin in 2026 betaalt bij ORES, RESA, AIEG, AIESH en REW, en vanwaar de verschillen komen."
@@ -130,6 +131,8 @@ Als het verbruik verdubbelt, verdubbelt ook het verschil in euro.
 *Hypothesen: profielen P_DcVE1 (7 380 kWh, thuis laden) en P_DcPAC (7 502 kWh, lucht-waterwarmtepomp) van de CWaPE; kolommen “tweevoudig” zonder iets te veranderen, kolommen “Impact verschoven” met het door de CWaPE berekende verschoven verbruik. Distributie per jaar, inclusief btw, zonder transmissie.*
 
 Voor de elektrische auto ligt er met het tweevoudig tarief 167 € tussen AIEG en AIESH. Maar een gezin bij AIESH dat overstapt naar het Impact-tarief en 's nachts laadt, betaalt 617 €, minder dan een gezin bij AIEG dat bij het tweevoudig tarief blijft en niets verandert (697 €).
+
+Voor de warmtepomp alleen, zonder de rest van het gezin, staan de berekening per formule en wat voorverwarmen oplevert in [“Warmtepomp: hoeveel op uw elektriciteitsfactuur?”](/nl/gidsen/warmtepomp-elektriciteitsfactuur/).
 
 ### Prosumenten zonder digitale meter
 

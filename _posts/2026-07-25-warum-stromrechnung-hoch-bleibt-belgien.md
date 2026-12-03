@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: de
 ref: why-electricity-bill-stays-high
 pillar: facture-electricite
-last_modified_at: 2026-08-05 10:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /de/ratgeber/warum-stromrechnung-hoch-bleibt-belgien/
 faq:
   - q: "Warum sinkt meine Stromrechnung nicht, obwohl die Energiepreise gefallen sind?"
@@ -19,7 +19,7 @@ faq:
   - q: "Steigen die Netzkosten in Belgien im Jahr 2026?"
     a: "In zwei von drei Regionen. In Wallonien wird der Anstieg der Verteilungskosten für einen durchschnittlichen Zweifachtarifkunden auf 4 bis 8 % geschätzt, also etwa 305 bis 387 Euro pro Jahr. In Brüssel sind es rund 6 %, also 25 Euro mehr pro Jahr, wobei der Kapazitätsterm von Sibelga um 14 % steigt. In Flandern sinken die Verteilnetztarife für Strom hingegen um etwa 4 %, rund zwanzig Euro weniger pro Jahr. Netzkosten sind also keine Einbahnstraße."
   - q: "Sinken die Akzisen auf Strom im Jahr 2026?"
-    a: "Ja. Das am 29. Mai 2026 von der Kammer angenommene Programmgesetz senkt die Akzise auf Strom am 1. August 2026 von 50,33 Euro pro MWh auf 46 Euro pro MWh, mit einem absteigenden Pfad bis 2029, und schafft den Energiebeitrag ab. Die Größenordnung ist jedoch bescheiden: etwa 40 Euro Einsparung pro Jahr für einen Standardhaushalt bis 2029, bis zu 110 Euro mit Wärmepumpe und Elektrofahrzeug. Gleichzeitig steigen die Akzisen auf Gas und Heizöl."
+    a: "Ja. Das am 29. Mai 2026 von der Kammer angenommene Programmgesetz senkt die Akzise auf Strom am 1. August 2026 von 50,33 Euro pro MWh auf 46 Euro pro MWh, mit einem absteigenden Pfad bis 2029, und schafft den Energiebeitrag ab. Die Größenordnung ist jedoch bescheiden: etwa 40 Euro Einsparung pro Jahr für einen Standardhaushalt bis 2029, bis zu 110 Euro mit Wärmepumpe und Elektrofahrzeug. Gleichzeitig steigen die Akzisen auf Gas und Heizöl. Das Gesetz vom 25. Oktober 2026 hat die Senkung danach beschleunigt: 42,20 €/MWh seit dem 1. November 2026, dann 39,20 € 2027, 36,20 € 2028 und 34,20 € 2029. Die Schätzung von 40 €, auf dem früheren Pfad berechnet, ist daher ein Minimum."
   - q: "Wie erkenne ich, ob ich zu viel für meinen Strom bezahle?"
     a: "Vergleichen Sie Ihr Angebot. Es ist der einzige wirklich wettbewerbliche Block der Rechnung, und der Abstand zwischen dem günstigsten und dem teuersten Angebot übersteigt 200 Euro pro Jahr bei einem typischen Haushalt mit 3 500 kWh. Prüfen Sie danach Ihre Netztarifformel — Einfachtarif, Zweifachtarif oder Anreiztarifierung — und den Zeitpunkt Ihres Verbrauchs, denn in Wallonien verändern die neuen Zeitfenster von 2026 und der Impact-Tarif die Rechnung für große verschiebbare Verbraucher."
   - q: "Senkt die Energieteilung die Netzkosten und die Steuern?"
@@ -122,7 +122,7 @@ Der dritte Block — etwa ein Viertel der Rechnung — ist der undurchsichtigste
 
 Heute beträgt die Akzise auf Strom **50,33 €/MWh**, was rund **166 € pro Jahr** für einen Haushalt mit 3 500 kWh ergibt, bei einer durchschnittlichen Rechnung von 1 200 € (Test-Achats, Februar 2026). Das am **29. Mai 2026** von der Kammer angenommene Programmgesetz organisiert eine Verlagerung der Akzisen vom Strom hin zu fossilen Brennstoffen: am **1. August 2026** sinkt die Akzise auf Strom auf **46 €/MWh** und fällt weiter bis 2029, während jene auf Gas und Heizöl steigen (RTBF, Juni 2026). Dieselbe Reform **schafft den Energiebeitrag ab** ([Inforgazelec](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/), Juni 2026).
 
-Eine Anmerkung der Redlichkeit: **die veröffentlichten Pfade stimmen von Quelle zu Quelle nicht überein**, was die Beträge Jahr für Jahr betrifft — je nachdem, ob sie die Gesamtakzise oder allein die besondere Akzise betreffen, nachdem der Energiebeitrag darin aufgegangen ist. Wir nennen hier daher nur die Stufe vom August 2026 und die Richtung des Gefälles. Für einen belastbaren Betrag halten Sie sich an die vom [FÖD Finanzen](https://finances.belgium.be/de/zoll_akzisen) veröffentlichten Tarife.
+**Aktualisierung vom 2. Dezember 2026.** Der Pfad ist nun gesetzlich festgelegt. Die Sonderakzise auf Haushaltsstrom beträgt seit dem 1. August 2026 46 €/MWh ([Programmgesetz vom 30. Mai 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel)), dann laut [Gesetz vom 25. Oktober 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel), veröffentlicht im Belgischen Staatsblatt am 30. Oktober, **42,20 €/MWh seit dem 1. November 2026**, 39,20 € 2027, 36,20 € 2028 und 34,20 € 2029. Geschützte Kunden zahlen 1 €/MWh.
 
 Belastbar ist hingegen die Größenordnung für einen Haushalt: rund **40 € Einsparung pro Jahr bis 2029** und bis zu **110 €** für einen Haushalt mit Wärmepumpe und Elektrofahrzeug — aber **40 bis 80 € mehr pro Jahr beim Gas ab 2026** (Engie, Februar 2026). Der Wirtschaftswissenschaftler Philippe Defeyt bringt es ungeschminkt auf den Punkt: Beträge, so klein, dass sie „in den anderen Schwankungen verloren gehen“ (RTBF, Juni 2026). Stellen Sie das neben die 25 € Anstieg der Brüsseler Netzkosten oder die 4 bis 8 % in Wallonien, und die Rechnung ist schnell gemacht.
 
@@ -199,7 +199,7 @@ In zwei von drei Regionen. In **Wallonien** wird der Anstieg der Verteilungskost
 
 ### Sinken die Akzisen auf Strom im Jahr 2026?
 
-Ja. Das am 29. Mai 2026 von der Kammer angenommene Programmgesetz senkt die Akzise auf Strom am 1. August 2026 von **50,33 €/MWh auf 46 €/MWh**, mit einem absteigenden Pfad bis 2029, und schafft den Energiebeitrag ab. Die Größenordnung ist jedoch bescheiden: etwa **40 € Einsparung pro Jahr** für einen Standardhaushalt bis 2029, bis zu 110 € mit Wärmepumpe und Elektrofahrzeug. Gleichzeitig steigen die Akzisen auf Gas und Heizöl.
+Ja. Das am 29. Mai 2026 von der Kammer angenommene Programmgesetz senkt die Akzise auf Strom am 1. August 2026 von **50,33 €/MWh auf 46 €/MWh**, mit einem absteigenden Pfad bis 2029, und schafft den Energiebeitrag ab. Die Größenordnung ist jedoch bescheiden: etwa **40 € Einsparung pro Jahr** für einen Standardhaushalt bis 2029, bis zu 110 € mit Wärmepumpe und Elektrofahrzeug. Gleichzeitig steigen die Akzisen auf Gas und Heizöl. Das Gesetz vom 25. Oktober 2026 hat die Senkung danach beschleunigt: 42,20 €/MWh seit dem 1. November 2026, dann 39,20 € 2027, 36,20 € 2028 und 34,20 € 2029. Die Schätzung von 40 €, auf dem früheren Pfad berechnet, ist daher ein Minimum.
 
 ### Wie erkenne ich, ob ich zu viel für meinen Strom bezahle?
 
@@ -221,6 +221,7 @@ In der Regel **nicht**. Die CWaPE ist eindeutig: alle Netzkosten sowie die darau
 - [Test-Achats — Anreiztarifierung für Strom in Wallonien](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/dossier/tarification-incitative-electricite) — +8 % Verteilnetztarife 2026, neue Zeitfenster, Bänder ECO/MEDIUM/PIC und der bezifferte Fall des Warmwasserspeichers (November 2025).
 - [Test-Achats — Die Folgen der Akzisenreform](https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/news/belgique-reforme-accises-consequences-facture-energie) — Akzise von 50,33 €/MWh, also 166 € pro Jahr bei 3 500 kWh, bei einer durchschnittlichen Rechnung von 1 200 € (Februar 2026).
 - [RTBF — Was wird Sie die Akzisenreform kosten?](https://www.rtbf.be/article/gaz-mazout-electricite-combien-la-reforme-des-accises-sur-l-energie-va-t-elle-vous-couter-testez-notre-calculateur-11737675) — Abstimmung in der Kammer am 29. Mai 2026, Inkrafttreten am 1. August 2026, Übergang auf 46 €/MWh und Pfad bis 2029 (Juni 2026).
+- [Justel — Gesetz vom 25. Oktober 2026 über die Energienorm](https://www.ejustice.just.fgov.be/eli/loi/2026/10/25/2026007970/justel) und [Justel — Programmgesetz vom 30. Mai 2026](https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel) (Französisch) — Sonderakzise auf Haushaltsstrom: 46 €/MWh am 1. August 2026, 42,20 €/MWh am 1. November 2026, dann 39,20, 36,20 und 34,20 €/MWh von 2027 bis 2029. Abgerufen am 2. Dezember 2026.
 - [Inforgazelec — Reform der besonderen Akzise und Abschaffung des Energiebeitrags](https://www.inforgazelec.be/fr/reforme-accise-cotisation-energie/) — Abschaffung des Energiebeitrags im August 2026 und ein abweichender Pfad für die besondere Akzise (Juni 2026).
 - [Inforgazelec — Netztarife in Brüssel 2026](https://www.inforgazelec.be/fr/tarifs-reseau-bruxelles-2026/) — Sibelga mit 5,72 und 3,43 c€/kWh, Kapazitätsterm mit 47,24 € (+14 %), Übertragung Elia mit 2,144 c€/kWh (Januar 2026).
 - [Engie — Energie 2026: was sich für Ihr Budget ändert](https://www.engie.be/fr/blog/agir-pour-la-planete/energie-2026-changements-budget/) — Entwicklungen 2026 je Region (+4 bis 8 % in Wallonien, +6 % in Brüssel, −4 % in Flandern) und Wirkung der Akzisen je Haushaltsprofil (Februar 2026).

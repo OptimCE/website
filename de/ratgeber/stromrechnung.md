@@ -8,12 +8,12 @@ ref: pillar-facture-electricite
 pillar: facture-electricite
 permalink: /de/ratgeber/stromrechnung/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-02
 sections:
   - title: "Die Stromrechnung verstehen"
     refs: [why-electricity-bill-stays-high, read-electricity-bill-belgium, regularisation-bill-too-high]
   - title: "Die Stromrechnung senken"
-    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
+    refs: [reduce-electricity-bill-wallonia-2026, choose-electricity-tariff-belgium, heat-pump-electricity-bill, cheaper-electricity-without-switching-supplier, reduce-electricity-bill]
   - title: "Hilfen und Herkunft des Stroms"
     refs: [energy-poverty-wallonia-support, green-electricity-claims, local-electricity-short-circuit]
 ---
@@ -25,7 +25,7 @@ Um sie zu senken, zählt die Reihenfolge, und die Beträge addieren sich nicht; 
 
 - prüfen Sie zuerst Ihren Anspruch auf den Sozialtarif, der den meisten Berechtigten automatisch gewährt wird — der Status der erhöhten Beihilfe allein begründet jedoch keinen Anspruch mehr;
 - vergleichen Sie dann Ihr Angebot, den einzigen wirklich verhandelbaren Block, mit einem öffentlichen Vergleichsrechner (CompaCWaPE, CREG Scan);
-- verschieben Sie, bevor Sie reduzieren: In Wallonien liegt die Tagesmitte nun in der Schwachlastzeit des Zweitarifs, und der optionale Impact-Tarif belohnt echte Verlagerung.
+- verschieben Sie, bevor Sie reduzieren: In Wallonien liegt die Tagesmitte nun in der Schwachlastzeit des Zweitarifs, und der optionale Impact-Tarif belohnt echte Verlagerung, auch bei [einer Wärmepumpe]({{ "heat-pump-electricity-bill" | ref_url }}), die rund 4 000 kWh pro Jahr hinzufügt.
 
 Die Energieteilung kommt hinzu: Ein Teil einer lokalen Erzeugung wird Ihnen zugeteilt und zu einem zwischen den Teilnehmern vereinbarten Preis berechnet, ohne Anbieterwechsel und ohne Installation bei Ihnen. Sie wirkt nur auf die Energiekomponente der geteilten Kilowattstunden; Netzkosten und Steuern bleiben geschuldet. In Wallonien erhält allein die Teilung innerhalb desselben Gebäudes eine Reduzierung von 80 % auf die proportionalen Terme des Netztarifs, und ein Haushalt im Sozialtarif muss für den geteilten Stromanteil auf diesen verzichten. Peer-to-Peer zwischen Nachbarn ist in Wallonien dagegen mangels Ausführungserlass weiterhin außer Betrieb. Prüfen Sie auch mögliche Kosten Ihres Lieferanten: Bei kleinen Mengen können sie den Gewinn aufzehren. [Unser Test der Regionen]({{ "cheaper-electricity-without-switching-supplier" | ref_url }}) zeigt, wo die Teilung zugänglich ist; mit einem OptimCE-Konto zeigt das Gemeinschaftsverzeichnis der Anwendung die Teilungsvorgänge, die ihre Verwalter öffentlich gemacht haben.
 

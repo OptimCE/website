@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: en
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /en/guides/what-to-do-solar-surplus-belgium/
 faq:
   - q: "Which option delivers the most per euro invested for a solar surplus?"
@@ -132,7 +132,7 @@ Put differently: **for identical hot water, a heat-pump water heater absorbs rou
 
 If your tank already runs on off-peak hours, the gain is not 37 cents but the difference between the peak and off-peak price. In Wallonia, since 1 January 2026, an off-peak band runs from 11 a.m. to 5 p.m. — precisely the solar hours — and the optional Impact tariff places its ECO band there. A tank already programmed on that band is therefore already drawing the cheapest electricity on the grid: absorbing the surplus now only saves it the energy component, levies and VAT, in the order of **20 to 24 c€/kWh**. Payback then moves from one-to-two years to two-to-three. It is still the best of the lot.
 
-On support schemes, Wallonia backs heat-pump water heaters through the Primes Habitation, subject to a prior housing audit, but **the current regime closes on 30 September 2026**: a new scheme will apply beyond that date. Flanders covers the appliance under Mijn VerbouwPremie, reformed on 1 March 2026. Brussels no longer has an operational premium: the Renolution portal states that as things stand there is no government decision on any new form of financial support for renovation. A solar diverter, for its part, is subsidised nowhere — and does not need to be.
+On support schemes, Wallonia no longer subsidises a heat-pump water heater on its own: **the Primes Habitation scheme ended on 30 September 2026**. Since 1 October, the appliance can only be financed within a renovation covered by the Rénopack or Rénoprêt loans, reserved for homes with an EPC label of G, F or E. Flanders covers the appliance under Mijn VerbouwPremie, reformed on 1 March 2026. Brussels no longer has an operational premium: the Renolution portal states that as things stand there is no government decision on any new form of financial support for renovation. A solar diverter, for its part, is subsidised nowhere — and does not need to be.
 
 ## Option 3 — The electric car: the biggest tank, the biggest lock
 
@@ -312,7 +312,7 @@ It depends entirely on your region, and this is the main Belgian inequality on t
 - [Brussels Environment — Solar panels: new green certificate measures in 2026](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — award coefficients applying to installations commissioned since 1 April 2026 and the RESCert PV certificate requirement since 1 January 2026.
 - [CWaPE — Energy sharing](https://www.cwape.be/node/5618) — definition of sharing, the same-quarter-hour rule, freedom to choose an allocation key and the CWaPE's authorisation role.
 - [SPW Énergie — Energy communities and sharing within the same building](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — forms of sharing recognised in Wallonia, the requirement for a remotely read quarter-hourly dual-flow meter and the fact that network charges and levies remain due on shared electricity.
-- [SPW Logement — The Primes Habitation, temporary support regime 14/02/2025 to 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — application deadline and the role of the prior housing audit.
+- [SPW Logement — The Primes Habitation, temporary support regime 14/02/2025 to 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — end of the scheme on 30 September 2026. [Wallex — Walloon Government decree of 24 September 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) — Rénopack, low-carbon hot water systems among eligible works, EPC labels G, F or E. Accessed 2 December 2026.
 - [Renolution — the Brussels renovation portal](https://renolution.brussels/fr) — absence of any government decision on new forms of financial support for renovation in Brussels.
 - [Vlaanderen — Mijn VerbouwPremie](https://www.vlaanderen.be/mijn-verbouwpremie) — reform of the scheme on 1 March 2026, with its main effect on owner-occupiers in the two highest income categories.
 - [CREG — Household energy prices, April 2026 findings](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — the weight of the energy component in the total electricity bill, used to estimate the marginal saving of a kilowatt-hour absorbed rather than exported.

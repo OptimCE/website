@@ -2,9 +2,9 @@
 layout: post
 title: "Réduire sa facture d'électricité : Wallonie 2026"
 date: 2026-07-28 10:00:00 +0200
-last_modified_at: 2026-11-17 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric d'OptimCE"
-excerpt: "Comparateur officiel, nouveau tarif Impact, tarif social, primes avant le 30 septembre, autoconsommation, partage d'énergie : dix leviers wallons chiffrés à partir de la grille tarifaire ORES 2026 approuvée par la CWaPE. Six d'entre eux ne coûtent rien. Pour chacun, le gain annuel réaliste, la condition à remplir et le délai."
+excerpt: "Comparateur officiel, nouveau tarif Impact, tarif social, Rénopack et Rénoprêt, autoconsommation, partage d'énergie : dix leviers wallons chiffrés à partir de la grille tarifaire ORES 2026 approuvée par la CWaPE. Six d'entre eux ne coûtent rien. Pour chacun, le gain annuel réaliste, la condition à remplir et le délai."
 description: "Dix leviers concrets, chiffrés et sourcés pour alléger sa facture d'électricité en Wallonie en 2026 — du comparateur officiel au partage d'énergie."
 tags: [guide, administrative, community]
 lang: fr
@@ -18,8 +18,8 @@ faq:
     a: "C'est la tarification incitative de distribution disponible en Wallonie depuis 2026. Elle découpe la journée en trois bandes : ECO de 11h à 17h et de 1h à 7h, MEDIUM de 7h à 11h et de 22h à 1h, PIC de 17h à 22h, sept jours sur sept. Sur la grille ORES 2026 approuvée par la CWaPE, le terme proportionnel vaut 2,71 c€/kWh en ECO, 8,13 en MEDIUM et 13,54 en PIC — un rapport de 1 à 5. Le tarif est optionnel, réversible, réservé aux raccordements de 56 kVA au maximum équipés d'un compteur communicant dont la fonction de communication est activée. Il récompense le déplacement réel des consommations : un ménage dont la consommation se concentre entre 17h et 22h y perdrait."
   - q: "Quelles sont les nouvelles plages du tarif bihoraire en Wallonie en 2026 ?"
     a: "Depuis 2026, les plages sont identiques tous les jours, week-end compris. Heures creuses : de 11h à 17h et de 22h à 7h. Heures pleines : de 7h à 11h et de 17h à 22h. Les heures creuses couvrent donc 15 heures sur 24, soit 62,5 % du temps, contre 55 % auparavant, et le milieu de journée — celui où le photovoltaïque produit le plus — bascule en heures creuses. Attention à ne pas confondre ces plages avec celles du tarif Impact, qui sont différentes."
-  - q: "Jusqu'à quand peut-on demander les primes Habitation en Wallonie ?"
-    a: "Le régime de soutien temporaire court du 14 février 2025 au 30 septembre 2026. Toutes les demandes — audit comme travaux, facture finale comprise — doivent être introduites au plus tard le 30 septembre 2026. Un audit logement réalisé sous ce régime sécurise vos droits pour huit ans, même si les travaux viennent plus tard. À partir du 1er octobre 2026, un nouveau régime articulé autour du Rénopack et du Rénoprêt prendra le relais, avec une priorité annoncée aux logements les moins performants ; il n'a été adopté qu'en première lecture le 16 juillet 2026 et ses montants définitifs ne sont pas encore publiés."
+  - q: "Les primes Habitation existent-elles encore en Wallonie ?"
+    a: "Non. Le régime de soutien temporaire des primes Habitation a pris fin le 30 septembre 2026. Depuis le 1er octobre 2026, l'aide régionale à la rénovation passe par deux prêts à taux zéro : le Rénopack, assorti d'une réduction du montant à rembourser de 45, 35 ou 10 % selon les revenus (50, 40 et 15 % avec des écomatériaux), et le Rénoprêt, ouvert notamment à la catégorie de revenus C4. Ils sont réservés aux logements au label PEB G ou F dont les travaux atteignent au moins D, et aux logements E qui atteignent au moins C, avec un audit logement de moins d'un an. Les ménages qui avaient engagé un projet avant le 14 février 2025 peuvent encore, sous conditions, demander une prime aux conditions des anciens régimes jusqu'au 30 septembre 2027."
   - q: "Le tarif prosumer coûte-t-il cher en Wallonie et peut-on l'éviter ?"
     a: "Sur la grille ORES 2026, le tarif prosumer s'élève à 80,98 €/kWe de puissance nette développable, soit environ 324 € par an hors TVA pour une installation de 4 kWe. Il ne s'applique qu'aux prosumers dont le compteur n'enregistre pas les prélèvements réels d'électricité brute. Avec un compteur communicant, la facturation devient proportionnelle à la consommation réellement prélevée, et le montant total des coûts de réseau est plafonné au montant calculé sur les prélèvements nets augmenté du tarif prosumer — le système applique donc automatiquement la formule la plus avantageuse. La compensation reste acquise jusqu'au 31 décembre 2030 pour les installations mises en service avant le 1er janvier 2024."
   - q: "Le partage d'énergie réduit-il vraiment la facture en Wallonie ?"
@@ -47,7 +47,7 @@ Un mot sur les chiffres. La plupart des articles sur le sujet recopient des esti
 | 4 | Activer son compteur communicant | 0 € | indirect | demande au GRD |
 | 5 | Déplacer et aplatir sa consommation | 0 à 400 € | ≈ 100 € et plus | de la flexibilité réelle |
 | 6 | Faire valoir le tarif social | 0 € | **≈ 400 €** | être client protégé |
-| 7 | Primes Habitation et audit logement | 0 à 456 € | dépend des travaux | **demande avant le 30/09/2026** |
+| 7 | Rénopack, Rénoprêt et audit logement | audit finançable par le prêt | dépend des travaux | **logement G, F ou E** |
 | 8 | Autoconsommation solaire et collective | investissement | **324 €** de tarif prosumer en jeu | toiture ou bâtiment partagé |
 | 9 | Partage d'énergie et communauté | 0 € à faible | **≈ 145 €** pour 500 kWh partagés | une opération de partage près de chez vous |
 | 10 | Guichets Énergie Wallonie | 0 € | tout ce qui précède, appliqué à votre cas | un coup de fil |
@@ -127,7 +127,7 @@ Les postes qui se déplacent sans effort et qui pèsent lourd :
 - **Le chauffe-eau électrique** — le meilleur candidat, entièrement programmable, aucun impact sur le confort.
 - **Le lave-linge, le sèche-linge et le lave-vaisselle** — départ différé, une fonction présente sur tous les appareils depuis quinze ans.
 - **La voiture électrique** — le poste le plus rentable à décaler, et le plus facile : la recharge de nuit ou de milieu de journée est un réglage, pas un sacrifice.
-- **La pompe à chaleur** — plus délicat, mais un léger décalage du préchauffage suffit souvent à sortir de la bande PIC.
+- **La pompe à chaleur** — plus délicat, mais un léger décalage du préchauffage suffit souvent à sortir de la bande PIC. Ce que cela vaut, chiffré sur le profil de la CWaPE : [« Pompe à chaleur : quelle facture d'électricité ? »](/guides/pompe-a-chaleur-facture-electricite/).
 
 Le geste qui coûte le plus cher, à l'inverse : **lancer plusieurs de ces postes en même temps entre 17h et 22h**.
 
@@ -147,17 +147,16 @@ Une idée reçue à écarter au passage, car elle circule encore beaucoup : **le
 
 Le réflexe à avoir : **si votre situation a changé** — perte d'emploi, séparation, entrée en vigueur d'une allocation, admission dans un logement social — le tarif social ne se déclenche pas toujours de lui-même. Cela vaut un appel. Et si la facture est déjà devenue impayable, le tarif social n'est qu'une pièce d'un dispositif plus large : [« Précarité énergétique en Wallonie : les aides »](/guides/precarite-energetique-wallonie-aides/) recense ce que le CPAS peut ouvrir, de MEBAR au Fonds social chauffage.
 
-## 7. Primes Habitation : la fenêtre se ferme le 30 septembre 2026
+## 7. Rénopack et Rénoprêt : les primes Habitation ont pris fin
 
-Voici l'échéance la plus concrète de l'année, et celle que beaucoup de ménages wallons découvriront trop tard.
+Le régime des primes Habitation a pris fin le **30 septembre 2026** ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)). Depuis le **1er octobre 2026**, l'aide régionale à la rénovation passe par deux prêts à taux zéro, accordés par la Société wallonne du Crédit social ou, pour les familles nombreuses, par le Fonds du Logement ([Wallonie.be](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre)) :
 
-Le régime actuel des primes Habitation est un **régime de soutien temporaire courant du 14 février 2025 au 30 septembre 2026**. Toutes les demandes — audit comme travaux, **facture finale comprise** — doivent être introduites au plus tard à cette date ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-habitation-2025)).
+- le **Rénopack**, dont une partie du montant emprunté n'est pas à rembourser : 45 %, 35 % ou 10 % selon la catégorie de revenus, portés à 50, 40 et 15 % si l'isolation est faite en écomatériaux ([arrêté du 24 septembre 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096)) ;
+- le **Rénoprêt**, à taux zéro ou préférentiel, ouvert notamment à la catégorie de revenus C4.
 
-Le point de passage obligé est l'**audit logement** : un auditeur agréé visite votre logement, établit un rapport et un ordre de priorité des travaux. Il conditionne la quasi-totalité des primes ; seules les interventions sur la toiture — couverture, charpente, isolation du toit et des combles, collecte des eaux pluviales — en sont dispensées. L'audit lui-même est subsidié, avec une prime qui varie selon la catégorie de revenus.
+Le soutien est désormais réservé aux **passoires énergétiques** : logements au label PEB G ou F dont les travaux atteignent au moins D, et logements E qui atteignent au moins C. L'**audit logement**, réalisé ou actualisé moins d'un an avant la demande, fixe le label de départ et les travaux ; il peut lui-même être financé par le prêt. Pour la catégorie C1, l'organisme prêteur peut estimer le label sans audit récent.
 
-**Ce qu'il faut retenir si vous hésitez :** un audit réalisé sous le régime actuel **sécurise vos droits pour huit ans**. Vous n'êtes donc pas tenu de réaliser les travaux avant l'échéance — mais vous devez avoir enclenché la démarche.
-
-À partir du **1er octobre 2026**, un nouveau régime prend le relais, articulé autour d'un Rénopack et d'un Rénoprêt renforcés — un prêt à 0 % dont une partie du capital est annulée, plutôt qu'une prime directe — avec une priorité annoncée aux logements les moins performants. Une réserve d'honnêteté s'impose : **ce nouveau régime n'a été adopté qu'en première lecture par le Gouvernement wallon, le 16 juillet 2026.** Les montants, plafonds et modalités définitifs ne sont pas encore publiés. Ne prenez pas de décision d'investissement sur la base des chiffres qui circulent : vérifiez l'état du texte au moment où vous lisez ces lignes.
+Les ménages qui avaient engagé un projet avant le 14 février 2025 peuvent encore, sous conditions, demander une prime aux conditions des anciens régimes jusqu'au **30 septembre 2027** ([SPW Logement](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires)).
 
 ## 8. Autoconsommation : le taux compte plus que la puissance
 
@@ -204,7 +203,7 @@ Le Service public de Wallonie fait fonctionner **16 espaces répartis dans toute
 
 Ce qu'ils font, et que peu de gens savent : répondre sur le chauffage, l'isolation, la production renouvelable et les appareils électriques ; **simuler des options de fournisseur** ; évaluer un investissement en panneaux photovoltaïques ; suivre une demande de permis ; et parfois se déplacer chez vous. Le premier contact passe par le numéro vert **1718**.
 
-Si un seul appel de cet article doit être passé, c'est celui-là — surtout avant le 30 septembre pour les primes.
+Si un seul appel de cet article doit être passé, c'est celui-là — surtout si vous envisagez un Rénopack : les Guichets Énergie font partie des services qui accompagnent les demandeurs.
 
 ## Ce qu'il faut retenir
 
@@ -212,7 +211,7 @@ Il n'existe pas de geste unique qui divise une facture wallonne par deux. Il exi
 
 1. **Aujourd'hui, gratuitement** — vérifiez votre éligibilité au tarif social, puis comparez votre offre sur le CompaCWaPE. Ces deux gestes prennent une heure et couvrent les montants les plus élevés de tout l'article.
 2. **Cette semaine** — demandez l'activation de votre compteur communicant, puis regardez si le bihoraire révisé ou le tarif Impact correspondent à vos horaires. Un chauffe-eau reprogrammé vaut environ 124 € par an.
-3. **Avant le 30 septembre 2026** — si des travaux sont dans vos plans, même lointains, faites réaliser l'audit logement. Il sécurise vos droits huit ans.
+3. **Avant des travaux** — si votre logement est classé G, F ou E, faites réaliser l'audit logement : il ouvre le Rénopack ou le Rénoprêt, et doit dater de moins d'un an au moment de la demande.
 4. **Ensuite seulement** — l'autoconsommation, le stockage, le partage d'énergie. Ce sont les leviers les plus structurants, mais aussi les plus lents, et ils se dimensionnent mieux une fois les quatre premiers réglés.
 
 Deux avertissements pour finir. **Les gains ne s'additionnent pas** : le tarif social vous place déjà au meilleur prix du marché et rend la comparaison d'offres sans objet, et déplacer un chauffe-eau ne rapporte qu'une fois. Et **rien de tout cela ne se déclenche automatiquement** — pas le tarif Impact, pas les primes, pas le tarif social régional, pas le partage. La facture wallonne récompense la démarche, pas la patience.
@@ -237,9 +236,9 @@ C'est la tarification incitative de distribution disponible en Wallonie depuis 2
 
 Depuis 2026, les plages sont identiques tous les jours, week-end compris. **Heures creuses : de 11h à 17h et de 22h à 7h. Heures pleines : de 7h à 11h et de 17h à 22h.** Les heures creuses couvrent donc 15 heures sur 24, soit 62,5 % du temps, contre 55 % auparavant, et le milieu de journée — celui où le photovoltaïque produit le plus — bascule en heures creuses. Attention à ne pas confondre ces plages avec celles du tarif Impact, qui sont différentes.
 
-### Jusqu'à quand peut-on demander les primes Habitation en Wallonie ?
+### Les primes Habitation existent-elles encore en Wallonie ?
 
-Le régime de soutien temporaire court du 14 février 2025 au **30 septembre 2026**. Toutes les demandes — audit comme travaux, facture finale comprise — doivent être introduites au plus tard à cette date. Un audit logement réalisé sous ce régime **sécurise vos droits pour huit ans**, même si les travaux viennent plus tard. À partir du 1er octobre 2026, un nouveau régime articulé autour du Rénopack et du Rénoprêt prendra le relais, avec une priorité annoncée aux logements les moins performants ; il n'a été adopté qu'en première lecture le 16 juillet 2026 et ses montants définitifs ne sont pas encore publiés.
+Non. Le régime de soutien temporaire des primes Habitation a pris fin le 30 septembre 2026. Depuis le 1er octobre 2026, l'aide régionale à la rénovation passe par deux prêts à taux zéro : le Rénopack, assorti d'une réduction du montant à rembourser de 45, 35 ou 10 % selon les revenus (50, 40 et 15 % avec des écomatériaux), et le Rénoprêt, ouvert notamment à la catégorie de revenus C4. Ils sont réservés aux logements au label PEB G ou F dont les travaux atteignent au moins D, et aux logements E qui atteignent au moins C, avec un audit logement de moins d'un an. Les ménages qui avaient engagé un projet avant le 14 février 2025 peuvent encore, sous conditions, demander une prime aux conditions des anciens régimes jusqu'au 30 septembre 2027.
 
 ### Le tarif prosumer coûte-t-il cher en Wallonie et peut-on l'éviter ?
 
@@ -260,7 +259,7 @@ Il agit sur la **composante énergie**, pas sur les coûts de réseau ni sur les
 - [CREG — Prix de l'énergie pour les ménages, constatations avril 2026](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — hausse de 16,40 % de la composante énergie des contrats fixes en un mois et prime de risque fixe/variable atteignant 50 %.
 - [ORES — Impact, un nouveau tarif pour les consommateurs flexibles](https://www.ores.be/comprendre-ma-facture/impact) — trois bandes horaires, conditions d'accès, caractère optionnel, et exemple d'économie de 224 € pour une famille flexible par rapport au monohoraire.
 - [ORES — Installations photovoltaïques mises en service avant le 1er janvier 2024](https://www.ores.be/particulier/compensation-avant-0101) — compensation automatique jusqu'au 31 décembre 2030, tarif forfaitaire ou proportionnel selon le compteur, application automatique de la formule la plus avantageuse.
-- [SPW Logement — Les primes Habitation, régime de soutien temporaire 14/02/2025 – 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — date limite d'introduction des demandes, rôle de l'audit logement et travaux dispensés d'audit.
+- [SPW Logement — Les primes Habitation, régime de soutien temporaire 14/02/2025 – 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — fin du régime au 30 septembre 2026. [SPW Logement — Primes travaux : les nouvelles mesures transitoires](https://logement.wallonie.be/fr/aide/primes-travaux-les-nouvelles-mesures-transitoires) — demandes aux conditions des anciens régimes jusqu'au 30 septembre 2027 pour les projets engagés avant le 14 février 2025. [Wallex — Arrêté du Gouvernement wallon du 24 septembre 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) et [Wallonie.be — Le nouveau régime de soutien entre en vigueur le 1er octobre](https://www.wallonie.be/fr/actualites/renovation-energetique-le-nouveau-regime-de-soutien-entre-en-vigueur-le-1er-octobre) — Rénopack et Rénoprêt, labels PEB visés, taux de réduction, audit de moins d'un an, accompagnement par les Guichets Énergie. Consultés le 2 décembre 2026.
 - [SPW Économie — Bénéficier d'une prime pour l'installation d'équipements de domotique](https://economie.wallonie.be/demandes/3890_beneficier-d-une-prime-pour-l-installation-d-equipements-de-domotique.html) — prime de 40 % des dépenses éligibles, plafonnée à 400 €, pour les équipements de mesure et de gestion intelligente de l'énergie.
 - [SPW Énergie — Guichets Énergie Wallonie](https://energie.wallonie.be/home/contacts/guichets-energie-wallonie.html) — 16 espaces et 40 consultants, conseils techniques personnalisés, neutres et entièrement gratuits, numéro vert 1718.
 - [I am Beezy — Prix de l'électricité en Belgique 2026 : comparatif de 5 fournisseurs](https://blog.iambeezy.app/fr/prix-electricite-belgique-comparatif-5-fournisseurs-kwh-be-2026/) — écart entre offres dépassant 200 € par an pour un profil de 3 500 kWh (mai 2026).

@@ -2,6 +2,7 @@
 layout: post
 title: "Batterie domestique : le prix et l'alternative"
 date: 2026-09-22 06:00:00 +0200
+last_modified_at: 2026-12-02 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "Une batterie domestique de 5 kWh coûte 850 € du kilowattheure, une de 15 kWh en coûte 600. C'est la seule grille de prix belge publiée par une organisation qui ne vend rien. Aucune des trois régions ne verse de prime. Et en Wallonie, déclarer cette batterie au gestionnaire de réseau — une obligation légale, pas un choix — peut rompre le cycle de compensation d'une installation d'avant 2024, selon le gestionnaire dont vous dépendez. Le régulateur l'a écrit noir sur blanc le 26 mars 2026. Reste la question que personne ne pose : et si vous partagiez déjà ?"
 description: "850 € le kilowattheure, aucune prime, et une déclaration obligatoire qui peut rompre votre compensation. Ce que la batterie coûte vraiment en Wallonie."
@@ -269,7 +270,7 @@ Un avertissement s'impose toutefois pour les prosumers sous compensation : la CW
 
 **L'autonomie pendant une coupure.** Vouloir tenir quelques heures sans réseau est un besoin légitime. Ce n'est simplement pas un calcul de rentabilité, et il faut le budgéter comme une assurance : on ne demande pas à une assurance de se rembourser. Attention cependant, toutes les batteries n'assurent pas le fonctionnement en îlotage — c'est une option, souvent payante.
 
-**Une très grosse consommation déplaçable.** Pompe à chaleur, véhicule électrique rechargé à domicile, piscine : au-delà d'un certain volume, le gisement de surplus devient assez large pour qu'une batterie travaille à pleine capacité toute l'année. Le calcul change, et il faut le refaire avec vos propres chiffres plutôt qu'avec les nôtres.
+**Une très grosse consommation déplaçable.** Pompe à chaleur, véhicule électrique rechargé à domicile, piscine : au-delà d'un certain volume, le gisement de surplus devient assez large pour qu'une batterie travaille à pleine capacité toute l'année. Le calcul change, et il faut le refaire avec vos propres chiffres plutôt qu'avec les nôtres. Pour une pompe à chaleur, la nuance est saisonnière : elle consomme surtout en hiver, quand le surplus manque, comme le montre [« Pompe à chaleur : quelle facture d'électricité ? »](/guides/pompe-a-chaleur-facture-electricite/).
 
 **Ce qui n'est pas un argument.** Le remplacement d'un raccordement sous-dimensionné, l'écrêtage de pointe en Wallonie — le terme capacitaire résidentiel y est à 0 €/kW —, ou l'idée qu'une batterie dispenserait du tarif prosumer. Aucun des trois ne tient.
 

@@ -9,7 +9,7 @@ tags: [guide, community]
 lang: nl
 ref: solar-surplus-options
 pillar: solaire-surplus
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-02 06:00:00 +0100
 permalink: /nl/gidsen/wat-doen-met-je-zonne-overschot-belgie/
 faq:
   - q: "Welke optie levert het meeste op per geïnvesteerde euro voor een zonne-overschot?"
@@ -132,7 +132,7 @@ Anders gezegd: **bij gelijk warm water neemt een warmtepompboiler ongeveer drie 
 
 Draait uw boiler al op daluren, dan bedraagt de winst geen 37 cent maar het verschil tussen de piek- en de dalprijs. In Wallonië loopt sinds 1 januari 2026 een dalurenblok van 11 tot 17 uur — precies de zonne-uren — en het optionele Impact-tarief legt daar zijn ECO-band. Een boiler die al op dat blok is geprogrammeerd, trekt dus al de goedkoopste stroom van het net: het opnemen van het overschot bespaart hem nog alleen de energiecomponent, de heffingen en de btw, in de orde van **20 tot 24 c€/kWh**. De terugverdientijd gaat dan van één à twee naar twee à drie jaar. Ze blijft de beste van het lot.
 
-Wat de steun betreft, ondersteunt Wallonië de warmtepompboiler via de Primes Habitation, op voorwaarde van een voorafgaande woningaudit, maar **het lopende stelsel sluit op 30 september 2026**: daarna geldt een nieuw dispositief. Vlaanderen dekt het toestel via Mijn VerbouwPremie, hervormd op 1 maart 2026. Brussel heeft geen werkende premie meer: het Renolution-portaal geeft aan dat er tot op vandaag geen regeringsbeslissing is over eventuele nieuwe vormen van financiële steun voor renovatie. Een zonnerouter zelf wordt nergens gesubsidieerd — en heeft dat ook niet nodig.
+Wat de steun betreft, subsidieert Wallonië de warmtepompboiler niet meer op zich: **de regeling van de Primes Habitation liep af op 30 september 2026**. Sinds 1 oktober kan het toestel alleen nog worden gefinancierd binnen een renovatie met de Rénopack of Rénoprêt, voorbehouden aan woningen met EPB-label G, F of E. Vlaanderen dekt het toestel via Mijn VerbouwPremie, hervormd op 1 maart 2026. Brussel heeft geen werkende premie meer: het Renolution-portaal geeft aan dat er tot op vandaag geen regeringsbeslissing is over eventuele nieuwe vormen van financiële steun voor renovatie. Een zonnerouter zelf wordt nergens gesubsidieerd — en heeft dat ook niet nodig.
 
 ## Optie 3 — De elektrische auto: het grootste reservoir, de grootste rem
 
@@ -312,7 +312,7 @@ Dat hangt volledig van uw gewest af, en dat is de belangrijkste Belgische ongeli
 - [Leefmilieu Brussel — Fotovoltaïsche panelen: nieuwe maatregelen in 2026 voor de groenestroomcertificaten](https://environnement.brussels/citoyen/news/2025/panneaux-photovoltaiques-nouvelles-mesures-en-2026-pour-les-certificats-verts) — toekenningscoëfficiënten voor installaties in dienst genomen sinds 1 april 2026 en verplichting van het RESCert PV-certificaat sinds 1 januari 2026.
 - [CWaPE — Energie delen](https://www.cwape.be/node/5618) — definitie van delen, regel van hetzelfde kwartier, vrije keuze van de verdeelsleutel en vergunningsrol van de CWaPE.
 - [SPW Énergie — Energiegemeenschappen en energie delen binnen eenzelfde gebouw](https://energie.wallonie.be/home/les-marches-et-les-acteurs/communautes-d-energie/communautes-d-energie-et-partage-d-energie-au-sein-d-un-meme-batiment-electricite.html) — in Wallonië erkende vormen van delen, verplichting van een op afstand uitgelezen dubbelfluxmeter op kwartierbasis en behoud van netkosten en heffingen op gedeelde elektriciteit.
-- [SPW Logement — De Primes Habitation, tijdelijke steunregeling van 14/02/2025 tot 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — uiterste indieningsdatum en rol van de voorafgaande woningaudit.
+- [SPW Logement — De Primes Habitation, tijdelijke steunregeling van 14/02/2025 tot 30/09/2026](https://logement.wallonie.be/fr/aide/primes-habitation-2025) — einde van de regeling op 30 september 2026. [Wallex — Besluit van de Waalse Regering van 24 september 2026](https://wallex.wallonie.be/eli/arrete/2026/09/24/2026007096) — Rénopack, koolstofarme warmwatersystemen bij de subsidiabele werken, EPB-label G, F of E. Geraadpleegd op 2 december 2026.
 - [Renolution — het Brusselse renovatieportaal](https://renolution.brussels/fr) — afwezigheid van een regeringsbeslissing over nieuwe vormen van financiële steun voor renovatie in Brussel.
 - [Vlaanderen — Mijn VerbouwPremie](https://www.vlaanderen.be/mijn-verbouwpremie) — hervorming van de regeling op 1 maart 2026, met als voornaamste effect op eigenaar-bewoners uit de twee hoogste inkomenscategorieën.
 - [CREG — Energieprijzen voor gezinnen, vaststellingen april 2026](https://www.creg.be/fr/actualites/prix-de-lenergie-pour-les-menages-constatations-avril-2026) — gewicht van de energiecomponent in de totale elektriciteitsfactuur, gebruikt om de marginale besparing te ramen van een kilowattuur die wordt opgenomen in plaats van geïnjecteerd.
