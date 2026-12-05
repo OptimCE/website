@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: de
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /de/ratgeber/energiegemeinschaften-belgien/
 ---
 
@@ -22,7 +22,7 @@ Energiegemeinschaften stehen im Zentrum der belgischen Energiewende. Von der Eur
 
 ## Was ist eine Energiegemeinschaft?
 
-Eine Energiegemeinschaft ist eine **juristische Person** — meist eine VoG (gemeinnützige Vereinigung) oder eine Genossenschaft — die Privatpersonen, KMU und/oder lokale Behörden zusammenführt, um gemeinsam Energie zu erzeugen, zu teilen, zu speichern oder zu verkaufen. Die Teilnahme ist offen und freiwillig, und die Steuerung bleibt lokal verankert.
+Eine Energiegemeinschaft ist eine **juristische Person** — meist eine VoG (gemeinnützige Vereinigung) oder eine Genossenschaft — die Privatpersonen, Unternehmen und/oder lokale Behörden zusammenführt, um gemeinsam Energie zu erzeugen, zu teilen, zu speichern oder zu verkaufen. Die Teilnahme ist offen und freiwillig, und die Steuerung bleibt lokal verankert.
 
 Operativ ist eine Energiegemeinschaft die **rechtliche Ebene**. Innerhalb dieser Hülle führen eine oder mehrere **Teilungsoperationen** den eigentlichen Energieaustausch durch (mehr dazu weiter unten). Dieselbe Gemeinschaft kann zum Beispiel eine Operation innerhalb eines Gebäudes und eine weitere auf Quartiersebene betreiben.
 
@@ -53,7 +53,7 @@ Die **CEC** (*Communauté d'Énergie Citoyenne*, deutsch *Bürgerenergiegemeinsc
 - **Alle Energiequellen** sind zugelassen (einschließlich nicht erneuerbarer Kraft-Wärme-Kopplung);
 - Die Aktivitäten beschränken sich auf **Strom**;
 - **Keine geografische Beschränkung** — die Mitglieder können weit voneinander entfernt sein;
-- Mitglieder sind erneut Privatpersonen, KMU und lokale Behörden.
+- In der Wallonie **kann jede natürliche oder juristische Person Mitglied werden**, Großunternehmen eingeschlossen; die **tatsächliche Kontrolle** bleibt Privatpersonen, lokalen Behörden und kleinen Unternehmen außerhalb des Energiesektors vorbehalten.
 
 ### CEL — Lokale Energiegemeinschaft
 
@@ -85,7 +85,7 @@ Wichtig zu verstehen: Energieteilung ist **administrativ, nicht physisch**. Die 
 - **Die Verteilnetzbetreiber (VNB)** — ORES, RESA, AIEG, AIESH und REW in der Wallonie; Sibelga in Brüssel; Fluvius in Flandern — betreiben die Zähler, validieren die Teilnehmer und berechnen die Zuteilungen. Siehe zum Beispiel die [Seite von ORES](https://www.ores.be/particulier/communautes-denergie). Unser Werkzeug [„Netzbetreiber finden“](/de/werkzeuge/netzbetreiber-finden/) nennt Ihren anhand der Postleitzahl.
 - **Die regionalen Regulierungsbehörden** — [CWaPE](https://www.cwape.be/secteur/communautes-partage-energie) in der Wallonie, [BRUGEL](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) in Brüssel, [Vlaamse Nutsregulator (ex-VREG)](https://www.vlaamsenutsregulator.be) in Flandern — legen die Regeln fest, überwachen die Tarife und veröffentlichen Leitfäden für Gemeinschaften.
 - **Die Energielieferanten** stellen weiterhin die **Restenergie** in Rechnung, also den Anteil des Verbrauchs, der nicht durch die interne Teilung gedeckt ist.
-- **Die Mitglieder** sind sowohl Prosumer (z. B. mit Photovoltaikanlage) als auch reine Verbraucher, KMU oder lokale Behörden.
+- **Die Mitglieder** sind sowohl Prosumer (z. B. mit Photovoltaikanlage) als auch reine Verbraucher, Unternehmen oder lokale Behörden.
 - **Der Community Manager** ist die Einheit, die die Gemeinschaft im Tagesgeschäft führt: Onboarding neuer Mitglieder, Konfiguration der Aufteilungsschlüssel, Reporting an den VNB. Genau diese Rolle vereinfacht **OptimCE** — siehe das [Benutzerhandbuch](https://guide.optimce.be); die Anwendung enthält außerdem ein [Gemeinschaftsverzeichnis](https://app.optimce.be), das mit einem OptimCE-Konto einsehbar ist.
 
 ## Vorteile — finanziell und ökologisch
@@ -100,7 +100,7 @@ Wichtig zu verstehen: Energieteilung ist **administrativ, nicht physisch**. Die 
 
 ### Wer kann einer Energiegemeinschaft beitreten?
 
-Privatpersonen, KMU und lokale Behörden können teilnehmen. Die Teilnahme ist offen und freiwillig, und ein Mitglied kann die Gemeinschaft jederzeit verlassen.
+Privatpersonen, KMU und lokale Behörden können teilnehmen. In der Wallonie nimmt eine CEC auch Großunternehmen auf, als Mitglieder ohne Anteil an der tatsächlichen Kontrolle. Die Teilnahme ist offen und freiwillig, und ein Mitglied kann die Gemeinschaft jederzeit verlassen.
 
 ### Muss ich meinen Stromlieferanten wechseln?
 
@@ -120,7 +120,7 @@ Das hängt vom Typ ab:
 
 ### Können ein Unternehmen oder eine Gemeinde beitreten?
 
-Ja. **KMU** und **lokale Behörden** sind ausdrücklich berechtigt teilzunehmen, sofern Energie nicht ihre Haupttätigkeit ist.
+Ja. Lokale Behörden sind in einer CER wie in einer CEC zugelassen. In der Wallonie kann ein KMU einer CER beitreten, wenn seine Haupttätigkeit nicht die Teilnahme an Energiegemeinschaften ist; eine CEC nimmt jedes Unternehmen auf, unabhängig von seiner Größe, doch nur kleine Unternehmen außerhalb des Energiesektors können sich an ihrer tatsächlichen Kontrolle beteiligen. Den Weg für Unternehmen beschreibt unser [Leitfaden für Unternehmen](/de/loesungen/unternehmen/).
 
 ### Und in Flandern?
 
@@ -167,6 +167,7 @@ Flandern verfügt über einen gleichwertigen Rahmen unter Aufsicht der **Vlaamse
 - [CWaPE — Energiegemeinschaften und Energieteilung](https://www.cwape.be/secteur/communautes-partage-energie) — wallonische Regulierungsbehörde: Rechtsrahmen und Leitfäden.
 - [CWaPE — Dekrete zu Energiegemeinschaften](https://www.cwape.be/node/6043) — wallonische Gesetzgebung und Evaluierungsbericht 2025.
 - [CWaPE — Vergleich CER und CEC](https://www.cwape.be/node/6044) — detaillierte Unterschiede zwischen beiden Modellen.
+- [CWaPE — Leitfaden zur Prüfung der Satzungskonformität einer Energiegemeinschaft (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (auf Französisch) — Leitlinien vom 25. Juni 2026, Punkt 3.6.2: wer Mitglied einer CER sein kann, CEC offen für jede natürliche oder juristische Person; Punkt 3.7: tatsächliche Kontrolle. Abgerufen am 5. Dezember 2026.
 - [Umwelt Brüssel — Energieteilung und Energiegemeinschaften](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) — Brüsseler Rahmen und Teilungsarten.
 - [ORES — Energiegemeinschaften](https://www.ores.be/particulier/communautes-denergie) — Perspektive des wallonischen VNB.
 - [FÖD Wirtschaft — Anteil erneuerbarer Energiequellen](https://economie.fgov.be/fr/themes/energie/suivi-des-objectifs-europeens/part-des-sources-denergie) — Daten 2024 und Ziele 2030.

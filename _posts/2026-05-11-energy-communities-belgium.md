@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: en
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /en/guides/energy-communities-belgium/
 ---
 
@@ -22,7 +22,7 @@ Energy communities are at the heart of Belgium's energy transition. Framed by th
 
 ## What is an energy community?
 
-An energy community is a **legal entity** — usually a non-profit (ASBL) or a cooperative — that brings together individuals, SMEs and/or local authorities to produce, share, store or sell energy collectively. Participation is open and voluntary, and governance stays local.
+An energy community is a **legal entity** — usually a non-profit (ASBL) or a cooperative — that brings together individuals, companies and/or local authorities to produce, share, store or sell energy collectively. Participation is open and voluntary, and governance stays local.
 
 Operationally, an energy community is the **legal layer**. Inside it, one or more **sharing operations** carry out the actual energy exchange (more on this below). The same community can, for example, run one operation inside a single building and another at neighbourhood scale.
 
@@ -53,7 +53,7 @@ The **CEC** (*Communauté d'Énergie Citoyenne*) comes from Directive 2019/944 a
 - **All energy sources** are allowed (including non-renewable cogeneration);
 - Activities are limited to **electricity**;
 - **No geographic restriction** — members can be far apart;
-- Members are again individuals, SMEs and local authorities.
+- In Wallonia, **any natural or legal person can be a member**, large companies included; **effective control** stays with individuals, local authorities and small enterprises outside the energy sector.
 
 ### CEL — Local Energy Community
 
@@ -85,7 +85,7 @@ Crucial point to grasp: energy sharing is **administrative, not physical**. Elec
 - **DSOs** — ORES, RESA, AIEG, AIESH and REW in Wallonia; Sibelga in Brussels; Fluvius in Flanders — operate meters, validate participants and compute allocations. See for example the dedicated [ORES page](https://www.ores.be/particulier/communautes-denergie). Our [“Find your DSO”](/en/tools/find-my-dso/) tool gives yours from the postcode.
 - **Regional regulators** — [CWaPE](https://www.cwape.be/secteur/communautes-partage-energie) in Wallonia, [BRUGEL](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) in Brussels, [Vlaamse Nutsregulator (ex-VREG)](https://www.vlaamsenutsregulator.be) in Flanders — set rules, supervise tariffs and publish guidance for communities.
 - **Energy suppliers** continue to bill **residual energy**, i.e. the share of consumption not covered by the community's internal sharing.
-- **Members** are prosumers (e.g. equipped with PV), pure consumers, SMEs or local authorities.
+- **Members** are prosumers (e.g. equipped with PV), pure consumers, companies or local authorities.
 - **The community manager** is the entity that runs the community day to day: onboarding new members, configuring allocation keys, reporting to the DSO. This is exactly the role that **OptimCE** simplifies — see the [user guide](https://guide.optimce.be); the application also includes a [community directory](https://app.optimce.be), open to anyone with an OptimCE account.
 
 ## Benefits — financial and ecological
@@ -100,7 +100,7 @@ Crucial point to grasp: energy sharing is **administrative, not physical**. Elec
 
 ### Who can join an energy community?
 
-Individuals, SMEs and local authorities can take part. Participation is open and voluntary, and a member can leave the community at any time.
+Individuals, SMEs and local authorities can take part. In Wallonia, a CEC also accepts large companies, as members with no share in effective control. Participation is open and voluntary, and a member can leave the community at any time.
 
 ### Do I have to change my electricity supplier?
 
@@ -120,7 +120,7 @@ It depends on the type:
 
 ### Can a business or municipality join?
 
-Yes. **SMEs** and **local authorities** are explicitly allowed to take part, provided that energy is not their main activity.
+Yes. Local authorities are admitted to a CER as well as to a CEC. In Wallonia, an SME can join a CER if its main activity is not taking part in energy communities; a CEC accepts any company, whatever its size, but only small enterprises outside the energy sector can share in its effective control. The route specific to companies is set out in our [guide for businesses](/en/solutions/businesses/).
 
 ### What about Flanders?
 
@@ -167,6 +167,7 @@ Through the **smart meters** rolled out by the DSOs, which transmit data every *
 - [CWaPE — Energy communities and energy sharing](https://www.cwape.be/secteur/communautes-partage-energie) — Walloon regulator: legal framework and guidance.
 - [CWaPE — Decrees on energy communities](https://www.cwape.be/node/6043) — Walloon legislation and 2025 evaluation report.
 - [CWaPE — CER vs. CEC comparison](https://www.cwape.be/node/6044) — detailed differences between the two models.
+- [CWaPE — Guide on the compliance review of energy community statutes (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in French) — guidelines of 25 June 2026, point 3.6.2: who may be a member of a CER, a CEC open to any natural or legal person; point 3.7: effective control. Accessed on 5 December 2026.
 - [environnement.brussels — Energy sharing and communities](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) — Brussels framework and sharing types.
 - [ORES — Energy communities](https://www.ores.be/particulier/communautes-denergie) — perspective of the Walloon DSO.
 - [Federal Public Service Economy — Share of renewable energy sources](https://economie.fgov.be/fr/themes/energie/suivi-des-objectifs-europeens/part-des-sources-denergie) — 2024 figures and 2030 targets.

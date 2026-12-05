@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: en
 ref: create-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-25 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /en/guides/create-energy-community-wallonia/
 ---
 
@@ -39,8 +39,9 @@ In Wallonia, two models coexist and are governed by the [CWaPE](https://www.cwap
 | Energy source | **Renewables only** (PV, wind, biomass, quality cogeneration) | **Any source**, including non-renewable |
 | Energy shared | Electricity + heat | Electricity only |
 | Geographic scope | **Limited** (proximity criterion) | **None**: members can be far apart |
-| Members | Individuals, SMEs, local authorities | Individuals, SMEs, local authorities |
-| Typical use | Neighbourhood, industrial park, school + neighbours | Multi-site corporate, cogeneration from fossil sources |
+| Members | Individuals, SMEs, local authorities | **Any natural or legal person**, large companies included |
+| Effective control | Participants located near the installations | Individuals, local authorities, small enterprises outside the energy sector |
+| Typical use | Neighbourhood, industrial park, school + neighbours | Members far apart from each other, cogeneration from fossil sources |
 
 **How to decide?** Ask yourself three questions:
 
@@ -86,7 +87,7 @@ The CWaPE provides a **standard form** that structures the notification. It cove
 
 - The **legal identity** of the community: form, name, registered office, BCE number, statutes.
 - The **representative** appointed and their contact details.
-- The **list of initial members** (individuals, SMEs, local authorities) with their EANs.
+- The **list of initial members** (individuals, companies, local authorities) with their EANs.
 - The **sharing configuration** envisaged: community type (CER/CEC), scope, shared energy source, allocation key.
 - The **DSO** concerned (ORES, RESA, AIEG, AIESH or REW) and the associated delivery points.
 
@@ -181,7 +182,7 @@ No **specific administrative fee** is owed to the CWaPE for the notification its
 
 ### Who can create an energy community in Wallonia?
 
-Any individual, SME or local authority can initiate a community. The essential condition is that **energy is not the main activity** of the members (except for local authorities).
+Any individual, SME or local authority can initiate a community. In a CER, an SME must not have **taking part in energy communities as its main activity**. A CEC also accepts large companies as members, but its **effective control** stays with natural persons, local authorities and small enterprises whose main field is not energy.
 
 ### How many members are required at minimum?
 
@@ -209,7 +210,7 @@ Yes for a **CEC** (no geographic limit). For a **CER**, the Walloon decree's pro
 
 ### Can a school, a municipality or an industrial park join?
 
-Yes. **Local authorities** (municipalities, inter-municipal entities, public social welfare centres — and **every school, whatever its network**) and **SMEs** are explicitly allowed to join a CER or a CEC. For public buildings, the municipality can be both producer (school rooftop PV) and consumer through its other buildings. The route specific to a local authority — perimeter, legal form, public procurement and the social-tariff trap — is detailed in [“Energy communities: a guide for municipalities”](/en/solutions/municipalities/). The school status, however, is broader than assumed and does not depend on the organising authority: that is the subject of [“Schools: a guide to energy sharing”](/en/solutions/schools/).
+Yes. **Local authorities** (municipalities, inter-municipal entities, public social welfare centres — and **every school, whatever its network**) and **SMEs** are explicitly allowed to join a CER or a CEC. Large companies in a park can only join a CEC, without holding effective control ([CWaPE](https://www.cwape.be/node/6057), in French); their route is set out in our [guide for businesses](/en/solutions/businesses/). For public buildings, the municipality can be both producer (school rooftop PV) and consumer through its other buildings. The route specific to a local authority — perimeter, legal form, public procurement and the social-tariff trap — is detailed in [“Energy communities: a guide for municipalities”](/en/solutions/municipalities/). The school status, however, is broader than assumed and does not depend on the organising authority: that is the subject of [“Schools: a guide to energy sharing”](/en/solutions/schools/).
 
 ## Would you rather join an existing community?
 
@@ -230,6 +231,8 @@ To get started or to compare features, see the [OptimCE user guide](https://guid
 - [CWaPE — What is the procedure to create an energy community?](https://www.cwape.be/node/6052) — mandatory notification, standard form, 10-business-day deadline for the acknowledgement of receipt.
 - [CWaPE — Explanatory guide to the form for modifying electricity sharing, July 2025](https://www.cwape.be/documents/download/6017) (in French) — addition of a participant examined by the DSO then the CWaPE, maximum times.
 - [CWaPE — Energy communities](https://www.cwape.be/node/158) — Walloon framework, community types, legal foundations, notification and annual reporting.
+- [CWaPE — Guide on the compliance review of energy community statutes (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in French) — guidelines of 25 June 2026, point 3.6.2: who may be a member of a CER, a CEC open to any natural or legal person; point 3.7: effective control, reserved for participants near the installations (CER) or for individuals, local authorities and small enterprises outside the energy sector (CEC). Accessed on 5 December 2026.
+- [CWaPE — Can I take part in energy sharing as a company located in a business park?](https://www.cwape.be/node/6057) (in French) — only SMEs in a CER; large and medium-sized companies may be members of a CEC without holding effective control.
 - [CWaPE — Energy communities and energy sharing](https://www.cwape.be/secteur/communautes-partage-energie) — general Walloon framework on sharing and communities.
 - [CWaPE — Network operators](https://www.cwape.be/node/160) — the five electricity DSOs active in Wallonia, two of which, ORES and RESA, also distribute gas.
 - [ORES — Start an energy community (CER/CEC)](https://www.ores.be/particulier/demarrer-partage-cer-cec) — steps on the distribution system operator side.

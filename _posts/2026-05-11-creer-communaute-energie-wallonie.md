@@ -10,7 +10,7 @@ lang: fr
 ref: create-energy-community-wallonia
 pillar: communautes-energie
 permalink: /guides/creer-communaute-energie-wallonie/
-last_modified_at: 2026-11-25 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 ---
 
 La Wallonie est, à ce jour, la région belge où les communautés d'énergie se déploient le plus rapidement. Cadre légal stabilisé depuis 2022, formulaire-type publié par la CWaPE, gestionnaires de réseau outillés : tous les ingrédients sont réunis pour qu'un groupe de citoyens, une commune, une école ou un parc d'entreprises lance son propre partage d'énergie. Ce guide décrit, pas à pas, **la procédure complète** : du choix du type de communauté à la mise en service du partage avec votre gestionnaire de réseau de distribution (GRD). Si vous n'êtes pas encore familier avec la notion même de communauté d'énergie, commencez par notre article [« Communautés d'énergie en Belgique : CER, CEC, CEL »](/guides/communautes-energie-belgique/) — il pose le vocabulaire repris ici.
@@ -39,8 +39,9 @@ En Wallonie, deux modèles coexistent et sont régis par la [CWaPE](https://www.
 | Source d'énergie | **Renouvelable uniquement** (PV, éolien, biomasse, cogénération qualité) | **Toutes sources**, y compris non renouvelables |
 | Énergie partagée | Électricité + chaleur | Électricité uniquement |
 | Périmètre géographique | **Limité** (critère de proximité) | **Aucun** : membres possiblement éloignés |
-| Membres | Particuliers, PME, autorités locales | Particuliers, PME, autorités locales |
-| Usage typique | Quartier, parc d'entreprises, école + voisinage | Multi-sites d'un même groupe, énergie issue de cogénération fossile |
+| Membres | Particuliers, PME, autorités locales | **Toute personne physique ou morale**, grandes entreprises comprises |
+| Contrôle effectif | Participants situés à proximité des installations | Particuliers, autorités locales, petites entreprises hors secteur de l'énergie |
+| Usage typique | Quartier, parc d'entreprises, école + voisinage | Membres éloignés les uns des autres, énergie issue de cogénération fossile |
 
 **Comment trancher ?** Posez-vous trois questions :
 
@@ -86,7 +87,7 @@ La CWaPE met à disposition un **formulaire-type** qui structure la notification
 
 - L'**identité juridique** de la communauté : forme, dénomination, siège, numéro BCE, statuts.
 - Le **représentant** désigné et ses coordonnées.
-- La **liste des membres** initiaux (particuliers, PME, autorités locales) avec leurs EAN.
+- La **liste des membres** initiaux (particuliers, entreprises, autorités locales) avec leurs EAN.
 - La **configuration du partage** envisagée : type de communauté (CER/CEC), périmètre, source d'énergie partagée, clé de répartition.
 - Le **gestionnaire de réseau** concerné (ORES, RESA, AIEG, AIESH ou REW) et les points de fourniture associés.
 
@@ -181,7 +182,7 @@ Aucun **frais administratif spécifique** n'est dû à la CWaPE pour la notifica
 
 ### Qui peut créer une communauté d'énergie en Wallonie ?
 
-Toute personne physique, PME ou autorité locale peut être à l'initiative d'une communauté. La condition essentielle est que **l'énergie ne constitue pas l'activité principale** des membres (à l'exception des autorités locales).
+Toute personne physique, PME ou autorité locale peut être à l'initiative d'une communauté. Dans une CER, une PME ne doit pas avoir pour **activité principale la participation à des communautés d'énergie**. Une CEC accepte aussi les grandes entreprises comme membres, mais son **contrôle effectif** reste aux personnes physiques, aux autorités locales et aux petites entreprises dont l'énergie n'est pas le principal domaine d'activité.
 
 ### Combien faut-il de membres au minimum ?
 
@@ -209,7 +210,7 @@ Oui pour une **CEC** (pas de limite géographique). Pour une **CER**, le critèr
 
 ### Une école, une commune ou un parc d'entreprises peuvent-ils participer ?
 
-Oui. Les **autorités locales** (communes, intercommunales, CPAS — et **toutes les écoles, quel que soit leur réseau**) et les **PME** sont explicitement autorisées à rejoindre une CER ou une CEC. Pour les bâtiments publics, la commune peut être à la fois productrice (toiture PV de l'école) et consommatrice via ses autres bâtiments. Le parcours propre à un pouvoir local — périmètre, forme juridique, marché public et piège du tarif social — est détaillé dans [« Communauté d'énergie : le guide des communes »](/solutions/communes/). Le statut scolaire, lui, est plus large qu'on ne le croit et ne dépend pas du pouvoir organisateur : c'est l'objet de [« Écoles : le guide du partage d'énergie »](/solutions/ecoles/).
+Oui. Les **autorités locales** (communes, intercommunales, CPAS — et **toutes les écoles, quel que soit leur réseau**) et les **PME** sont explicitement autorisées à rejoindre une CER ou une CEC. Les grandes entreprises d'un parc ne peuvent entrer que dans une CEC, sans en détenir le contrôle effectif ([CWaPE](https://www.cwape.be/node/6057)) ; leur parcours est détaillé dans [« Communauté d'énergie : le guide des entreprises »](/solutions/entreprises/). Pour les bâtiments publics, la commune peut être à la fois productrice (toiture PV de l'école) et consommatrice via ses autres bâtiments. Le parcours propre à un pouvoir local — périmètre, forme juridique, marché public et piège du tarif social — est détaillé dans [« Communauté d'énergie : le guide des communes »](/solutions/communes/). Le statut scolaire, lui, est plus large qu'on ne le croit et ne dépend pas du pouvoir organisateur : c'est l'objet de [« Écoles : le guide du partage d'énergie »](/solutions/ecoles/).
 
 ## Vous préférez rejoindre une communauté existante ?
 
@@ -230,6 +231,8 @@ Pour démarrer ou comparer les fonctionnalités, consultez le [guide utilisateur
 - [CWaPE — Quelle est la procédure à suivre pour créer une communauté d'énergie ?](https://www.cwape.be/node/6052) — notification obligatoire, formulaire-type, délai de 10 jours ouvrables pour l'accusé de réception.
 - [CWaPE — Guide explicatif du formulaire de modification de partage d'électricité, juillet 2025](https://www.cwape.be/documents/download/6017) — ajout d'un participant examiné par le GRD puis par la CWaPE, délais maximaux.
 - [CWaPE — Communautés d'énergie](https://www.cwape.be/node/158) — cadre wallon, types de communautés, bases légales, notification et rapportage annuel.
+- [CWaPE — Guide relatif au contrôle de conformité des statuts d'une communauté d'énergie (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) — lignes directrices du 25 juin 2026, point 3.6.2 : qualité des membres d'une CER, CEC ouverte à toute personne physique ou morale ; point 3.7 : contrôle effectif, réservé aux participants proches des installations (CER) ou aux particuliers, autorités locales et petites entreprises hors secteur de l'énergie (CEC). Consulté le 5 décembre 2026.
+- [CWaPE — Puis-je participer à un partage d'énergie en tant qu'entreprise située dans un zoning ?](https://www.cwape.be/node/6057) — seules les PME dans une CER ; grandes et moyennes entreprises membres d'une CEC sans en détenir le contrôle effectif.
 - [CWaPE — Communautés d'énergie et partage d'énergie](https://www.cwape.be/secteur/communautes-partage-energie) — cadre général wallon du partage et des communautés.
 - [CWaPE — Les gestionnaires de réseaux](https://www.cwape.be/node/160) — les cinq GRD d'électricité actifs en Wallonie, dont deux, ORES et RESA, distribuent aussi le gaz.
 - [ORES — Démarrer une communauté d'énergie (CER/CEC)](https://www.ores.be/particulier/demarrer-partage-cer-cec) — démarches côté gestionnaire de réseau et étapes de lancement.

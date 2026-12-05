@@ -10,7 +10,7 @@ lang: fr
 ref: energy-communities-belgium
 pillar: communautes-energie
 permalink: /guides/communautes-energie-belgique/
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 ---
 
 Les communautés d'énergie sont au cœur de la transition énergétique en Belgique. Encadrées par l'Union européenne et déclinées par chaque région — Wallonie, Bruxelles, Flandre — elles permettent à des citoyens, des entreprises et des autorités locales de produire, partager et consommer leur propre énergie. Cet article passe en revue les trois formes officielles (CER, CEC, CEL), explique comment fonctionne le partage d'énergie, présente les acteurs clés et résume les bénéfices financiers et écologiques.
@@ -22,7 +22,7 @@ Les communautés d'énergie sont au cœur de la transition énergétique en Belg
 
 ## Qu'est-ce qu'une communauté d'énergie ?
 
-Une communauté d'énergie est une **personne morale** — généralement une ASBL ou une coopérative — qui regroupe des particuliers, des PME et/ou des autorités locales pour produire, partager, stocker ou vendre de l'énergie collectivement. La participation est ouverte et volontaire, et la gouvernance reste locale.
+Une communauté d'énergie est une **personne morale** — généralement une ASBL ou une coopérative — qui regroupe des particuliers, des entreprises et/ou des autorités locales pour produire, partager, stocker ou vendre de l'énergie collectivement. La participation est ouverte et volontaire, et la gouvernance reste locale.
 
 Sur le plan opérationnel, une communauté d'énergie est une **structure juridique** qui peut héberger une ou plusieurs **opérations de partage** (voir ci-dessous). Une même communauté peut, par exemple, gérer un partage à l'intérieur d'un immeuble et un partage à l'échelle d'un quartier.
 
@@ -53,7 +53,7 @@ La **CEC** découle de la directive 2019/944 et offre un cadre plus souple :
 - **Toutes les sources d'énergie** sont admises (y compris la cogénération non renouvelable) ;
 - Les activités sont limitées à l'**électricité** ;
 - **Aucune restriction géographique** : les membres peuvent être éloignés les uns des autres ;
-- Les membres sont aussi des particuliers, PME et autorités locales.
+- En Wallonie, **toute personne physique ou morale peut en être membre**, grande entreprise comprise ; le **contrôle effectif** reste réservé aux particuliers, aux autorités locales et aux petites entreprises hors secteur de l'énergie.
 
 ### CEL — Communauté d'Énergie Locale
 
@@ -85,7 +85,7 @@ Point essentiel à comprendre : le partage d'énergie est **administratif, pas p
 - **Les gestionnaires de réseau (GRD)** — ORES, RESA, AIEG, AIESH et REW en Wallonie ; Sibelga à Bruxelles ; Fluvius en Flandre — exploitent les compteurs, valident les participants et calculent les répartitions. Voir par exemple la page dédiée d'[ORES](https://www.ores.be/particulier/communautes-denergie). Notre outil [« Quel est mon GRD ? »](/outils/quel-est-mon-grd/) donne le vôtre à partir du code postal.
 - **Les régulateurs régionaux** — la [CWaPE](https://www.cwape.be/secteur/communautes-partage-energie) en Wallonie, [BRUGEL](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) à Bruxelles, le [Vlaamse Nutsregulator (ex-VREG)](https://www.vlaamsenutsregulator.be) en Flandre — fixent les règles, supervisent les tarifs et publient des guides à destination des communautés.
 - **Les fournisseurs d'énergie** continuent de facturer l'**énergie résiduelle**, c'est-à-dire la part de la consommation non couverte par le partage interne.
-- **Les membres** sont à la fois des prosommateurs (équipés en photovoltaïque par exemple), des consommateurs, des PME ou des autorités locales.
+- **Les membres** sont à la fois des prosommateurs (équipés en photovoltaïque par exemple), des consommateurs, des entreprises ou des autorités locales.
 - **Le gestionnaire de communauté** est l'entité qui pilote la communauté au quotidien : intégration de nouveaux membres, configuration des clés de répartition, reporting au GRD. C'est précisément ce rôle qu'**OptimCE** simplifie : consultez le [guide utilisateur](https://guide.optimce.be) ; l'application comprend aussi un [annuaire des communautés](https://app.optimce.be), consultable avec un compte OptimCE.
 
 ## Bénéfices : financiers et écologiques
@@ -100,7 +100,7 @@ Point essentiel à comprendre : le partage d'énergie est **administratif, pas p
 
 ### Qui peut rejoindre une communauté d'énergie ?
 
-Les particuliers, les PME et les autorités locales peuvent y participer. La participation est libre et volontaire, et un membre peut à tout moment quitter la communauté.
+Les particuliers, les PME et les autorités locales peuvent y participer. En Wallonie, une CEC accepte aussi les grandes entreprises, comme membres sans part au contrôle effectif. La participation est libre et volontaire, et un membre peut à tout moment quitter la communauté.
 
 ### Dois-je changer de fournisseur d'électricité ?
 
@@ -120,7 +120,7 @@ Cela dépend du type :
 
 ### Une entreprise ou une commune peut-elle adhérer ?
 
-Oui. Les PME et les autorités locales sont explicitement autorisées à participer, à condition que l'énergie ne constitue pas leur activité principale.
+Oui. Les autorités locales sont admises dans une CER comme dans une CEC. En Wallonie, une PME peut rejoindre une CER si son activité principale n'est pas la participation à des communautés d'énergie ; une CEC accepte toute entreprise, quelle que soit sa taille, mais seules les petites entreprises hors secteur de l'énergie peuvent en partager le contrôle effectif. Le parcours propre aux entreprises est détaillé dans [« Communauté d'énergie : le guide des entreprises »](/solutions/entreprises/).
 
 ### Et en Flandre ?
 
@@ -167,6 +167,7 @@ Via les **compteurs communicants** (smart meters) déployés par les GRD, qui tr
 - [CWaPE — Communautés et partage d'énergie](https://www.cwape.be/secteur/communautes-partage-energie) — régulateur wallon : cadre légal et guides.
 - [CWaPE — Décrets sur les communautés d'énergie](https://www.cwape.be/node/6043) — législation wallonne et rapport d'évaluation 2025.
 - [CWaPE — Comparaison CER et CEC](https://www.cwape.be/node/6044) — différences détaillées entre les deux modèles.
+- [CWaPE — Guide relatif au contrôle de conformité des statuts d'une communauté d'énergie (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) — lignes directrices du 25 juin 2026, point 3.6.2 : qualité des membres d'une CER, CEC ouverte à toute personne physique ou morale ; point 3.7 : contrôle effectif. Consulté le 5 décembre 2026.
 - [Bruxelles Environnement — Partage et communautés d'énergie](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) — cadre bruxellois et types de partage.
 - [ORES — Communautés d'énergie](https://www.ores.be/particulier/communautes-denergie) — perspective du gestionnaire de réseau wallon.
 - [SPF Économie — Part des sources d'énergie renouvelables](https://economie.fgov.be/fr/themes/energie/suivi-des-objectifs-europeens/part-des-sources-denergie) — statistiques 2024 et objectifs 2030.

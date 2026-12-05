@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: de
 ref: create-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-25 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /de/ratgeber/energiegemeinschaft-gruenden-wallonien/
 ---
 
@@ -39,8 +39,9 @@ In der Wallonie bestehen zwei Modelle nebeneinander, beide reguliert von der [CW
 | Energiequelle | **Nur Erneuerbare** (PV, Wind, Biomasse, Qualitäts-KWK) | **Alle Quellen**, auch nicht-erneuerbare |
 | Geteilte Energie | Strom + Wärme | Nur Strom |
 | Geografischer Umfang | **Begrenzt** (Nähe-Kriterium) | **Keiner**: Mitglieder können weit entfernt sein |
-| Mitglieder | Privatpersonen, KMU, Gebietskörperschaften | Privatpersonen, KMU, Gebietskörperschaften |
-| Typische Anwendung | Wohnviertel, Gewerbepark, Schule + Nachbarschaft | Mehrstandort-Unternehmen, KWK aus fossilen Quellen |
+| Mitglieder | Privatpersonen, KMU, Gebietskörperschaften | **Jede natürliche oder juristische Person**, Großunternehmen eingeschlossen |
+| Tatsächliche Kontrolle | Teilnehmer in der Nähe der Anlagen | Privatpersonen, Gebietskörperschaften, kleine Unternehmen außerhalb des Energiesektors |
+| Typische Anwendung | Wohnviertel, Gewerbepark, Schule + Nachbarschaft | Weit voneinander entfernte Mitglieder, KWK aus fossilen Quellen |
 
 **Wie entscheiden?** Stellen Sie sich drei Fragen:
 
@@ -86,7 +87,7 @@ Die CWaPE stellt ein **Standardformular** zur Strukturierung der Meldung bereit.
 
 - Die **Rechtsidentität** der Gemeinschaft: Form, Bezeichnung, Sitz, ZUO-Nummer (BCE), Statuten.
 - Den **benannten Vertreter** und seine Kontaktdaten.
-- Die **Liste der Gründungsmitglieder** (Privatpersonen, KMU, Gebietskörperschaften) mit ihren EANs.
+- Die **Liste der Gründungsmitglieder** (Privatpersonen, Unternehmen, Gebietskörperschaften) mit ihren EANs.
 - Die **vorgesehene Teilungskonfiguration**: Gemeinschaftstyp (CER/CEC), Umfang, geteilte Energiequelle, Aufteilungsschlüssel.
 - Den **betroffenen Netzbetreiber** (ORES, RESA, AIEG, AIESH oder REW) und die zugehörigen Lieferpunkte.
 
@@ -181,7 +182,7 @@ Für die Meldung selbst ist **keine spezifische Verwaltungsgebühr** an die CWaP
 
 ### Wer kann in der Wallonie eine Energiegemeinschaft gründen?
 
-Jede natürliche Person, jedes KMU oder jede Gebietskörperschaft kann eine Gemeinschaft ins Leben rufen. Die wesentliche Bedingung ist, dass **Energie nicht die Haupttätigkeit** der Mitglieder ist (außer für Gebietskörperschaften).
+Jede natürliche Person, jedes KMU oder jede Gebietskörperschaft kann eine Gemeinschaft ins Leben rufen. In einer CER darf die **Haupttätigkeit** eines KMU **nicht die Teilnahme an Energiegemeinschaften** sein. Eine CEC nimmt auch Großunternehmen als Mitglieder auf, doch ihre **tatsächliche Kontrolle** bleibt natürlichen Personen, Gebietskörperschaften und kleinen Unternehmen vorbehalten, deren Hauptgebiet nicht die Energie ist.
 
 ### Wie viele Mitglieder sind mindestens erforderlich?
 
@@ -209,7 +210,7 @@ Ja bei einer **CEC** (keine geografische Begrenzung). Bei einer **CER** muss das
 
 ### Können eine Schule, eine Gemeinde oder ein Gewerbepark teilnehmen?
 
-Ja. **Gebietskörperschaften** (Gemeinden, Interkommunalen, ÖSHZ — und **alle Schulen, unabhängig von ihrem Netz**) und **KMU** sind ausdrücklich berechtigt, einer CER oder CEC beizutreten. Bei öffentlichen Gebäuden kann die Gemeinde gleichzeitig Erzeuger (Dach-PV der Schule) und Verbraucher über ihre anderen Gebäude sein. Der eigene Weg einer lokalen Behörde — Perimeter, Rechtsform, öffentlicher Auftrag und die Falle des Sozialtarifs — wird in [„Energiegemeinschaft: Leitfaden für Gemeinden“](/de/loesungen/gemeinden/) ausführlich behandelt. Der Schulstatus ist hingegen weiter, als man annimmt, und hängt nicht vom Schulträger ab: darum geht es in [„Schulen: der Leitfaden zum Energieteilen“](/de/loesungen/schulen/).
+Ja. **Gebietskörperschaften** (Gemeinden, Interkommunalen, ÖSHZ — und **alle Schulen, unabhängig von ihrem Netz**) und **KMU** sind ausdrücklich berechtigt, einer CER oder CEC beizutreten. Großunternehmen eines Gewerbeparks können nur einer CEC beitreten, ohne die tatsächliche Kontrolle auszuüben ([CWaPE](https://www.cwape.be/node/6057), auf Französisch); ihren Weg beschreibt unser [Leitfaden für Unternehmen](/de/loesungen/unternehmen/). Bei öffentlichen Gebäuden kann die Gemeinde gleichzeitig Erzeuger (Dach-PV der Schule) und Verbraucher über ihre anderen Gebäude sein. Der eigene Weg einer lokalen Behörde — Perimeter, Rechtsform, öffentlicher Auftrag und die Falle des Sozialtarifs — wird in [„Energiegemeinschaft: Leitfaden für Gemeinden“](/de/loesungen/gemeinden/) ausführlich behandelt. Der Schulstatus ist hingegen weiter, als man annimmt, und hängt nicht vom Schulträger ab: darum geht es in [„Schulen: der Leitfaden zum Energieteilen“](/de/loesungen/schulen/).
 
 ## Möchten Sie lieber einer bestehenden Gemeinschaft beitreten?
 
@@ -230,6 +231,8 @@ Zum Einstieg oder zum Funktionsvergleich konsultieren Sie das [OptimCE-Benutzerh
 - [CWaPE — Welches Verfahren ist zur Gründung einer Energiegemeinschaft zu befolgen?](https://www.cwape.be/node/6052) — verpflichtende Meldung, Standardformular, 10-Werktage-Frist für die Empfangsbestätigung.
 - [CWaPE — Erläuterungen zum Formular für die Änderung einer Stromteilung, Juli 2025](https://www.cwape.be/documents/download/6017) (auf Französisch) — Beitritt eines Teilnehmers vom VNB und dann von der CWaPE geprüft, Höchstfristen.
 - [CWaPE — Energiegemeinschaften](https://www.cwape.be/node/158) — wallonischer Rahmen, Gemeinschaftstypen, Rechtsgrundlagen, Meldung und Jahresberichterstattung.
+- [CWaPE — Leitfaden zur Prüfung der Satzungskonformität einer Energiegemeinschaft (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (auf Französisch) — Leitlinien vom 25. Juni 2026, Punkt 3.6.2: wer Mitglied einer CER sein kann, CEC offen für jede natürliche oder juristische Person; Punkt 3.7: tatsächliche Kontrolle, vorbehalten den Teilnehmern in der Nähe der Anlagen (CER) oder Privatpersonen, Gebietskörperschaften und kleinen Unternehmen außerhalb des Energiesektors (CEC). Abgerufen am 5. Dezember 2026.
+- [CWaPE — Kann ich als Unternehmen in einem Gewerbegebiet an einer Energieteilung teilnehmen?](https://www.cwape.be/node/6057) (auf Französisch) — nur KMU in einer CER; große und mittlere Unternehmen können Mitglied einer CEC sein, ohne die tatsächliche Kontrolle auszuüben.
 - [CWaPE — Energiegemeinschaften und Energieteilung](https://www.cwape.be/secteur/communautes-partage-energie) — allgemeiner wallonischer Rahmen für Teilung und Gemeinschaften.
 - [CWaPE — Die Netzbetreiber](https://www.cwape.be/node/160) — die fünf in der Wallonie tätigen Stromnetzbetreiber, von denen zwei, ORES und RESA, auch Gas verteilen.
 - [ORES — Eine Energiegemeinschaft starten (CER/CEC)](https://www.ores.be/particulier/demarrer-partage-cer-cec) — Vorgehen auf Seiten des Verteilnetzbetreibers.

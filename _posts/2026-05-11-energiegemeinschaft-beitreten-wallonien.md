@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: de
 ref: join-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-24 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /de/ratgeber/energiegemeinschaft-beitreten-wallonien/
 ---
 
@@ -40,11 +40,11 @@ Der wallonische Rahmen, festgelegt im Dekret vom 5. Mai 2022 und präzisiert von
 |---|---|---|
 | Privater Eigentümer | Ja | Intelligenter Zähler; EAN innerhalb des Perimeters (CER) |
 | Privater Mieter | Ja | Idem; Eigentümer bei mehrjähriger Verpflichtung informieren |
-| Selbstständiger / KMU | Ja | Energie darf nicht die Haupttätigkeit sein |
-| Großunternehmen | In der Regel nein | KMU, Privatpersonen und Gebietskörperschaften vorbehalten |
+| Selbstständiger / KMU | Ja | CER: Haupttätigkeit ist nicht die Teilnahme an Energiegemeinschaften; CEC: Kontrolle kleinen Unternehmen außerhalb des Energiesektors vorbehalten |
+| Großunternehmen | Nur CEC | Mitglied oder Gesellschafter, ohne Anteil an der tatsächlichen Kontrolle |
 | Gemeinde, Schule, Interkommunale | Ja | Keine Bedingung „Energie nicht Haupttätigkeit“ |
 | Lokale VoG (keine Behörde) | Ja | Wie ein Verbraucher behandelt |
-| Akteur des Energiesektors | In der Regel nein | Haupttätigkeit unvereinbar |
+| Akteur des Energiesektors | CEC ohne Kontrolle; CER als KMU | VNB dürfen keiner Gemeinschaft angehören |
 
 ### Privatpersonen — Mieter wie Eigentümer
 
@@ -52,9 +52,11 @@ Jede Privatperson kann beitreten, ob Eigentümer oder Mieter. Die Teilung folgt 
 
 Ein Mieter hat allerdings eigene Beschränkungen, angefangen bei einer Beitrittsfrist, die seiner Kündigungsfrist nahezu entspricht. Sie sind in [„Mieter: Solarstrom ohne eigenes Dach“](/de/ratgeber/solar-mieter-ohne-dach-leitfaden/) ausgeführt.
 
-### KMU und Selbstständige
+### Unternehmen und Selbstständige
 
-KMU und Selbstständige können einer CER oder CEC beitreten, **sofern Energie nicht ihre Haupttätigkeit ist** (Stromerzeuger, Lieferanten und Händler sind in der Regel ausgeschlossen). Das Kriterium ist im Standardformular vermerkt, mit dem die CWaPE Gemeinschaften meldet (siehe das [CWaPE-Verfahren](https://www.cwape.be/node/6052)).
+KMU und Selbstständige können einer CER beitreten, **sofern ihre Haupttätigkeit nicht die Teilnahme an Energiegemeinschaften ist**. Eine CEC ist offener: **Jede natürliche oder juristische Person kann Mitglied werden, unabhängig von ihrer Größe**, Großunternehmen eingeschlossen. Die tatsächliche Kontrolle der CEC bleibt jedoch natürlichen Personen, Gebietskörperschaften und kleinen Unternehmen (weniger als 50 Beschäftigte, Jahresumsatz oder Bilanzsumme höchstens 10 Millionen Euro) vorbehalten, deren Hauptgebiet nicht die Energie ist. Die Größe wird mit den verbundenen Unternehmen zusammengerechnet: Die Tochter eines Großkonzerns mit weniger als 50 Beschäftigten kann weder einer CER beitreten noch eine CEC kontrollieren ([CWaPE, Leitlinien vom 25. Juni 2026, Punkt 3.6.2](https://www.cwape.be/documents/download/5963), auf Französisch).
+
+Das Unternehmen muss außerdem an das Verteilernetz oder an das lokale Übertragungsnetz angeschlossen sein: Ist es an das Übertragungsnetz angeschlossen, kann es nicht im wallonischen Rahmen teilen ([CWaPE](https://www.cwape.be/node/6057), auf Französisch). Den Weg für Unternehmen beschreibt unser [Leitfaden für Unternehmen](/de/loesungen/unternehmen/).
 
 ### Gebietskörperschaften und Institutionen
 
@@ -248,6 +250,8 @@ Für den allgemeinen Kontext — was eine Energiegemeinschaft ist und welche eur
 - [CWaPE — Energiegemeinschaften und Energieteilung](https://www.cwape.be/secteur/communautes-partage-energie) — wallonischer Rahmen der Beitrittsvoraussetzungen und der Teilung.
 - [CWaPE — Verfahren zur Gründung einer Energiegemeinschaft](https://www.cwape.be/node/6052) — Standardformular, Liste der zulässigen Mitglieder, Meldung.
 - [CWaPE — Erläuterungen zum Formular für die Änderung einer Stromteilung, Juli 2025](https://www.cwape.be/documents/download/6017) (auf Französisch) — Beitritt eines Teilnehmers vom VNB und dann von der CWaPE geprüft, Austritt allein beim VNB, Höchstfristen.
+- [CWaPE — Leitfaden zur Prüfung der Satzungskonformität einer Energiegemeinschaft (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (auf Französisch) — Leitlinien vom 25. Juni 2026, Punkt 3.6.2: wer Mitglied einer CER sein kann, CEC offen für jede natürliche oder juristische Person, Größe mit verbundenen Unternehmen berechnet; Punkt 3.7: tatsächliche Kontrolle. Abgerufen am 5. Dezember 2026.
+- [CWaPE — Kann ich als Unternehmen in einem Gewerbegebiet an einer Energieteilung teilnehmen?](https://www.cwape.be/node/6057) (auf Französisch) — große und mittlere Unternehmen können Mitglied einer CEC sein, ohne die tatsächliche Kontrolle auszuüben; keine wallonische Teilung für ein an das Übertragungsnetz angeschlossenes Unternehmen.
 - [SPW Énergie — Energiegemeinschaften und Energieteilung](https://energie.wallonie.be) — Rolle des Facilitators und offizielle Aufklärung.
 - [Énergie commune — Gemeinschaft](https://energiecommune.be) — Vermittlungsformular für Bürger auf der Suche nach einer wallonischen Gemeinschaft.
 - [Énergie+ — Wie eine Energiegemeinschaft in der Wallonie aufsetzen](https://energieplus-lesite.be/webinaire/comment-mettre-en-place-une-communaute-denergie-en-wallonie/) — Logik des Beitritts und der Teilnahme.

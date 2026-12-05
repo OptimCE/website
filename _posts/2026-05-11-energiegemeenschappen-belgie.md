@@ -9,7 +9,7 @@ tags: [community, administrative]
 lang: nl
 ref: energy-communities-belgium
 pillar: communautes-energie
-last_modified_at: 2026-11-27 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /nl/gidsen/energiegemeenschappen-belgie/
 ---
 
@@ -22,7 +22,7 @@ Energiegemeenschappen staan centraal in de Belgische energietransitie. Ze zijn o
 
 ## Wat is een energiegemeenschap?
 
-Een energiegemeenschap is een **rechtspersoon** — meestal een vzw of een coöperatie — die particulieren, kmo's en/of lokale overheden samenbrengt om collectief energie te produceren, te delen, op te slaan of te verkopen. Deelname is open en vrijwillig, en het bestuur blijft lokaal verankerd.
+Een energiegemeenschap is een **rechtspersoon** — meestal een vzw of een coöperatie — die particulieren, ondernemingen en/of lokale overheden samenbrengt om collectief energie te produceren, te delen, op te slaan of te verkopen. Deelname is open en vrijwillig, en het bestuur blijft lokaal verankerd.
 
 Operationeel is een energiegemeenschap de **juridische laag**. Daarbinnen voeren een of meerdere **deelacties** (sharing operations) de eigenlijke energie-uitwisseling uit (zie verder). Eén gemeenschap kan bijvoorbeeld een deelactie binnen een gebouw beheren én een andere op wijkniveau.
 
@@ -53,7 +53,7 @@ De **CEC** (*Communauté d'Énergie Citoyenne*, in het Nederlands *burgerenergie
 - **Alle energiebronnen** zijn toegestaan (ook niet-hernieuwbare cogeneratie);
 - Activiteiten zijn beperkt tot **elektriciteit**;
 - **Geen geografische beperking** — leden mogen ver uit elkaar wonen;
-- Leden zijn opnieuw particulieren, kmo's en lokale overheden.
+- In Wallonië **kan elke natuurlijke persoon of rechtspersoon lid worden**, grote ondernemingen inbegrepen; de **daadwerkelijke controle** blijft bij particulieren, lokale overheden en kleine ondernemingen buiten de energiesector.
 
 ### CEL — Lokale energiegemeenschap
 
@@ -85,7 +85,7 @@ Belangrijk om te begrijpen: energiedelen is **administratief, niet fysiek**. De 
 - **De distributienetbeheerders (DNB)** — ORES, RESA, AIEG, AIESH en REW in Wallonië; Sibelga in Brussel; Fluvius in Vlaanderen — beheren de meters, valideren deelnemers en berekenen de toewijzingen. Zie bijvoorbeeld de [pagina van ORES](https://www.ores.be/particulier/communautes-denergie). Onze tool [“Wie is mijn netbeheerder?”](/nl/tools/wie-is-mijn-netbeheerder/) vindt de uwe aan de hand van uw postcode.
 - **De gewestelijke regulatoren** — [CWaPE](https://www.cwape.be/secteur/communautes-partage-energie) in Wallonië, [BRUGEL](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) in Brussel, [Vlaamse Nutsregulator (ex-VREG)](https://www.vlaamsenutsregulator.be) in Vlaanderen — bepalen de regels, houden toezicht op de tarieven en publiceren richtlijnen voor gemeenschappen.
 - **De energieleveranciers** blijven de **resterende energie** factureren, dat wil zeggen het deel van het verbruik dat niet door interne deling werd gedekt.
-- **De leden** zijn zowel prosumenten (bv. uitgerust met zonnepanelen) als zuivere verbruikers, kmo's of lokale overheden.
+- **De leden** zijn zowel prosumenten (bv. uitgerust met zonnepanelen) als zuivere verbruikers, ondernemingen of lokale overheden.
 - **De community manager** is de entiteit die de gemeenschap dagelijks aanstuurt: nieuwe leden onboarden, verdeelsleutels configureren, rapporteren aan de DNB. Dit is precies de rol die **OptimCE** vereenvoudigt — bekijk de [gebruikersgids](https://guide.optimce.be); de applicatie bevat ook een [overzicht van gemeenschappen](https://app.optimce.be), te raadplegen met een OptimCE-account.
 
 ## Voordelen — financieel en ecologisch
@@ -100,7 +100,7 @@ Belangrijk om te begrijpen: energiedelen is **administratief, niet fysiek**. De 
 
 ### Wie kan zich aansluiten bij een energiegemeenschap?
 
-Particulieren, kmo's en lokale overheden kunnen deelnemen. Deelname is open en vrijwillig, en een lid kan op elk moment de gemeenschap verlaten.
+Particulieren, kmo's en lokale overheden kunnen deelnemen. In Wallonië aanvaardt een CEC ook grote ondernemingen, als leden zonder aandeel in de daadwerkelijke controle. Deelname is open en vrijwillig, en een lid kan op elk moment de gemeenschap verlaten.
 
 ### Moet ik van elektriciteitsleverancier veranderen?
 
@@ -120,7 +120,7 @@ Dat hangt af van het type:
 
 ### Kan een onderneming of een gemeente toetreden?
 
-Ja. **Kmo's** en **lokale overheden** mogen uitdrukkelijk deelnemen, op voorwaarde dat energie niet hun hoofdactiviteit is.
+Ja. Lokale overheden zijn welkom in een CER en in een CEC. In Wallonië kan een kmo toetreden tot een CER als haar hoofdactiviteit niet de deelname aan energiegemeenschappen is; een CEC aanvaardt elke onderneming, ongeacht de omvang, maar alleen kleine ondernemingen buiten de energiesector kunnen mee de daadwerkelijke controle uitoefenen. Het traject voor ondernemingen staat in onze [gids voor bedrijven](/nl/oplossingen/bedrijven/).
 
 ### En in Vlaanderen?
 
@@ -167,6 +167,7 @@ Via de **slimme meters** (smart meters) die door de DNB's worden uitgerold en de
 - [CWaPE — Energiegemeenschappen en energiedelen](https://www.cwape.be/secteur/communautes-partage-energie) — Waalse regulator: wettelijk kader en richtsnoeren.
 - [CWaPE — Decreten over energiegemeenschappen](https://www.cwape.be/node/6043) — Waalse wetgeving en evaluatierapport 2025.
 - [CWaPE — Vergelijking CER en CEC](https://www.cwape.be/node/6044) — gedetailleerde verschillen tussen de twee modellen.
+- [CWaPE — Gids voor de controle van de conformiteit van de statuten van een energiegemeenschap (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in het Frans) — richtsnoeren van 25 juni 2026, punt 3.6.2: wie lid kan zijn van een CER, CEC open voor elke natuurlijke persoon of rechtspersoon; punt 3.7: daadwerkelijke controle. Geraadpleegd op 5 december 2026.
 - [Leefmilieu Brussel — Energiedelen en -gemeenschappen](https://environnement.brussels/citoyen/agir-pour-lenvironnement/devenir-eco-responsable/partage-et-communautes-denergie) — Brussels kader en types van deelacties.
 - [ORES — Energiegemeenschappen](https://www.ores.be/particulier/communautes-denergie) — perspectief van de Waalse DNB.
 - [FOD Economie — Aandeel hernieuwbare energiebronnen](https://economie.fgov.be/fr/themes/energie/suivi-des-objectifs-europeens/part-des-sources-denergie) — cijfers 2024 en doelstellingen 2030.

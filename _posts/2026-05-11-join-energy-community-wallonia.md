@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: en
 ref: join-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-24 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /en/guides/join-energy-community-wallonia/
 ---
 
@@ -40,11 +40,11 @@ The Walloon framework, set by the decree of 5 May 2022 and clarified by the [CWa
 |---|---|---|
 | Individual owner | Yes | Smart meter; EAN within scope (CER) |
 | Individual tenant | Yes | Same; inform landlord if multi-year commitment |
-| Self-employed / SME | Yes | Energy must not be the main activity |
-| Large enterprise | Generally no | Reserved for SMEs, individuals and local authorities |
+| Self-employed / SME | Yes | CER: main activity other than taking part in energy communities; CEC: control reserved for small enterprises outside the energy sector |
+| Large enterprise | CEC only | Member or shareholder, with no share in effective control |
 | Municipality, school, inter-municipal entity | Yes | No “energy not main activity” constraint |
 | Local non-profit (non-authority) | Yes | Treated as a consumer |
-| Energy-sector actor | Generally no | Main-activity incompatibility |
+| Energy-sector actor | CEC without control; CER if an SME | DSOs cannot be members of any community |
 
 ### Individuals — tenants as well as owners
 
@@ -52,9 +52,11 @@ Any individual can join, whether owner or tenant. Sharing follows the **EAN of t
 
 A tenant does, however, face their own constraints, starting with a joining delay almost equal to their notice period. They are set out in [“Renting: the no-roof guide to solar”](/en/guides/tenant-solar-without-roof-guide/).
 
-### SMEs and self-employed
+### Businesses and self-employed
 
-SMEs and self-employed can join a CER or a CEC, **provided energy is not their main activity** (electricity producers, suppliers and traders are generally excluded). The criterion appears in the standard form the CWaPE uses to notify communities (see the [CWaPE procedure](https://www.cwape.be/node/6052)).
+SMEs and self-employed people can join a CER **provided their main activity is not taking part in energy communities**. A CEC is more open: **any natural or legal person can be a member, whatever its size**, large companies included. Effective control of the CEC, however, stays with natural persons, local authorities and small enterprises (fewer than 50 staff, annual turnover or balance sheet of 10 million euros at most) whose main field is not energy. Size is calculated by adding up linked companies: a subsidiary of a large group with fewer than 50 staff can neither join a CER nor control a CEC ([CWaPE, guidelines of 25 June 2026, point 3.6.2](https://www.cwape.be/documents/download/5963), in French).
+
+The company must also be connected to the distribution grid or to the local transmission grid: if it is connected to the transmission grid, it cannot share under the Walloon scheme ([CWaPE](https://www.cwape.be/node/6057), in French). The route specific to companies is set out in our [guide for businesses](/en/solutions/businesses/).
 
 ### Local authorities and institutions
 
@@ -248,6 +250,8 @@ For the broader context — what an energy community is and the European foundat
 - [CWaPE — Energy communities and energy sharing](https://www.cwape.be/secteur/communautes-partage-energie) — Walloon framework of enrolment conditions and sharing.
 - [CWaPE — Procedure to create an energy community](https://www.cwape.be/node/6052) — standard form, list of eligible members, notification.
 - [CWaPE — Explanatory guide to the form for modifying electricity sharing, July 2025](https://www.cwape.be/documents/download/6017) (in French) — addition of a participant examined by the DSO then the CWaPE, withdrawal handled by the DSO alone, maximum times.
+- [CWaPE — Guide on the compliance review of energy community statutes (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in French) — guidelines of 25 June 2026, point 3.6.2: who may be a member of a CER, a CEC open to any natural or legal person, size calculated with linked companies; point 3.7: effective control. Accessed on 5 December 2026.
+- [CWaPE — Can I take part in energy sharing as a company located in a business park?](https://www.cwape.be/node/6057) (in French) — large and medium-sized companies may be members of a CEC without holding effective control; no Walloon sharing for a company connected to the transmission grid.
 - [SPW Énergie — Energy communities and energy sharing](https://energie.wallonie.be) — facilitator role and official plain-language overview.
 - [Énergie commune — Community](https://energiecommune.be) — matchmaking form for citizens looking for a Walloon community.
 - [Énergie+ — How to set up an energy community in Wallonia](https://energieplus-lesite.be/webinaire/comment-mettre-en-place-une-communaute-denergie-en-wallonie/) — membership and participation logic.

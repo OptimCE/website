@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: nl
 ref: create-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-25 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /nl/gidsen/energiegemeenschap-oprichten-wallonie/
 ---
 
@@ -39,8 +39,9 @@ In Wallonië bestaan twee modellen naast elkaar, beide gereguleerd door de [CWaP
 | Energiebron | **Uitsluitend hernieuwbaar** (PV, wind, biomassa, kwaliteits-WKK) | **Alle bronnen**, ook niet-hernieuwbare |
 | Gedeelde energie | Elektriciteit + warmte | Enkel elektriciteit |
 | Geografisch bereik | **Beperkt** (nabijheidscriterium) | **Geen**: leden mogen ver uit elkaar liggen |
-| Leden | Particulieren, kmo's, lokale overheden | Particulieren, kmo's, lokale overheden |
-| Typische toepassing | Wijk, bedrijventerrein, school + buren | Multi-site bedrijf, WKK met fossiele bronnen |
+| Leden | Particulieren, kmo's, lokale overheden | **Elke natuurlijke persoon of rechtspersoon**, grote ondernemingen inbegrepen |
+| Daadwerkelijke controle | Deelnemers in de nabijheid van de installaties | Particulieren, lokale overheden, kleine ondernemingen buiten de energiesector |
+| Typische toepassing | Wijk, bedrijventerrein, school + buren | Leden ver uit elkaar, WKK met fossiele bronnen |
 
 **Hoe beslissen?** Stel jezelf drie vragen:
 
@@ -86,7 +87,7 @@ De CWaPE stelt een **standaardformulier** ter beschikking dat de melding structu
 
 - De **juridische identiteit** van de gemeenschap: vorm, benaming, zetel, KBO-nummer, statuten.
 - De aangeduide **vertegenwoordiger** en zijn contactgegevens.
-- De **lijst van oprichtende leden** (particulieren, kmo's, lokale overheden) met hun EAN's.
+- De **lijst van oprichtende leden** (particulieren, ondernemingen, lokale overheden) met hun EAN's.
 - De **voorziene deelconfiguratie**: type gemeenschap (CER/CEC), bereik, bron van de gedeelde energie, verdeelsleutel.
 - De **betrokken netbeheerder** (ORES, RESA, AIEG, AIESH of REW) en de bijbehorende leveringspunten.
 
@@ -181,7 +182,7 @@ Voor de melding zelf is **geen specifieke administratieve vergoeding** aan de CW
 
 ### Wie kan een energiegemeenschap oprichten in Wallonië?
 
-Elke natuurlijke persoon, kmo of lokale overheid kan een gemeenschap initiëren. De essentiële voorwaarde is dat **energie niet de hoofdactiviteit** van de leden is (uitgezonderd de lokale overheden).
+Elke natuurlijke persoon, kmo of lokale overheid kan een gemeenschap initiëren. In een CER mag de **hoofdactiviteit** van een kmo **niet de deelname aan energiegemeenschappen** zijn. Een CEC aanvaardt ook grote ondernemingen als leden, maar de **daadwerkelijke controle** blijft bij natuurlijke personen, lokale overheden en kleine ondernemingen waarvan energie niet het hoofddomein is.
 
 ### Hoeveel leden minimaal?
 
@@ -209,7 +210,7 @@ Ja voor een **CEC** (geen geografische beperking). Voor een **CER** moet het nab
 
 ### Kunnen een school, een gemeente of een bedrijventerrein deelnemen?
 
-Ja. **Lokale overheden** (gemeenten, intercommunales, OCMW's — en **alle scholen, ongeacht hun net**) en **kmo's** zijn uitdrukkelijk toegelaten om toe te treden tot een CER of CEC. Voor openbare gebouwen kan de gemeente zowel producent (dak-PV van de school) als verbruiker zijn via haar andere gebouwen. Het traject dat eigen is aan een lokaal bestuur — perimeter, rechtsvorm, overheidsopdracht en de valkuil van het sociaal tarief — wordt uitvoerig behandeld in [“Energiegemeenschap: de gids voor gemeenten”](/nl/oplossingen/gemeenten/). Het schoolstatuut is echter ruimer dan men denkt en hangt niet af van de inrichtende macht: dat is het onderwerp van [“Scholen: de gids voor energiedelen”](/nl/oplossingen/scholen/).
+Ja. **Lokale overheden** (gemeenten, intercommunales, OCMW's — en **alle scholen, ongeacht hun net**) en **kmo's** zijn uitdrukkelijk toegelaten om toe te treden tot een CER of CEC. Grote ondernemingen op een bedrijventerrein kunnen alleen toetreden tot een CEC, zonder de daadwerkelijke controle uit te oefenen ([CWaPE](https://www.cwape.be/node/6057), in het Frans); hun traject staat in onze [gids voor bedrijven](/nl/oplossingen/bedrijven/). Voor openbare gebouwen kan de gemeente zowel producent (dak-PV van de school) als verbruiker zijn via haar andere gebouwen. Het traject dat eigen is aan een lokaal bestuur — perimeter, rechtsvorm, overheidsopdracht en de valkuil van het sociaal tarief — wordt uitvoerig behandeld in [“Energiegemeenschap: de gids voor gemeenten”](/nl/oplossingen/gemeenten/). Het schoolstatuut is echter ruimer dan men denkt en hangt niet af van de inrichtende macht: dat is het onderwerp van [“Scholen: de gids voor energiedelen”](/nl/oplossingen/scholen/).
 
 ## Liever toetreden tot een bestaande gemeenschap?
 
@@ -230,6 +231,8 @@ Om te starten of de functies te vergelijken, raadpleeg de [gebruikersgids van Op
 - [CWaPE — Wat is de procedure om een energiegemeenschap op te richten?](https://www.cwape.be/node/6052) — verplichte melding, standaardformulier, termijn van 10 werkdagen voor de ontvangstbevestiging.
 - [CWaPE — Toelichting bij het formulier voor de wijziging van een energiedeling, juli 2025](https://www.cwape.be/documents/download/6017) (in het Frans) — toevoeging van een deelnemer onderzocht door de DNB en dan de CWaPE, maximumtermijnen.
 - [CWaPE — Energiegemeenschappen](https://www.cwape.be/node/158) — Waals kader, soorten gemeenschappen, juridische grondslagen, melding en jaarlijkse rapportage.
+- [CWaPE — Gids voor de controle van de conformiteit van de statuten van een energiegemeenschap (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in het Frans) — richtsnoeren van 25 juni 2026, punt 3.6.2: wie lid kan zijn van een CER, CEC open voor elke natuurlijke persoon of rechtspersoon; punt 3.7: daadwerkelijke controle, voorbehouden aan deelnemers in de nabijheid van de installaties (CER) of aan particulieren, lokale overheden en kleine ondernemingen buiten de energiesector (CEC). Geraadpleegd op 5 december 2026.
+- [CWaPE — Kan ik als onderneming op een bedrijventerrein deelnemen aan energiedelen?](https://www.cwape.be/node/6057) (in het Frans) — alleen kmo's in een CER; grote en middelgrote ondernemingen kunnen lid zijn van een CEC zonder de daadwerkelijke controle uit te oefenen.
 - [CWaPE — Energiegemeenschappen en energiedelen](https://www.cwape.be/secteur/communautes-partage-energie) — algemeen Waals kader voor delen en gemeenschappen.
 - [CWaPE — De netbeheerders](https://www.cwape.be/node/160) — de vijf distributienetbeheerders voor elektriciteit in Wallonië, van wie er twee, ORES en RESA, ook gas verdelen.
 - [ORES — Een energiegemeenschap opstarten (CER/CEC)](https://www.ores.be/particulier/demarrer-partage-cer-cec) — stappen aan de zijde van de netbeheerder.

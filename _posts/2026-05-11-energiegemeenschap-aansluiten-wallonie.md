@@ -9,7 +9,7 @@ tags: [community, administrative, guide]
 lang: nl
 ref: join-energy-community-wallonia
 pillar: communautes-energie
-last_modified_at: 2026-11-24 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 permalink: /nl/gidsen/energiegemeenschap-aansluiten-wallonie/
 ---
 
@@ -40,11 +40,11 @@ Het Waalse kader, vastgelegd in het decreet van 5 mei 2022 en verduidelijkt door
 |---|---|---|
 | Particuliere eigenaar | Ja | Digitale meter; EAN binnen perimeter (CER) |
 | Particuliere huurder | Ja | Idem; verwittig de eigenaar bij meerjarige verbintenis |
-| Zelfstandige / kmo | Ja | Energie mag niet de hoofdactiviteit zijn |
-| Grote onderneming | In de regel niet | Voorbehouden aan kmo's, particulieren en lokale overheden |
+| Zelfstandige / kmo | Ja | CER: hoofdactiviteit is niet de deelname aan energiegemeenschappen; CEC: controle voorbehouden aan kleine ondernemingen buiten de energiesector |
+| Grote onderneming | Alleen CEC | Lid of aandeelhouder, zonder aandeel in de daadwerkelijke controle |
 | Gemeente, school, intercommunale | Ja | Geen voorwaarde “energie geen hoofdactiviteit” |
 | Lokale vzw (geen overheid) | Ja | Gelijkgesteld met een verbruiker |
-| Speler uit de energiesector | In de regel niet | Hoofdactiviteit onverenigbaar |
+| Speler uit de energiesector | CEC zonder controle; CER als kmo | DNB's mogen van geen enkele gemeenschap lid zijn |
 
 ### Particulieren — huurders zowel als eigenaars
 
@@ -52,9 +52,11 @@ Elke particulier kan toetreden, of hij nu eigenaar of huurder is. Het delen volg
 
 Een huurder heeft evenwel eigen beperkingen, te beginnen met een toetredingstermijn die bijna gelijk is aan zijn opzegtermijn. Ze staan uitgewerkt in [“Huurder: zonne-energie zonder eigen dak”](/nl/gidsen/zonne-energie-huurder-zonder-dak-gids/).
 
-### Kmo's en zelfstandigen
+### Ondernemingen en zelfstandigen
 
-Kmo's en zelfstandigen kunnen toetreden tot een CER of CEC, **op voorwaarde dat energie niet hun hoofdactiviteit is** (producenten, leveranciers en handelaren zijn in de regel uitgesloten). Het criterium is opgenomen in het standaardformulier dat de CWaPE gebruikt voor de melding (zie de [CWaPE-procedure](https://www.cwape.be/node/6052)).
+Kmo's en zelfstandigen kunnen toetreden tot een CER **op voorwaarde dat hun hoofdactiviteit niet de deelname aan energiegemeenschappen is**. Een CEC is opener: **elke natuurlijke persoon of rechtspersoon kan lid worden, ongeacht de omvang**, grote ondernemingen inbegrepen. De daadwerkelijke controle over de CEC blijft wel bij natuurlijke personen, lokale overheden en kleine ondernemingen (minder dan 50 werknemers, jaaromzet of balanstotaal van hoogstens 10 miljoen euro) waarvan energie niet het hoofddomein is. De omvang wordt berekend door verbonden ondernemingen samen te tellen: een dochter van een grote groep met minder dan 50 werknemers kan noch tot een CER toetreden, noch een CEC controleren ([CWaPE, richtsnoeren van 25 juni 2026, punt 3.6.2](https://www.cwape.be/documents/download/5963), in het Frans).
+
+De onderneming moet ook aangesloten zijn op het distributienet of op het lokale transmissienet: wie op het transmissienet is aangesloten, kan niet delen binnen de Waalse regeling ([CWaPE](https://www.cwape.be/node/6057), in het Frans). Het traject voor ondernemingen staat in onze [gids voor bedrijven](/nl/oplossingen/bedrijven/).
 
 ### Lokale overheden en instellingen
 
@@ -248,6 +250,8 @@ Voor de algemene context — wat is een energiegemeenschap, wat zijn de Europese
 - [CWaPE — Energiegemeenschappen en energiedelen](https://www.cwape.be/secteur/communautes-partage-energie) — Waals kader van toetredingsvoorwaarden en delen.
 - [CWaPE — Procedure om een energiegemeenschap op te richten](https://www.cwape.be/node/6052) — standaardformulier, lijst van toegelaten leden, melding.
 - [CWaPE — Toelichting bij het formulier voor de wijziging van een energiedeling, juli 2025](https://www.cwape.be/documents/download/6017) (in het Frans) — toevoeging van een deelnemer onderzocht door de DNB en dan de CWaPE, uittreding door de DNB alleen, maximumtermijnen.
+- [CWaPE — Gids voor de controle van de conformiteit van de statuten van een energiegemeenschap (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) (in het Frans) — richtsnoeren van 25 juni 2026, punt 3.6.2: wie lid kan zijn van een CER, CEC open voor elke natuurlijke persoon of rechtspersoon, omvang berekend met verbonden ondernemingen; punt 3.7: daadwerkelijke controle. Geraadpleegd op 5 december 2026.
+- [CWaPE — Kan ik als onderneming op een bedrijventerrein deelnemen aan energiedelen?](https://www.cwape.be/node/6057) (in het Frans) — grote en middelgrote ondernemingen kunnen lid zijn van een CEC zonder de daadwerkelijke controle uit te oefenen; geen Waals energiedelen voor een onderneming die op het transmissienet is aangesloten.
 - [SPW Énergie — Energiegemeenschappen en energiedelen](https://energie.wallonie.be) — rol van de facilitator en officiële vulgarisatie.
 - [Énergie commune — Gemeenschap](https://energiecommune.be) — matchingformulier voor burgers op zoek naar een Waalse gemeenschap.
 - [Énergie+ — Hoe een energiegemeenschap opzetten in Wallonië](https://energieplus-lesite.be/webinaire/comment-mettre-en-place-une-communaute-denergie-en-wallonie/) — logica van aansluiting en deelname.

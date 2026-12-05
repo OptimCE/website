@@ -10,7 +10,7 @@ lang: fr
 ref: join-energy-community-wallonia
 pillar: communautes-energie
 permalink: /guides/rejoindre-communaute-energie-wallonie/
-last_modified_at: 2026-11-24 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 ---
 
 En Wallonie, les communautés d'énergie sortent à peine de l'expérimentation : au 10 novembre 2026, la CWaPE avait autorisé douze activités de partage, dans six communautés, que notre [baromètre des partages autorisés](/guides/barometre-communautes-energie-wallonie/) recense une à une. Le cadre légal est stabilisé, les gestionnaires de réseau de distribution (GRD) sont rodés, et la majorité des compteurs sont déjà communicants. Reste un obstacle bien concret pour la plupart des citoyens, PME et autorités locales : **comment trouver une communauté qui accepte de nouveaux membres**, et **quoi vérifier avant de signer**.
@@ -40,11 +40,11 @@ Le cadre wallon, fixé par le décret du 5 mai 2022 et précisé par la [CWaPE](
 |---|---|---|
 | Particulier propriétaire | Oui | Compteur communicant ; EAN dans le périmètre (CER) |
 | Particulier locataire | Oui | Idem ; informer le propriétaire en cas d'engagement pluriannuel |
-| Indépendant / PME | Oui | L'énergie ne doit pas être l'activité principale |
-| Grande entreprise | Non en règle générale | Réservé aux PME, particuliers et autorités locales |
+| Indépendant / PME | Oui | CER : activité principale autre que la participation à des communautés d'énergie ; CEC : contrôle réservé aux petites entreprises hors secteur de l'énergie |
+| Grande entreprise | CEC uniquement | Membre ou actionnaire, sans part au contrôle effectif |
 | Commune, école, intercommunale | Oui | Pas de contrainte « énergie pas activité principale » |
 | ASBL locale (non-autorité) | Oui | Assimilée à un consommateur |
-| Acteur du secteur énergie | Non en règle générale | Activité principale incompatible |
+| Acteur du secteur énergie | CEC sans le contrôle ; CER si PME | Les GRD ne peuvent être membres d'aucune communauté |
 
 ### Particuliers, locataires comme propriétaires
 
@@ -52,9 +52,11 @@ Tout particulier peut adhérer, qu'il soit propriétaire ou locataire. Le partag
 
 Le locataire a toutefois ses contraintes propres, à commencer par un délai d'adhésion presque égal à son préavis. Elles sont détaillées dans [« Locataire : le guide du solaire sans toit »](/guides/guide-solaire-locataire-sans-toit/).
 
-### PME et indépendants
+### Entreprises et indépendants
 
-Les PME et indépendants peuvent rejoindre une CER ou une CEC, à **condition que l'énergie ne soit pas leur activité principale** (producteurs d'électricité, fournisseurs, négociants exclus en règle générale). Le critère est rappelé dans le formulaire-type que la CWaPE utilise pour notifier les communautés (voir la [procédure CWaPE](https://www.cwape.be/node/6052)).
+Les PME et indépendants peuvent rejoindre une CER à **condition que leur activité principale ne soit pas la participation à des communautés d'énergie**. Une CEC est plus ouverte : **toute personne physique ou morale peut en être membre, quelle que soit sa taille**, grande entreprise comprise. Le **contrôle effectif** de la CEC reste toutefois réservé aux personnes physiques, aux autorités locales et aux petites entreprises (moins de 50 personnes, chiffre d'affaires ou bilan annuel de 10 millions d'euros au plus) dont l'énergie n'est pas le principal domaine d'activité. La taille se calcule en additionnant les entreprises liées : la filiale de moins de 50 personnes d'un grand groupe ne peut ni entrer dans une CER, ni contrôler une CEC ([CWaPE, lignes directrices du 25 juin 2026, point 3.6.2](https://www.cwape.be/documents/download/5963)).
+
+L'entreprise doit aussi être raccordée au réseau de distribution ou au réseau de transport local : raccordée au réseau de transport, elle ne peut pas partager dans le régime wallon ([CWaPE](https://www.cwape.be/node/6057)). Le parcours propre aux entreprises est détaillé dans [« Communauté d'énergie : le guide des entreprises »](/solutions/entreprises/).
 
 ### Autorités locales et institutions
 
@@ -248,6 +250,8 @@ Pour le contexte général — qu'est-ce qu'une communauté d'énergie, quelles 
 - [CWaPE — Communautés et partage d'énergie](https://www.cwape.be/secteur/communautes-partage-energie) — cadre wallon des conditions d'adhésion et du partage.
 - [CWaPE — Procédure de création d'une communauté d'énergie](https://www.cwape.be/node/6052) — formulaire-type, liste des membres éligibles, notification.
 - [CWaPE — Guide explicatif du formulaire de modification de partage d'électricité, juillet 2025](https://www.cwape.be/documents/download/6017) — ajout d'un participant examiné par le GRD puis par la CWaPE, retrait traité par le GRD seul, délais maximaux.
+- [CWaPE — Guide relatif au contrôle de conformité des statuts d'une communauté d'énergie (CD-26f25-CWaPE-0067)](https://www.cwape.be/documents/download/5963) — lignes directrices du 25 juin 2026, point 3.6.2 : qualité des membres d'une CER, CEC ouverte à toute personne physique ou morale, taille calculée avec les entreprises liées ; point 3.7 : contrôle effectif. Consulté le 5 décembre 2026.
+- [CWaPE — Puis-je participer à un partage d'énergie en tant qu'entreprise située dans un zoning ?](https://www.cwape.be/node/6057) — grandes et moyennes entreprises membres d'une CEC sans en détenir le contrôle effectif, pas de partage wallon pour une entreprise raccordée au réseau de transport.
 - [SPW Énergie — Communautés d'énergie et partage d'énergie](https://energie.wallonie.be) — rôle du facilitateur et vulgarisation officielle.
 - [Énergie commune — Communauté](https://energiecommune.be) — formulaire de mise en relation citoyen ↔ communauté en Wallonie.
 - [Énergie+ — Comment mettre en place une communauté d'énergie en Wallonie](https://energieplus-lesite.be/webinaire/comment-mettre-en-place-une-communaute-denergie-en-wallonie/) — logique d'adhésion et de participation.
