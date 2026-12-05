@@ -2,7 +2,7 @@
 layout: post
 title: "Schulen: der Leitfaden zum Energieteilen"
 date: 2026-09-03 06:00:00 +0200
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric, OptimCE"
 excerpt: "Eine Schule des freien subventionierten Netzes ist eine privatrechtliche VoG. Kein Wahlmandat, keine regionale Aufsicht, keine Gebietshoheit. Und dennoch hat die Wallonische Regierung sie zu den „lokalen Behörden“ gezählt — neben Gemeinden, ÖSHZ und Provinzen. Der Grund steht in einem Satz des SPW Énergie, den niemand zitiert. Dieser Status ändert alles: er macht die Schule zum einzigen nichtöffentlichen Gebäude Walloniens, das seine eigene Energiegemeinschaft gründen kann, ohne auf irgendjemanden zu warten."
 description: "Jede wallonische Schule ist seit dem 26. Februar 2026 eine „lokale Behörde“. Was dieser Status ermöglicht und wie ein leeres Dach Ertrag bringt."
@@ -204,7 +204,7 @@ Das ist vernünftig, es ist steuerlich attraktiv — und in der großen Mehrzahl
 
 Das Energieteilen **innerhalb ein und desselben Gebäudes** genießt einen erheblichen und oft übersehenen Vorteil: eine Ermäßigung von 80 % auf den proportionalen Term des Netztarifs, gekennzeichnet durch die Globalisierungscodes E216 in der Verteilung und E526 im Transport. Es verlangt weder eine juristische Person noch eine vorherige Genehmigung des Regulators — eine einfache Meldung an den Netzbetreiber genügt.
 
-Das **innerhalb einer Energiegemeinschaft** organisierte Teilen genießt hingegen **keinerlei** Ermäßigung. Die geteilten Kilowattstunden tragen die vollen Netzentgelte, Akzisen, Bundesabgaben und die Mehrwertsteuer, genau wie bei einem Lieferanten gekaufte Kilowattstunden.
+Das **innerhalb einer Energiegemeinschaft** organisierte Teilen genießt hingegen **keinerlei** Ermäßigung. Die geteilten Kilowattstunden tragen die vollen Netzentgelte, Akzisen und die Mehrwertsteuer, genau wie bei einem Lieferanten gekaufte Kilowattstunden.
 
 Der Abstand zwischen beiden Regelungen ist also gewaltig. Alles hängt an einem Wort: Gebäude.
 
@@ -337,7 +337,7 @@ Bei 3,5 c€ amortisiert sich das marginale Kilowatt-Peak in rund vierzig Jahren
 
 **Falle Nr. 1 — Erträge versprechen.** Im Bestand bringt das Teilen Hunderte von Euro, nicht Tausende. Ein Verwaltungsrat, dem man Erträge verkauft hat, wendet sich bei der ersten Abrechnung gegen das Projekt.
 
-**Falle Nr. 2 — Mit der Ermäßigung von 80 % rechnen.** Sie ist dem Teilen innerhalb ein und desselben Gebäudes vorbehalten. In der Energiegemeinschaft tragen die geteilten Kilowattstunden die vollen Netzentgelte, Akzisen, Bundesabgaben und die Mehrwertsteuer.
+**Falle Nr. 2 — Mit der Ermäßigung von 80 % rechnen.** Sie ist dem Teilen innerhalb ein und desselben Gebäudes vorbehalten. In der Energiegemeinschaft tragen die geteilten Kilowattstunden die vollen Netzentgelte, Akzisen und die Mehrwertsteuer.
 
 **Falle Nr. 3 — Die Reservierung der Grünstromzertifikate vergessen.** Sie geht den Arbeiten voraus. Danach ist sie verloren.
 

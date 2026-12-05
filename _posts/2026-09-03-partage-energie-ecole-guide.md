@@ -2,7 +2,7 @@
 layout: post
 title: "Écoles : le guide du partage d'énergie"
 date: 2026-09-03 06:00:00 +0200
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "Une école du réseau libre est une ASBL de droit privé. Elle n'a pas de mandat électif, pas de tutelle régionale, pas de compétence territoriale. Et pourtant, le Gouvernement wallon l'a rangée parmi les « autorités locales » — au même titre qu'une commune, un CPAS ou une province. La raison tient en une phrase du SPW Énergie que personne ne cite. Ce statut change tout : il fait de l'école le seul bâtiment non public de Wallonie qui peut monter sa propre communauté d'énergie sans attendre personne."
 description: "Toute école wallonne est une « autorité locale » depuis le 26 février 2026. Ce que ce statut débloque, et comment valoriser un toit qui produit à vide."
@@ -204,7 +204,7 @@ C'est raisonnable, c'est fiscalement attractif — et, dans la grande majorité 
 
 Le partage d'énergie **au sein d'un même bâtiment** bénéficie d'un avantage considérable et souvent ignoré : une réduction de 80 % du terme proportionnel du tarif de réseau, identifiée sous les codes de globalisation E216 en distribution et E526 en transport. Il ne requiert ni personne morale, ni autorisation préalable du régulateur — une simple notification au gestionnaire de réseau suffit.
 
-Le partage organisé **au sein d'une communauté d'énergie**, lui, ne bénéficie d'**aucune** réduction. Les kilowattheures partagés supportent l'intégralité des frais de réseau, des accises, des cotisations fédérales et de la TVA, exactement comme des kilowattheures achetés à un fournisseur.
+Le partage organisé **au sein d'une communauté d'énergie**, lui, ne bénéficie d'**aucune** réduction. Les kilowattheures partagés supportent l'intégralité des frais de réseau, des accises et de la TVA, exactement comme des kilowattheures achetés à un fournisseur.
 
 L'écart entre les deux régimes est donc massif. Tout dépend d'un mot : bâtiment.
 
@@ -337,7 +337,7 @@ La lecture de ce tableau est la conclusion de l'article.
 
 **Piège n° 1 — Promettre un revenu.** Sur l'existant, le partage rapporte des centaines d'euros, pas des milliers. Un conseil d'administration à qui l'on a vendu un revenu se retournera contre le projet à la première facture.
 
-**Piège n° 2 — Compter sur la réduction de 80 %.** Elle est réservée au partage au sein d'un même bâtiment. En communauté d'énergie, les kilowattheures partagés supportent l'intégralité des frais de réseau, des accises, des cotisations fédérales et de la TVA.
+**Piège n° 2 — Compter sur la réduction de 80 %.** Elle est réservée au partage au sein d'un même bâtiment. En communauté d'énergie, les kilowattheures partagés supportent l'intégralité des frais de réseau, des accises et de la TVA.
 
 **Piège n° 3 — Oublier la réservation des certificats verts.** Elle précède les travaux. Après, c'est perdu.
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Schools: a guide to energy sharing"
 date: 2026-09-03 06:00:00 +0200
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "A school in the subsidised free network is a private-law non-profit. No elected mandate, no regional supervision, no territorial competence. And yet the Walloon Government listed it among the “local authorities” — alongside municipalities, public social welfare centres and provinces. The reason is spelled out in one sentence from the SPW Énergie that nobody quotes. That status changes everything: it makes the school the only non-public building in Wallonia that can set up its own energy community without waiting for anyone."
 description: "Every Walloon school is a “local authority” since 26 February 2026. What that status unlocks, and how to monetise a roof that produces when empty."
@@ -204,7 +204,7 @@ It is sensible, it is fiscally attractive — and in the vast majority of cases 
 
 Energy sharing **within one and the same building** enjoys a considerable and often ignored advantage: an 80 % reduction on the proportional term of the network tariff, identified by globalisation codes E216 in distribution and E526 in transmission. It requires neither a legal entity nor prior authorisation from the regulator — a simple notification to the network operator suffices.
 
-Sharing organised **within an energy community**, by contrast, enjoys **no** reduction. Shared kilowatt-hours bear the full network charges, excise duties, federal levies and VAT, exactly like kilowatt-hours bought from a supplier.
+Sharing organised **within an energy community**, by contrast, enjoys **no** reduction. Shared kilowatt-hours bear the full network charges, excise duties and VAT, exactly like kilowatt-hours bought from a supplier.
 
 The gap between the two regimes is therefore massive. Everything hinges on one word: building.
 
@@ -337,7 +337,7 @@ At 3.5 c€, the marginal kilowatt-peak pays back in about forty years, that is,
 
 **Trap 1 — Promising revenue.** On the existing estate, sharing brings in hundreds of euros, not thousands. A board sold on revenue will turn against the project at the first invoice.
 
-**Trap 2 — Counting on the 80 % reduction.** It is reserved for sharing within one and the same building. In an energy community, shared kilowatt-hours bear the full network charges, excise duties, federal levies and VAT.
+**Trap 2 — Counting on the 80 % reduction.** It is reserved for sharing within one and the same building. In an energy community, shared kilowatt-hours bear the full network charges, excise duties and VAT.
 
 **Trap 3 — Forgetting to reserve green certificates.** Reservation precedes the works. Afterwards it is lost.
 

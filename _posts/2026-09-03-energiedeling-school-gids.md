@@ -2,7 +2,7 @@
 layout: post
 title: "Scholen: de gids voor energiedelen"
 date: 2026-09-03 06:00:00 +0200
-last_modified_at: 2026-11-10 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "Een school van het vrij gesubsidieerd net is een vzw naar privaat recht. Geen verkozen mandaat, geen gewestelijk toezicht, geen territoriale bevoegdheid. En toch heeft de Waalse Regering haar bij de “lokale overheden” gerekend — naast gemeenten, OCMW's en provincies. De reden staat in één zin van SPW Énergie die niemand citeert. Dat statuut verandert alles: het maakt de school het enige niet-openbare gebouw van Wallonië dat zijn eigen energiegemeenschap kan oprichten zonder op wie dan ook te wachten."
 description: "Elke Waalse school is sinds 26 februari 2026 een “lokale overheid”. Wat dat statuut opent, en hoe u een dak valoriseert dat leeg produceert."
@@ -204,7 +204,7 @@ Dat is redelijk, het is fiscaal aantrekkelijk — en in de grote meerderheid van
 
 Energiedelen **binnen één en hetzelfde gebouw** geniet een aanzienlijk en vaak genegeerd voordeel: een vermindering van 80 % op de proportionele term van het nettarief, aangeduid met de globalisatiecodes E216 in distributie en E526 in transport. Het vereist noch een rechtspersoon, noch een voorafgaande vergunning van de regulator — een eenvoudige kennisgeving aan de netbeheerder volstaat.
 
-Het delen dat **binnen een energiegemeenschap** wordt georganiseerd, geniet daarentegen **geen enkele** vermindering. De gedeelde kilowattuur dragen de volledige netkosten, accijnzen, federale bijdragen en btw, precies zoals kilowattuur die bij een leverancier worden gekocht.
+Het delen dat **binnen een energiegemeenschap** wordt georganiseerd, geniet daarentegen **geen enkele** vermindering. De gedeelde kilowattuur dragen de volledige netkosten, accijnzen en btw, precies zoals kilowattuur die bij een leverancier worden gekocht.
 
 Het verschil tussen beide regimes is dus enorm. Alles hangt af van één woord: gebouw.
 
@@ -337,7 +337,7 @@ Tegen 3,5 c€ verdient de marginale kilowattpiek zich terug op een veertigtal j
 
 **Valkuil nr. 1 — Een inkomen beloven.** Op het bestaande patrimonium brengt het delen honderden euro op, geen duizenden. Een raad van bestuur aan wie men een inkomen heeft verkocht, keert zich bij de eerste afrekening tegen het project.
 
-**Valkuil nr. 2 — Rekenen op de vermindering van 80 %.** Die is voorbehouden aan het delen binnen één en hetzelfde gebouw. In een energiegemeenschap dragen de gedeelde kilowattuur de volledige netkosten, accijnzen, federale bijdragen en btw.
+**Valkuil nr. 2 — Rekenen op de vermindering van 80 %.** Die is voorbehouden aan het delen binnen één en hetzelfde gebouw. In een energiegemeenschap dragen de gedeelde kilowattuur de volledige netkosten, accijnzen en btw.
 
 **Valkuil nr. 3 — De reservatie van groenestroomcertificaten vergeten.** Ze gaat de werken vooraf. Daarna is ze verloren.
 
