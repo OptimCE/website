@@ -2,7 +2,7 @@
 layout: post
 title: "Energy communities: a guide for municipalities"
 date: 2026-08-30 06:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "262 Walloon municipalities. Thirteen energy communities with a complete file at the CWaPE, of which only six actually share any electricity. This is not a shortage of ambition: it is that almost nobody has noticed what Walloon law already says. The first of the two proximity criteria for a renewable energy community is literally “the territory of one single and same municipality”. Wallonia is the only one of the three regions where the legislator drew the perimeter itself — and drew it along the municipal boundary."
 description: "In Wallonia, the perimeter of a renewable energy community is the municipal territory. What a municipality can do with it, and at what price."
@@ -59,7 +59,7 @@ A municipality has nothing to demonstrate. Its administrative perimeter *is* the
 
 **The municipality is not one possible participant among others. It is the scale the legislator retained by default.**
 
-The converse deserves to be stated plainly: as soon as a municipal project wants to spill over into the neighbouring municipality — pooling with a neighbouring entity, including an inter-municipal business park, supplying a building on the other side of the boundary — it falls back on the second criterion and inherits all of its complexity. The good news of the first criterion is also its frontier.
+The converse deserves to be stated plainly: as soon as a municipal project wants to spill over into the neighbouring municipality — pooling with a neighbouring entity, including an inter-municipal business park, supplying a building on the other side of the boundary — it falls back on the second criterion and inherits all of its complexity. The good news of the first criterion is also its frontier. For a business park, [“Energy communities: a guide for businesses”](/en/solutions/businesses/) covers the role of intercommunales.
 
 ### Criterion 2 forces everyone else to walk back up the network
 

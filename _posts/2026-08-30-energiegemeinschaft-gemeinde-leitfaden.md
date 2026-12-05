@@ -2,7 +2,7 @@
 layout: post
 title: "Energiegemeinschaft: Leitfaden für Gemeinden"
 date: 2026-08-30 06:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric, OptimCE"
 excerpt: "262 wallonische Gemeinden. Dreizehn Energiegemeinschaften mit vollständiger Akte bei der CWaPE, von denen nur sechs tatsächlich Strom teilen. Das ist kein Mangel an Ehrgeiz: es hat nur kaum jemand bemerkt, was das wallonische Recht bereits sagt. Das erste der beiden Nähekriterien einer Erneuerbare-Energie-Gemeinschaft lautet wörtlich „das Gebiet einer einzigen und derselben Gemeinde“. Wallonien ist die einzige der drei Regionen, in der der Gesetzgeber den Perimeter selbst gezogen hat — entlang der Gemeindegrenze."
 description: "In Wallonien ist der Perimeter einer Erneuerbare-Energie-Gemeinschaft das Gemeindegebiet. Was die Gemeinde damit tun kann und zu welchem Preis."
@@ -59,7 +59,7 @@ Eine Gemeinde muss nichts nachweisen. Ihr Verwaltungsperimeter *ist* der rechtli
 
 **Die Gemeinde ist nicht ein möglicher Teilnehmer unter anderen. Sie ist die Größenordnung, die der Gesetzgeber standardmäßig gewählt hat.**
 
-Die Kehrseite gehört offen gesagt: sobald ein kommunales Projekt in die Nachbargemeinde übergreifen will — Bündelung mit einer benachbarten Einheit, Einbeziehung eines interkommunalen Gewerbegebiets, Versorgung eines Gebäudes jenseits der Grenze — fällt es auf das zweite Kriterium zurück und erbt dessen gesamte Komplexität. Die gute Nachricht des ersten Kriteriums ist zugleich seine Grenze.
+Die Kehrseite gehört offen gesagt: sobald ein kommunales Projekt in die Nachbargemeinde übergreifen will — Bündelung mit einer benachbarten Einheit, Einbeziehung eines interkommunalen Gewerbegebiets, Versorgung eines Gebäudes jenseits der Grenze — fällt es auf das zweite Kriterium zurück und erbt dessen gesamte Komplexität. Die gute Nachricht des ersten Kriteriums ist zugleich seine Grenze. Für ein Gewerbegebiet erläutert [„Energiegemeinschaft: Leitfaden für Unternehmen“](/de/loesungen/unternehmen/) die Rolle der Interkommunalen.
 
 ### Kriterium 2 zwingt alle anderen, das Netz zurückzuverfolgen
 

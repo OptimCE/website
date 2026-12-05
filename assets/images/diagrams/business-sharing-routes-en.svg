@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">On what terms can your business share?</title><desc id="d">Decision diagram in three questions showing on what terms a Walloon business can share electricity. First question: is the business connected directly to Elia's transmission grid? If so, the Walloon sharing scheme is closed to it. Second question: are its meters in the same building as other customers' meters, with the production installation in or on that building? If so, it can share within the same building, on simple notification to the grid operator, without setting up a legal entity, with an 80% cut in the variable part of the grid tariff on shared electricity. Third question: is it a small or medium-sized enterprise, group included, that is fewer than 250 staff and 50 million euros of turnover or 43 million of balance sheet? If so, it can be a member of a renewable energy community, provided all participants are in the same municipality or downstream of the same high-voltage substation, or of a citizen energy community, with no perimeter; a small enterprise with fewer than 50 staff, outside the energy sector, can also take part in the control of a citizen community. If not, the citizen energy community remains, as a member without control. A banner recalls the two routes still closed in Wallonia on 5 December 2026: sharing between your own sites, and selling your surplus directly to a neighbour peer to peer.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#495057"/></marker></defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">On what terms can your business share?</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">The Walloon scheme on 5 December 2026, by connection and size</text>
+<rect x="60" y="100" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="131" font-size="14" fill="#212529" font-weight="600">Connected directly to Elia's</text>
+<text x="76" y="151" font-size="14" fill="#212529" font-weight="600">transmission grid?</text>
+<rect x="470" y="100" width="270" height="72" rx="8" fill="#E9ECEF" stroke="#E9ECEF" stroke-width="1"/>
+<text x="486" y="130" font-size="14" fill="#495057" font-weight="700">No sharing</text>
+<text x="486" y="152" font-size="12" fill="#495057" font-weight="400">under the Walloon scheme</text>
+<line x1="400" y1="136.0" x2="466" y2="136.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="129.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Yes</text>
+<line x1="230.0" y1="172" x2="230.0" y2="188" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="186.0" font-size="12" fill="#495057" font-weight="600">No</text>
+<rect x="60" y="192" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="223" font-size="14" fill="#212529" font-weight="600">Meters and panels in the same</text>
+<text x="76" y="243" font-size="14" fill="#212529" font-weight="600">building as other customers?</text>
+<rect x="470" y="192" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="216" font-size="14" fill="#FFFFFF" font-weight="700">Same building</text>
+<text x="486" y="235" font-size="12" fill="#E8F5E9" font-weight="400">notice to the DSO, no legal entity</text>
+<text x="486" y="253" font-size="12" fill="#E8F5E9" font-weight="400">−80% on the variable grid term</text>
+<line x1="400" y1="228.0" x2="466" y2="228.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="221.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Yes</text>
+<line x1="230.0" y1="264" x2="230.0" y2="280" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="278.0" font-size="12" fill="#495057" font-weight="600">No, or as well</text>
+<rect x="60" y="284" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="308" font-size="14" fill="#212529" font-weight="700">SME, group included?</text>
+<text x="76" y="327" font-size="12" fill="#495057" font-weight="400">under 250 staff; turnover ≤ 50 M€</text>
+<text x="76" y="345" font-size="12" fill="#495057" font-weight="400">or balance sheet ≤ 43 M€</text>
+<rect x="470" y="284" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="308" font-size="14" fill="#FFFFFF" font-weight="700">CER or CEC</text>
+<text x="486" y="327" font-size="12" fill="#E8F5E9" font-weight="400">CER: same municipality or HV substation</text>
+<text x="486" y="345" font-size="12" fill="#E8F5E9" font-weight="400">control of a CEC: small firms only</text>
+<line x1="400" y1="320.0" x2="466" y2="320.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="313.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Yes</text>
+<line x1="230.0" y1="356" x2="230.0" y2="372" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="370.0" font-size="12" fill="#495057" font-weight="600">No</text>
+<rect x="60" y="376" width="340" height="72" rx="8" fill="#a5d6a7" stroke="#a5d6a7" stroke-width="1"/>
+<text x="76" y="406" font-size="14" fill="#1b5e20" font-weight="700">CEC only</text>
+<text x="76" y="428" font-size="12" fill="#1b5e20" font-weight="400">as a member, without control</text>
+<rect x="60" y="468" width="680" height="64" rx="6" fill="#e8f5e9"/>
+<text x="80" y="494" font-size="14" fill="#1b5e20" font-weight="600">Still closed in Wallonia on 5 December 2026:</text>
+<text x="80" y="516" font-size="13" fill="#212529" font-weight="400">sharing between your own sites, selling your surplus to a neighbour (peer to peer).</text>
+<text x="60" y="568" font-size="11" fill="#6c757d" font-weight="400">Electricity decree, Art. 2 and 35quaterdecies — order of 17 March 2023 — CWaPE FAQ 6057 and 2026 guidelines</text>
+</g>
+</svg>

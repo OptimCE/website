@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">In welke rol kan uw bedrijf delen?</title><desc id="d">Beslisschema in drie vragen over de rol waarin een Waals bedrijf stroom kan delen. Eerste vraag: is het bedrijf rechtstreeks aangesloten op het transmissienet van Elia? Zo ja, dan is het Waalse deelkader voor dat bedrijf gesloten. Tweede vraag: staan zijn meters in hetzelfde gebouw als die van andere klanten, met de productie-installatie in of op dat gebouw? Zo ja, dan kan het delen binnen hetzelfde gebouw, op eenvoudige melding aan de netbeheerder, zonder een rechtspersoon op te richten, met een verlaging van de proportionele term van het nettarief op gedeelde stroom met 80 procent. Derde vraag: is het een kleine of middelgrote onderneming, groep inbegrepen, dus minder dan 250 werknemers en 50 miljoen euro omzet of 43 miljoen balanstotaal? Zo ja, dan kan het lid zijn van een hernieuwbare-energiegemeenschap, op voorwaarde dat alle deelnemers in dezelfde gemeente liggen of stroomafwaarts van hetzelfde hoogspanningsstation, of van een burgerenergiegemeenschap zonder perimeter; een kleine onderneming met minder dan 50 werknemers buiten de energiesector kan bovendien meebeslissen over de controle van een burgerenergiegemeenschap. Zo nee, dan blijft de burgerenergiegemeenschap over, als lid zonder controle. Een band herinnert aan de twee wegen die in Wallonië op 5 december 2026 gesloten blijven: delen tussen de eigen vestigingen en het overschot rechtstreeks via peer-to-peer aan een buur verkopen.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#495057"/></marker></defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">In welke rol kan uw bedrijf delen?</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">Het Waalse kader op 5 december 2026, volgens aansluiting en grootte</text>
+<rect x="60" y="100" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="131" font-size="14" fill="#212529" font-weight="600">Rechtstreeks aangesloten op</text>
+<text x="76" y="151" font-size="14" fill="#212529" font-weight="600">het transmissienet van Elia?</text>
+<rect x="470" y="100" width="270" height="72" rx="8" fill="#E9ECEF" stroke="#E9ECEF" stroke-width="1"/>
+<text x="486" y="130" font-size="14" fill="#495057" font-weight="700">Geen delen</text>
+<text x="486" y="152" font-size="12" fill="#495057" font-weight="400">in het Waalse kader</text>
+<line x1="400" y1="136.0" x2="466" y2="136.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="129.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="172" x2="230.0" y2="188" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="186.0" font-size="12" fill="#495057" font-weight="600">Nee</text>
+<rect x="60" y="192" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="223" font-size="14" fill="#212529" font-weight="600">Meters en panelen in hetzelfde</text>
+<text x="76" y="243" font-size="14" fill="#212529" font-weight="600">gebouw als andere klanten?</text>
+<rect x="470" y="192" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="216" font-size="14" fill="#FFFFFF" font-weight="700">Hetzelfde gebouw</text>
+<text x="486" y="235" font-size="12" fill="#E8F5E9" font-weight="400">melding aan de netbeheerder, geen vzw</text>
+<text x="486" y="253" font-size="12" fill="#E8F5E9" font-weight="400">−80 % op de proportionele term</text>
+<line x1="400" y1="228.0" x2="466" y2="228.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="221.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="264" x2="230.0" y2="280" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="278.0" font-size="12" fill="#495057" font-weight="600">Nee, of daarnaast</text>
+<rect x="60" y="284" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="308" font-size="14" fill="#212529" font-weight="700">Kmo, groep inbegrepen?</text>
+<text x="76" y="327" font-size="12" fill="#495057" font-weight="400">minder dan 250 werknemers; omzet ≤ 50 mln €</text>
+<text x="76" y="345" font-size="12" fill="#495057" font-weight="400">of balanstotaal ≤ 43 mln €</text>
+<rect x="470" y="284" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="308" font-size="14" fill="#FFFFFF" font-weight="700">CER of CEC</text>
+<text x="486" y="327" font-size="12" fill="#E8F5E9" font-weight="400">CER: één gemeente of hoogspanningsstation</text>
+<text x="486" y="345" font-size="12" fill="#E8F5E9" font-weight="400">controle over een CEC: kleine bedrijven</text>
+<line x1="400" y1="320.0" x2="466" y2="320.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="313.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="356" x2="230.0" y2="372" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="370.0" font-size="12" fill="#495057" font-weight="600">Nee</text>
+<rect x="60" y="376" width="340" height="72" rx="8" fill="#a5d6a7" stroke="#a5d6a7" stroke-width="1"/>
+<text x="76" y="406" font-size="14" fill="#1b5e20" font-weight="700">Alleen CEC</text>
+<text x="76" y="428" font-size="12" fill="#1b5e20" font-weight="400">als lid, zonder controle</text>
+<rect x="60" y="468" width="680" height="64" rx="6" fill="#e8f5e9"/>
+<text x="80" y="494" font-size="14" fill="#1b5e20" font-weight="600">In Wallonië op 5 december 2026 nog gesloten:</text>
+<text x="80" y="516" font-size="13" fill="#212529" font-weight="400">delen tussen uw eigen vestigingen, uw overschot aan een buur verkopen (peer-to-peer).</text>
+<text x="60" y="568" font-size="11" fill="#6c757d" font-weight="400">Elektriciteitsdecreet, art. 2 en 35quaterdecies — besluit van 17 maart 2023 — CWaPE, FAQ 6057 en richtsnoeren 2026</text>
+</g>
+</svg>

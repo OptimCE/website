@@ -33,3 +33,10 @@
     en: "Farms"
     de: "Landwirtschaft"
     nl: "Landbouw"
+
+- key: entreprises
+  label:
+    fr: "Entreprises"
+    en: "Businesses"
+    de: "Unternehmen"
+    nl: "Bedrijven"

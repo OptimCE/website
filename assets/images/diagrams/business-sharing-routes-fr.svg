@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">À quel titre votre entreprise peut-elle partager ?</title><desc id="d">Schéma de décision en trois questions pour savoir à quel titre une entreprise wallonne peut partager de l'électricité. Première question : l'entreprise est-elle raccordée directement au réseau de transport d'Elia ? Si oui, le régime wallon du partage lui est fermé. Deuxième question : ses compteurs se trouvent-ils dans un même bâtiment que ceux d'autres clients, avec l'installation de production dans ou sur ce bâtiment ? Si oui, elle peut partager au sein du même bâtiment, sur simple notification au gestionnaire de réseau, sans créer de personne morale, avec une réduction de 80 % du terme proportionnel du tarif de réseau sur l'électricité partagée. Troisième question : est-elle une petite ou moyenne entreprise, groupe compris, soit moins de 250 personnes et 50 millions d'euros de chiffre d'affaires ou 43 millions de bilan ? Si oui, elle peut être membre d'une communauté d'énergie renouvelable, à condition que tous les participants soient dans la même commune ou en aval du même poste à haute tension, ou d'une communauté d'énergie citoyenne, sans périmètre ; une petite entreprise de moins de 50 personnes, hors secteur de l'énergie, peut en plus participer au contrôle d'une communauté citoyenne. Si non, il reste la communauté d'énergie citoyenne, comme membre sans droit de contrôle. Un bandeau rappelle les deux voies qui restent fermées en Wallonie au 5 décembre 2026 : partager entre ses propres sites, et vendre directement son surplus à un voisin en pair-à-pair.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#495057"/></marker></defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">À quel titre votre entreprise peut-elle partager ?</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">Le régime wallon au 5 décembre 2026, selon le raccordement et la taille</text>
+<rect x="60" y="100" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="131" font-size="14" fill="#212529" font-weight="600">Raccordée directement au réseau</text>
+<text x="76" y="151" font-size="14" fill="#212529" font-weight="600">de transport d'Elia ?</text>
+<rect x="470" y="100" width="270" height="72" rx="8" fill="#E9ECEF" stroke="#E9ECEF" stroke-width="1"/>
+<text x="486" y="130" font-size="14" fill="#495057" font-weight="700">Pas de partage</text>
+<text x="486" y="152" font-size="12" fill="#495057" font-weight="400">dans le régime wallon</text>
+<line x1="400" y1="136.0" x2="466" y2="136.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="129.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Oui</text>
+<line x1="230.0" y1="172" x2="230.0" y2="188" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="186.0" font-size="12" fill="#495057" font-weight="600">Non</text>
+<rect x="60" y="192" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="223" font-size="14" fill="#212529" font-weight="600">Compteurs et panneaux dans un même</text>
+<text x="76" y="243" font-size="14" fill="#212529" font-weight="600">bâtiment que d'autres clients ?</text>
+<rect x="470" y="192" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="216" font-size="14" fill="#FFFFFF" font-weight="700">Même bâtiment</text>
+<text x="486" y="235" font-size="12" fill="#E8F5E9" font-weight="400">notification au GRD, sans personne morale</text>
+<text x="486" y="253" font-size="12" fill="#E8F5E9" font-weight="400">−80 % sur le terme proportionnel</text>
+<line x1="400" y1="228.0" x2="466" y2="228.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="221.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Oui</text>
+<line x1="230.0" y1="264" x2="230.0" y2="280" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="278.0" font-size="12" fill="#495057" font-weight="600">Non, ou en plus</text>
+<rect x="60" y="284" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="308" font-size="14" fill="#212529" font-weight="700">PME, groupe compris ?</text>
+<text x="76" y="327" font-size="12" fill="#495057" font-weight="400">moins de 250 personnes ; CA ≤ 50 M€</text>
+<text x="76" y="345" font-size="12" fill="#495057" font-weight="400">ou bilan ≤ 43 M€</text>
+<rect x="470" y="284" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="308" font-size="14" fill="#FFFFFF" font-weight="700">CER ou CEC</text>
+<text x="486" y="327" font-size="12" fill="#E8F5E9" font-weight="400">CER : même commune ou même poste HT</text>
+<text x="486" y="345" font-size="12" fill="#E8F5E9" font-weight="400">contrôle d'une CEC : petites entreprises</text>
+<line x1="400" y1="320.0" x2="466" y2="320.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="313.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Oui</text>
+<line x1="230.0" y1="356" x2="230.0" y2="372" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="370.0" font-size="12" fill="#495057" font-weight="600">Non</text>
+<rect x="60" y="376" width="340" height="72" rx="8" fill="#a5d6a7" stroke="#a5d6a7" stroke-width="1"/>
+<text x="76" y="406" font-size="14" fill="#1b5e20" font-weight="700">CEC uniquement</text>
+<text x="76" y="428" font-size="12" fill="#1b5e20" font-weight="400">comme membre, sans droit de contrôle</text>
+<rect x="60" y="468" width="680" height="64" rx="6" fill="#e8f5e9"/>
+<text x="80" y="494" font-size="14" fill="#1b5e20" font-weight="600">Toujours fermé en Wallonie au 5 décembre 2026 :</text>
+<text x="80" y="516" font-size="13" fill="#212529" font-weight="400">partager entre vos propres sites, vendre votre surplus à un voisin (pair-à-pair).</text>
+<text x="60" y="568" font-size="11" fill="#6c757d" font-weight="400">Décret électricité, art. 2 et 35quaterdecies — AGW du 17 mars 2023 — CWaPE, FAQ 6057 et lignes directrices 2026</text>
+</g>
+</svg>

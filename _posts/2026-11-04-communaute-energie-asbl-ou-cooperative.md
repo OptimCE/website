@@ -2,6 +2,7 @@
 layout: post
 title: "Communauté d'énergie : ASBL ou coopérative ?"
 date: 2026-11-04 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "Treize communautés d'énergie wallonnes ont un dossier complet à la CWaPE, et les treize sont des ASBL. Le droit n'impose pourtant aucune forme. Ce qui départage vraiment l'ASBL et la coopérative, ce que l'agrément change, et les clauses de statuts que le régulateur refuse."
 description: "Communauté d'énergie : ASBL ou coopérative ? Les formes que la CWaPE accepte, ce que chacune coûte, l'agrément des coopératives et la place de la commune."
@@ -158,7 +159,7 @@ Le cas complet, du périmètre de proximité à la délibération du conseil, es
 
 ### Une entreprise ou une zone d'activité
 
-**La question à se poser : quelles entreprises auront le contrôle ?** Dans une CER, seules les PME dont l'activité principale n'est pas la participation à des communautés peuvent être membres. Dans une CEC, toute entreprise peut participer, mais le contrôle reste aux personnes physiques, aux autorités locales et aux petites entreprises dont l'énergie n'est pas le métier principal. Une SRL qui veut partager rejoint donc une ASBL ou une coopérative : elle ne porte pas la communauté.
+**La question à se poser : quelles entreprises auront le contrôle ?** Dans une CER, seules les PME dont l'activité principale n'est pas la participation à des communautés peuvent être membres. Dans une CEC, toute entreprise peut participer, mais le contrôle reste aux personnes physiques, aux autorités locales et aux petites entreprises dont l'énergie n'est pas le métier principal. Une SRL qui veut partager rejoint donc une ASBL ou une coopérative : elle ne porte pas la communauté. Les titres possibles selon la taille, les montages et la TVA sont détaillés dans [« Communauté d'énergie : le guide des entreprises »](/solutions/entreprises/).
 
 ## Créer une coopérative d'énergie en Wallonie, ou commencer en ASBL
 

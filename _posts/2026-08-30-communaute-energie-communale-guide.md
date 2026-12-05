@@ -2,7 +2,7 @@
 layout: post
 title: "Communauté d'énergie : le guide des communes"
 date: 2026-08-30 06:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric d'OptimCE"
 excerpt: "262 communes wallonnes. Treize communautés d'énergie au dossier complet chez la CWaPE, dont six seulement partagent réellement de l'électricité. Ce n'est pas un déficit d'ambition : c'est que presque personne n'a remarqué ce que le droit wallon dit déjà. Le premier des deux critères de proximité d'une communauté d'énergie renouvelable, c'est « le territoire d'une seule et même commune ». La Wallonie est la seule des trois régions où le législateur a tracé lui-même le périmètre — et il l'a fait passer par la limite communale."
 description: "En Wallonie, le périmètre d'une communauté d'énergie renouvelable, c'est le territoire communal. Ce que la commune peut y faire, et à quel prix."
@@ -59,7 +59,7 @@ Une commune, elle, n'a rien à démontrer. Son périmètre administratif *est* l
 
 **La commune n'est pas un participant possible parmi d'autres. C'est l'échelle que le législateur a retenue par défaut.**
 
-La réciproque mérite d'être posée franchement : dès qu'un projet communal veut déborder sur la commune voisine — mutualiser avec une entité voisine, intégrer un zoning intercommunal, alimenter un bâtiment situé de l'autre côté de la limite — il retombe sur le second critère et hérite de toute sa complexité. La bonne nouvelle du premier critère est aussi sa frontière.
+La réciproque mérite d'être posée franchement : dès qu'un projet communal veut déborder sur la commune voisine — mutualiser avec une entité voisine, intégrer un zoning intercommunal, alimenter un bâtiment situé de l'autre côté de la limite — il retombe sur le second critère et hérite de toute sa complexité. La bonne nouvelle du premier critère est aussi sa frontière. Pour un zoning, [« Communauté d'énergie : le guide des entreprises »](/solutions/entreprises/) détaille le rôle des intercommunales.
 
 ### Le critère 2 oblige tous les autres à remonter le réseau
 

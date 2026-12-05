@@ -1650,6 +1650,31 @@
     de: ["Netzeinspeisung"]
     nl: ["teruglevering"]
 
+- slug: intercommunale
+  page_slug:
+    fr: intercommunale
+    en: intercommunale
+    de: interkommunale
+    nl: intercommunale
+  categorie: juridique
+  tags: [commune, communaute, wallonie]
+  source_nom: Wallex
+  source_url: "https://wallex.wallonie.be/contents/acts/19/19610.html"
+  terme:
+    fr: "Intercommunale"
+    en: "Intercommunale"
+    de: "Interkommunale"
+    nl: "Intercommunale"
+  definition:
+    fr: "Association de communes, à laquelle d'autres personnes publiques ou privées peuvent se joindre, qui gère un service d'intérêt communal comme la distribution d'énergie, l'eau, les déchets ou le développement économique. En Wallonie, c'est une personne morale de droit public. Celles qui relèvent de la tutelle régionale sont des autorités locales au sens du partage d'énergie : elles peuvent être membres d'une communauté d'énergie et participer à son contrôle, sans détenir seules la moitié des voix. Les intercommunales de développement économique gèrent les parcs d'activités."
+    en: "An association of municipalities, which other public or private persons may join, that runs a service of municipal interest such as energy distribution, water, waste or economic development. In Wallonia it is a legal person governed by public law. Those under regional supervision are local authorities for energy sharing purposes: they can be members of an energy community and take part in its control, without holding half of the votes on their own. Economic development intercommunales manage business parks."
+    de: "Vereinigung von Gemeinden, der sich andere öffentliche oder private Personen anschließen können und die eine Aufgabe von kommunalem Interesse wahrnimmt, etwa Energieverteilung, Wasser, Abfall oder Wirtschaftsförderung. In der Wallonie ist sie eine juristische Person des öffentlichen Rechts. Die Interkommunalen unter regionaler Aufsicht sind lokale Behörden im Sinne des Energieteilens: Sie können Mitglied einer Energiegemeinschaft sein und an ihrer Kontrolle mitwirken, ohne allein die Hälfte der Stimmen zu halten. Die Interkommunalen für Wirtschaftsförderung verwalten die Gewerbegebiete."
+    nl: "Vereniging van gemeenten, waarbij andere publieke of private personen kunnen aansluiten, die een dienst van gemeentelijk belang beheert, zoals energiedistributie, water, afval of economische ontwikkeling. In Wallonië is ze een publiekrechtelijke rechtspersoon. De intercommunales onder gewestelijk toezicht zijn lokale overheden in de zin van energiedelen: ze kunnen lid zijn van een energiegemeenschap en meebeslissen, zonder alleen de helft van de stemmen te hebben. De intercommunales voor economische ontwikkeling beheren de bedrijventerreinen."
+  alias:
+    fr: ["intercommunales"]
+    en: ["intercommunales"]
+    de: ["Interkommunalen"]
+    nl: ["intercommunales"]
 - slug: iteration
   page_slug:
     fr: iteration
@@ -2068,6 +2093,31 @@
     en: ["SECAP", "climate action plan"]
     de: ["PAEDC", "Klimaaktionsplan", "Klimaplan"]
     nl: ["PAEDC", "klimaatactieplan", "klimaatplan"]
+- slug: pme
+  page_slug:
+    fr: pme
+    en: sme
+    de: kmu
+    nl: kmo
+  categorie: juridique
+  tags: [entreprise, communaute, wallonie]
+  source_nom: CWaPE
+  source_url: "https://www.cwape.be/node/6057"
+  terme:
+    fr: "PME"
+    en: "SME"
+    de: "KMU"
+    nl: "Kmo"
+  definition:
+    fr: "Petite ou moyenne entreprise. Le décret électricité wallon la définit lui-même : moins de 250 personnes, et un chiffre d'affaires de 50 millions d'euros au plus ou un bilan de 43 millions au plus. La petite entreprise compte moins de 50 personnes et 10 millions d'euros au plus. Une PME peut être membre d'une communauté d'énergie renouvelable ; une grande entreprise, seulement d'une communauté citoyenne, sans en exercer le contrôle. La taille se calcule groupe compris, selon la recommandation européenne 2003/361."
+    en: "Small or medium-sized enterprise. The Walloon electricity decree defines it itself: fewer than 250 staff, and a turnover of up to 50 million euros or a balance sheet of up to 43 million. A small enterprise has fewer than 50 staff and up to 10 million euros. An SME can be a member of a renewable energy community; a large company only of a citizen energy community, without exercising control. Size is measured at group level, under EU Recommendation 2003/361."
+    de: "Kleines oder mittleres Unternehmen. Das wallonische Stromdekret definiert es selbst: weniger als 250 Beschäftigte und höchstens 50 Millionen Euro Umsatz oder 43 Millionen Euro Bilanzsumme. Ein Kleinunternehmen hat weniger als 50 Beschäftigte und höchstens 10 Millionen Euro. Ein KMU kann Mitglied einer Erneuerbare-Energie-Gemeinschaft sein; ein Großunternehmen nur einer Bürgerenergiegemeinschaft, ohne deren Kontrolle. Die Größe wird auf Konzernebene berechnet, nach der EU-Empfehlung 2003/361."
+    nl: "Kleine of middelgrote onderneming. Het Waalse elektriciteitsdecreet definieert ze zelf: minder dan 250 werknemers, en een omzet van hoogstens 50 miljoen euro of een balanstotaal van hoogstens 43 miljoen. Een kleine onderneming telt minder dan 50 werknemers en hoogstens 10 miljoen euro. Een kmo kan lid zijn van een hernieuwbare-energiegemeenschap; een grote onderneming alleen van een burgerenergiegemeenschap, zonder de controle uit te oefenen. De grootte wordt op groepsniveau berekend, volgens de Europese aanbeveling 2003/361."
+  alias:
+    fr: ["petite ou moyenne entreprise", "petites et moyennes entreprises", "petite et moyenne entreprise"]
+    en: ["SMEs", "small and medium-sized enterprise"]
+    de: ["kleine und mittlere Unternehmen"]
+    nl: ["kmo's", "kleine en middelgrote onderneming"]
 - slug: point-de-fourniture
   page_slug:
     fr: point-de-fourniture

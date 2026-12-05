@@ -2,6 +2,7 @@
 layout: post
 title: "Energiegemeinschaft: VoG oder Genossenschaft?"
 date: 2026-11-04 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric von OptimCE"
 excerpt: "Dreizehn wallonische Energiegemeinschaften haben bei der CWaPE eine vollständige Akte, und alle dreizehn sind VoG. Dabei schreibt das Recht keine Rechtsform vor. Was die VoG wirklich von der Genossenschaft unterscheidet, was die Zulassung ändert und welche Satzungsklauseln die Regulierungsbehörde ablehnt."
 description: "Energiegemeinschaft: VoG oder Genossenschaft? Welche Rechtsformen die CWaPE zulässt, ihre Kosten, die Zulassung der Genossenschaft und die Rolle der Gemeinde."
@@ -158,7 +159,7 @@ Den vollständigen Fall, vom Näheperimeter bis zum Gemeinderatsbeschluss, behan
 
 ### Ein Unternehmen oder ein Gewerbegebiet
 
-**Die Frage: Welche Unternehmen erhalten die Kontrolle?** In einer CER dürfen nur KMU Mitglied sein, deren Haupttätigkeit nicht die Beteiligung an Gemeinschaften ist. In einer CEC darf jedes Unternehmen teilnehmen, die Kontrolle bleibt aber bei natürlichen Personen, lokalen Behörden und kleinen Unternehmen, deren Hauptgebiet nicht die Energie ist. Ein Unternehmen, das teilen will, tritt also einer VoG oder Genossenschaft bei: Es trägt die Gemeinschaft nicht.
+**Die Frage: Welche Unternehmen erhalten die Kontrolle?** In einer CER dürfen nur KMU Mitglied sein, deren Haupttätigkeit nicht die Beteiligung an Gemeinschaften ist. In einer CEC darf jedes Unternehmen teilnehmen, die Kontrolle bleibt aber bei natürlichen Personen, lokalen Behörden und kleinen Unternehmen, deren Hauptgebiet nicht die Energie ist. Ein Unternehmen, das teilen will, tritt also einer VoG oder Genossenschaft bei: Es trägt die Gemeinschaft nicht. Die möglichen Rollen nach Größe, die Modelle und die MwSt. erläutert [„Energiegemeinschaft: Leitfaden für Unternehmen“](/de/loesungen/unternehmen/).
 
 ## Eine Energiegenossenschaft in der Wallonie gründen, oder als VoG beginnen
 

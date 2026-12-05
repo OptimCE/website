@@ -2,6 +2,7 @@
 layout: post
 title: "Energiegemeenschap: vzw of coöperatie?"
 date: 2026-11-04 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "Dertien Waalse energiegemeenschappen hebben een volledig dossier bij de CWaPE, en alle dertien zijn vzw's. Toch legt de wet geen rechtsvorm op. Wat de vzw echt onderscheidt van de coöperatie, wat de erkenning verandert, welke statutaire clausules de Waalse regulator weigert, en hoe het in Vlaanderen en Brussel zit."
 description: "Energiegemeenschap: vzw of coöperatie? Welke rechtsvormen de Waalse CWaPE aanvaardt, wat elke vorm kost, de erkende cv en de regels in Vlaanderen en Brussel."
@@ -160,7 +161,7 @@ Het volledige geval, van nabijheidsperimeter tot gemeenteraadsbeslissing, staat 
 
 ### Een bedrijf of een bedrijventerrein
 
-**De vraag: welke bedrijven krijgen de controle?** In een CER kunnen alleen kmo's lid zijn waarvan de hoofdactiviteit niet de deelname aan gemeenschappen is. In een CEC mag elk bedrijf deelnemen, maar de controle blijft bij natuurlijke personen, lokale overheden en kleine ondernemingen waarvan energie niet het hoofddomein is. Een bedrijf dat wil delen, treedt dus toe tot een vzw of coöperatie: het draagt de gemeenschap niet.
+**De vraag: welke bedrijven krijgen de controle?** In een CER kunnen alleen kmo's lid zijn waarvan de hoofdactiviteit niet de deelname aan gemeenschappen is. In een CEC mag elk bedrijf deelnemen, maar de controle blijft bij natuurlijke personen, lokale overheden en kleine ondernemingen waarvan energie niet het hoofddomein is. Een bedrijf dat wil delen, treedt dus toe tot een vzw of coöperatie: het draagt de gemeenschap niet. De mogelijke rollen naargelang de grootte, de constructies en de btw staan in [“Energiegemeenschap: de gids voor bedrijven”](/nl/oplossingen/bedrijven/).
 
 ## Een energiecoöperatie oprichten in Wallonië, of starten als vzw
 

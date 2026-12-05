@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">In welcher Rolle kann Ihr Unternehmen teilen?</title><desc id="d">Entscheidungsschema in drei Fragen, in welcher Rolle ein wallonisches Unternehmen Strom teilen kann. Erste Frage: Ist das Unternehmen direkt an das Übertragungsnetz von Elia angeschlossen? Wenn ja, ist ihm das wallonische Teilungssystem verschlossen. Zweite Frage: Befinden sich seine Zähler im selben Gebäude wie die anderer Kunden, mit der Erzeugungsanlage in oder auf diesem Gebäude? Wenn ja, kann es im selben Gebäude teilen, auf einfache Meldung beim Netzbetreiber, ohne eine juristische Person zu gründen, mit einer Senkung des arbeitsabhängigen Teils des Netztarifs auf geteilten Strom um 80 Prozent. Dritte Frage: Ist es ein kleines oder mittleres Unternehmen, Konzern eingerechnet, also weniger als 250 Beschäftigte und 50 Millionen Euro Umsatz oder 43 Millionen Euro Bilanzsumme? Wenn ja, kann es Mitglied einer Erneuerbare-Energie-Gemeinschaft sein, sofern alle Teilnehmer in derselben Gemeinde oder hinter demselben Hochspannungs-Umspannwerk liegen, oder einer Bürgerenergiegemeinschaft ohne Perimeter; ein Kleinunternehmen mit weniger als 50 Beschäftigten außerhalb des Energiesektors kann zudem an der Kontrolle einer Bürgerenergiegemeinschaft mitwirken. Wenn nein, bleibt die Bürgerenergiegemeinschaft, als Mitglied ohne Kontrolle. Ein Band erinnert an die zwei Wege, die in der Wallonie am 5. Dezember 2026 verschlossen bleiben: zwischen eigenen Standorten teilen und seinen Überschuss direkt per Peer-to-Peer an einen Nachbarn verkaufen.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#495057"/></marker></defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">In welcher Rolle kann Ihr Unternehmen teilen?</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">Das wallonische System am 5. Dezember 2026, nach Anschluss und Größe</text>
+<rect x="60" y="100" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="131" font-size="14" fill="#212529" font-weight="600">Direkt am Übertragungsnetz</text>
+<text x="76" y="151" font-size="14" fill="#212529" font-weight="600">von Elia angeschlossen?</text>
+<rect x="470" y="100" width="270" height="72" rx="8" fill="#E9ECEF" stroke="#E9ECEF" stroke-width="1"/>
+<text x="486" y="130" font-size="14" fill="#495057" font-weight="700">Kein Teilen</text>
+<text x="486" y="152" font-size="12" fill="#495057" font-weight="400">im wallonischen System</text>
+<line x1="400" y1="136.0" x2="466" y2="136.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="129.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="172" x2="230.0" y2="188" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="186.0" font-size="12" fill="#495057" font-weight="600">Nein</text>
+<rect x="60" y="192" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="223" font-size="14" fill="#212529" font-weight="600">Zähler und Module im selben</text>
+<text x="76" y="243" font-size="14" fill="#212529" font-weight="600">Gebäude wie andere Kunden?</text>
+<rect x="470" y="192" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="216" font-size="14" fill="#FFFFFF" font-weight="700">Selbes Gebäude</text>
+<text x="486" y="235" font-size="12" fill="#E8F5E9" font-weight="400">Meldung beim Netzbetreiber, ohne VoG</text>
+<text x="486" y="253" font-size="12" fill="#E8F5E9" font-weight="400">−80 % auf den arbeitsabhängigen Term</text>
+<line x1="400" y1="228.0" x2="466" y2="228.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="221.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="264" x2="230.0" y2="280" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="278.0" font-size="12" fill="#495057" font-weight="600">Nein, oder zusätzlich</text>
+<rect x="60" y="284" width="340" height="72" rx="8" fill="#FFFFFF" stroke="#868E96" stroke-width="1"/>
+<text x="76" y="308" font-size="14" fill="#212529" font-weight="700">KMU, Konzern eingerechnet?</text>
+<text x="76" y="327" font-size="12" fill="#495057" font-weight="400">unter 250 Beschäftigte; Umsatz ≤ 50 Mio. €</text>
+<text x="76" y="345" font-size="12" fill="#495057" font-weight="400">oder Bilanzsumme ≤ 43 Mio. €</text>
+<rect x="470" y="284" width="270" height="72" rx="8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="486" y="308" font-size="14" fill="#FFFFFF" font-weight="700">CER oder CEC</text>
+<text x="486" y="327" font-size="12" fill="#E8F5E9" font-weight="400">CER: selbe Gemeinde oder Umspannwerk</text>
+<text x="486" y="345" font-size="12" fill="#E8F5E9" font-weight="400">Kontrolle einer CEC: Kleinunternehmen</text>
+<line x1="400" y1="320.0" x2="466" y2="320.0" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="435.0" y="313.0" font-size="12" fill="#495057" font-weight="600" text-anchor="middle">Ja</text>
+<line x1="230.0" y1="356" x2="230.0" y2="372" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="370.0" font-size="12" fill="#495057" font-weight="600">Nein</text>
+<rect x="60" y="376" width="340" height="72" rx="8" fill="#a5d6a7" stroke="#a5d6a7" stroke-width="1"/>
+<text x="76" y="406" font-size="14" fill="#1b5e20" font-weight="700">Nur CEC</text>
+<text x="76" y="428" font-size="12" fill="#1b5e20" font-weight="400">als Mitglied, ohne Kontrolle</text>
+<rect x="60" y="468" width="680" height="64" rx="6" fill="#e8f5e9"/>
+<text x="80" y="494" font-size="14" fill="#1b5e20" font-weight="600">In der Wallonie am 5. Dezember 2026 weiter verschlossen:</text>
+<text x="80" y="516" font-size="13" fill="#212529" font-weight="400">zwischen eigenen Standorten teilen, Überschuss an einen Nachbarn verkaufen (Peer-to-Peer).</text>
+<text x="60" y="568" font-size="11" fill="#6c757d" font-weight="400">Stromdekret, Art. 2 und 35quaterdecies — Erlass vom 17. März 2023 — CWaPE, FAQ 6057 und Leitlinien 2026</text>
+</g>
+</svg>

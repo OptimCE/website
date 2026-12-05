@@ -2,7 +2,7 @@
 layout: post
 title: "Energiegemeenschap: de gids voor gemeenten"
 date: 2026-08-30 06:00:00 +0200
-last_modified_at: 2026-11-21 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric van OptimCE"
 excerpt: "262 Waalse gemeenten. Dertien energiegemeenschappen met een volledig dossier bij de CWaPE, waarvan er slechts zes werkelijk stroom delen. Dat is geen gebrek aan ambitie: bijna niemand heeft gemerkt wat het Waalse recht al zegt. Het eerste van de twee nabijheidscriteria van een hernieuwbare-energiegemeenschap luidt letterlijk “het grondgebied van één en dezelfde gemeente”. Wallonië is het enige van de drie gewesten waar de wetgever de perimeter zelf heeft getrokken — langs de gemeentegrens."
 description: "In Wallonië is de perimeter van een hernieuwbare-energiegemeenschap het gemeentelijke grondgebied. Wat uw gemeente ermee kan, en tegen welke prijs."
@@ -59,7 +59,7 @@ Een gemeente moet niets aantonen. Haar administratieve perimeter *is* de wetteli
 
 **De gemeente is niet één mogelijke deelnemer onder andere. Zij is de schaal die de wetgever standaard heeft gekozen.**
 
-De keerzijde verdient het om ronduit te worden gesteld: zodra een gemeentelijk project wil overlopen naar de buurgemeente — bundelen met een naburige entiteit, een intercommunaal bedrijventerrein opnemen, een gebouw aan de andere kant van de grens bevoorraden — valt het terug op het tweede criterium en erft het al zijn complexiteit. Het goede nieuws van het eerste criterium is meteen ook zijn grens.
+De keerzijde verdient het om ronduit te worden gesteld: zodra een gemeentelijk project wil overlopen naar de buurgemeente — bundelen met een naburige entiteit, een intercommunaal bedrijventerrein opnemen, een gebouw aan de andere kant van de grens bevoorraden — valt het terug op het tweede criterium en erft het al zijn complexiteit. Het goede nieuws van het eerste criterium is meteen ook zijn grens. Voor een bedrijventerrein legt [“Energiegemeenschap: de gids voor bedrijven”](/nl/oplossingen/bedrijven/) de rol van de intercommunales uit.
 
 ### Criterium 2 verplicht alle anderen het net terug te volgen
 

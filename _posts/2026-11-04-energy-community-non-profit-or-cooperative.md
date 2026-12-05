@@ -2,6 +2,7 @@
 layout: post
 title: "Energy community: non-profit or cooperative?"
 date: 2026-11-04 06:00:00 +0100
+last_modified_at: 2026-12-05 06:00:00 +0100
 author: "Eric from OptimCE"
 excerpt: "Thirteen Walloon energy communities have a complete file with the CWaPE, and all thirteen are non-profit associations (ASBL). The law imposes no legal form. What really separates the ASBL from the cooperative, what accreditation changes, and the statute clauses the regulator rejects."
 description: "Energy community: non-profit (ASBL) or cooperative? The legal forms the CWaPE accepts, what each costs, cooperative accreditation and the municipality's place."
@@ -158,7 +159,7 @@ The full case, from the proximity perimeter to the council decision, is in [“E
 
 ### A business or a business park
 
-**The question to ask: which companies will hold control?** In a CER, only SMEs whose main activity is not participating in communities can be members. In a CEC, any company may take part, but control stays with natural persons, local authorities and small enterprises whose main field is not energy. A company that wants to share therefore joins an ASBL or a cooperative: it does not carry the community.
+**The question to ask: which companies will hold control?** In a CER, only SMEs whose main activity is not participating in communities can be members. In a CEC, any company may take part, but control stays with natural persons, local authorities and small enterprises whose main field is not energy. A company that wants to share therefore joins an ASBL or a cooperative: it does not carry the community. The possible roles by size, the set-ups and VAT are covered in [“Energy communities: a guide for businesses”](/en/solutions/businesses/).
 
 ## Creating an energy cooperative in Wallonia, or starting as an ASBL
 
