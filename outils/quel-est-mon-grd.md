@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 faq:
   - q: "Comment savoir quel est mon GRD ?"
     a: "Entrez votre code postal dans l'outil en haut de cette page : il affiche le gestionnaire de réseau d'électricité et celui du gaz de votre commune. Si le code postal couvre plusieurs communes, ou si le gestionnaire change d'une section de commune à l'autre, l'outil vous demande de préciser. Pour vérifier, regardez votre facture de décompte d'électricité : pour un ménage, elle donne le nom et le numéro de téléphone du gestionnaire de réseau à appeler en cas de panne."
@@ -145,6 +145,10 @@ CWaPE, l'habitation se trouve alors dans une zone sans gaz ([CWaPE](https://www.
 À Saint-Vith, longtemps sans réseau, RESA en développe un nouveau, alimenté par une cuve de gaz
 naturel comprimé rechargée par camion
 ([CWaPE](https://www.cwape.be/sites/default/files/cwape-documents/CD-26g30-CWaPE-0981-Avis_plans%20gaz%2027-31.pdf)).
+
+Le guide [« Commune sans gaz naturel en Wallonie : pourquoi ? »]({{ 'no-natural-gas-municipality' | ref_url }})
+compte ces communes province par province, explique pourquoi le réseau s'y arrête et compare les
+alternatives de chauffage.
 
 À l'inverse, un GRD gaz désigné pour votre commune ne veut pas dire que le réseau passe dans votre
 rue : dans certaines communes, seules certaines rues sont desservies

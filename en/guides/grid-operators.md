@@ -2,13 +2,13 @@
 layout: pillar
 title: "Grid and DSOs: operator, meter and EAN code"
 subtitle: "Who runs the grid up to your meter, who to call for what, and what a smart meter changes for you."
-description: "The grid and your DSO in Wallonia: who does what between DSO and supplier, distribution tariffs, your EAN code, smart meters and moving house."
+description: "The grid and your DSO in Wallonia: who does what between DSO and supplier, distribution tariffs, EAN code, meters, natural gas and moving house."
 lang: en
 ref: pillar-reseau-grd
 pillar: reseau-grd
 permalink: /en/guides/grid-operators/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-06
 sections:
   - title: "Understanding who does what"
     refs: [dso-supplier-roles, ean-code-belgium]
@@ -16,6 +16,8 @@ sections:
     refs: [distribution-tariffs-dso-wallonia]
   - title: "Your meter"
     refs: [meter-reading-index, smart-meter-wallonia]
+  - title: "Connections and works"
+    refs: [no-natural-gas-municipality]
   - title: "Moving house"
     refs: [moving-house-electricity]
 ---
@@ -40,4 +42,6 @@ That quarter-hour data is also what energy sharing depends on. In a sharing oper
 
 A move brings all these players together on the same day: the contract follows with the supplier, the DSO opens a closed meter, the EAN code changes, and the readings are taken by two people. Badly handled, it ends in a cut-off: in 2025, that was behind more than half of household electricity cut-offs in Wallonia. [“Moving house in Wallonia: electricity steps”]({{ "moving-house-electricity" | ref_url }}) gives the checklist in order, what opening a meter costs, and what becomes of your place in an energy community.
 
-The guides below start with the players and what the grid costs, turn to the meter, then to moving house.
+Natural gas, for its part, does not reach everywhere. 84 of Wallonia's 261 municipalities have no gas DSO, and even in a served municipality, ORES connects only about one home in two. A standard connection is still free up to 8 metres from the pipe; beyond that, an extension has to pay for itself for the DSO. [“Why some Walloon towns have no natural gas”]({{ "no-natural-gas-municipality" | ref_url }}) shows where the grid stops, how to check an address and what pellets, propane, heating oil and heat pumps cost.
+
+The guides below start with the players and what the grid costs, turn to the meter and to connections, then to moving house.

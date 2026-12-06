@@ -2,13 +2,13 @@
 layout: pillar
 title: "Net en netbeheerders: meter en EAN-code"
 subtitle: "Wie het net tot aan uw meter beheert, wie u belt voor wat, en wat de digitale meter voor u verandert."
-description: "Het net en uw netbeheerder in Wallonië: wie wat doet tussen netbeheerder en leverancier, distributienettarieven, EAN-code, digitale meter en verhuizen."
+description: "Het net en uw netbeheerder in Wallonië: wie wat doet tussen netbeheerder en leverancier, nettarieven, EAN-code, meter, aardgas en verhuizen."
 lang: nl
 ref: pillar-reseau-grd
 pillar: reseau-grd
 permalink: /nl/gidsen/netbeheerders/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-06
 sections:
   - title: "Begrijpen wie wat doet"
     refs: [dso-supplier-roles, ean-code-belgium]
@@ -16,6 +16,8 @@ sections:
     refs: [distribution-tariffs-dso-wallonia]
   - title: "Uw meter"
     refs: [meter-reading-index, smart-meter-wallonia]
+  - title: "Aansluiting en werken"
+    refs: [no-natural-gas-municipality]
   - title: "Verhuizen"
     refs: [moving-house-electricity]
 ---
@@ -40,4 +42,6 @@ Die kwartierdata zijn ook de voorwaarde voor energiedelen. In een deeloperatie l
 
 Een verhuizing brengt al die spelers op dezelfde dag samen: het contract verhuist mee bij de leverancier, de netbeheerder opent een gesloten meter, de EAN-code verandert, de meterstanden neemt u met twee op. Slecht geregeld eindigt ze met een afsluiting: in 2025 was dat de oorzaak van meer dan de helft van de stroomafsluitingen bij Waalse gezinnen. [“Verhuizen: elektriciteit regelen in Wallonië”]({{ "moving-house-electricity" | ref_url }}) geeft de checklist in volgorde, wat een meter openen kost, en wat er met uw deelname aan een energiegemeenschap gebeurt.
 
-De gidsen hieronder beginnen bij de spelers en bij wat het net kost, gaan dan over de meter, en tot slot over verhuizen.
+Aardgas komt dan weer niet overal. 84 van de 261 Waalse gemeenten hebben geen aardgasnetbeheerder, en zelfs in een bediende gemeente sluit ORES maar ongeveer één woning op twee aan. De standaardaansluiting blijft gratis tot 8 meter van de leiding; daarbuiten moet een uitbreiding rendabel zijn voor de netbeheerder. [“Gemeente zonder aardgas in Wallonië: waarom?”]({{ "no-natural-gas-municipality" | ref_url }}) toont waar het net stopt, hoe u een adres controleert en wat pellets, propaan, stookolie en een warmtepomp kosten.
+
+De gidsen hieronder beginnen bij de spelers en bij wat het net kost, gaan dan over de meter en de aansluiting, en tot slot over verhuizen.

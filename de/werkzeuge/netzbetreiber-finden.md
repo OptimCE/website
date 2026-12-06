@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 faq:
   - q: "Welcher Netzbetreiber ist für mich zuständig?"
     a: "Geben Sie Ihre Postleitzahl in das Werkzeug oben auf dieser Seite ein: Es zeigt den Strom- und den Gasnetzbetreiber Ihrer Gemeinde an. Umfasst die Postleitzahl mehrere Gemeinden oder wechselt der Netzbetreiber von einem Ortsteil zum anderen, fragt das Werkzeug nach. Zur Kontrolle sehen Sie auf Ihrer Jahresabrechnung für Strom nach: Bei einem Haushalt nennt sie den Namen und die Telefonnummer des Netzbetreibers, den Sie bei einer Störung anrufen."
@@ -152,6 +152,10 @@ Flandern. Laut CWaPE liegt die Wohnung dann in einem Gebiet ohne Gasversorgung
 ([CWaPE](https://www.compacwape.be/de/faq/)). In Sankt Vith, lange ohne Gasnetz, baut RESA ein neues auf, das aus
 einem Tank mit komprimiertem Erdgas gespeist wird, der per Lkw befüllt wird
 ([CWaPE](https://www.cwape.be/sites/default/files/cwape-documents/CD-26g30-CWaPE-0981-Avis_plans%20gaz%2027-31.pdf)).
+
+Der Ratgeber [„Gemeinde ohne Erdgas in der Wallonie: warum?“]({{ 'no-natural-gas-municipality' | ref_url }})
+zählt diese Gemeinden nach Provinz, erklärt, warum das Netz dort endet, und vergleicht die
+Heizalternativen.
 
 Umgekehrt bedeutet ein für Ihre Gemeinde bezeichneter Gasnetzbetreiber nicht, dass das Netz durch
 Ihre Straße führt: In manchen Gemeinden werden nur bestimmte Straßen versorgt

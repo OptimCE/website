@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="t d">
+<title id="t">Hoe dunner bevolkt, hoe minder aardgas</title><desc id="d">Horizontaal staafdiagram: de 261 Waalse gemeenten, verdeeld over vijf klassen van bevolkingsdichtheid. Per klasse telt het grijze deel de gemeenten zonder aangewezen aardgasdistributienetbeheerder, het groene deel de gemeenten met zo'n netbeheerder. Minder dan 50 inwoners per km²: 33 van de 34 gemeenten zonder gas. 50 tot 100: 26 van de 43. 100 tot 200: 21 van de 63. 200 tot 400: 4 van de 66. 400 en meer: geen van de 55. Bronnen: OptimCE-tool Wie is mijn netbeheerder?, gegevens 2026.10.0; bevolking en oppervlakte op 1 januari 2026, Statbel.</desc>
+<rect width="800" height="480" fill="#FFFFFF"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="60" y="44" font-size="21" fill="#212529" font-weight="700">Hoe dunner bevolkt, hoe minder aardgas</text>
+<text x="60" y="70" font-size="13" fill="#495057" font-weight="400">De 261 Waalse gemeenten naar bevolkingsdichtheid, met of zonder aardgasnetbeheerder</text>
+<rect x="60" y="94" width="12" height="12" fill="#6c757d"/>
+<text x="78" y="104" font-size="11" fill="#495057" font-weight="400">Geen aardgasnetbeheerder aangewezen</text>
+<rect x="326" y="94" width="12" height="12" fill="#2e7d32"/>
+<text x="344" y="104" font-size="11" fill="#495057" font-weight="400">Aardgasnetbeheerder aangewezen</text>
+<text x="198" y="138" font-size="10" fill="#6c757d" font-weight="700" text-anchor="end">INWONERS PER KM²</text>
+<text x="198" y="174.0" font-size="12" fill="#212529" font-weight="700" text-anchor="end">minder dan 50</text>
+<rect x="210" y="150" width="417.4" height="40" fill="#6c757d"/>
+<rect x="627.4" y="150" width="12.6" height="40" fill="#2e7d32"/>
+<text x="218" y="175.0" font-size="14" fill="#FFFFFF" font-weight="700">33</text>
+<text x="652" y="174.0" font-size="11" fill="#495057" font-weight="400">34 gemeenten</text>
+<text x="198" y="236.0" font-size="12" fill="#212529" font-weight="700" text-anchor="end">50 tot 100</text>
+<rect x="210" y="212" width="260.0" height="40" fill="#6c757d"/>
+<rect x="470.0" y="212" width="170.0" height="40" fill="#2e7d32"/>
+<text x="218" y="237.0" font-size="14" fill="#FFFFFF" font-weight="700">26</text>
+<text x="632" y="237.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="end">17</text>
+<text x="652" y="236.0" font-size="11" fill="#495057" font-weight="400">43 gemeenten</text>
+<text x="198" y="298.0" font-size="12" fill="#212529" font-weight="700" text-anchor="end">100 tot 200</text>
+<rect x="210" y="274" width="143.3" height="40" fill="#6c757d"/>
+<rect x="353.3" y="274" width="286.7" height="40" fill="#2e7d32"/>
+<text x="218" y="299.0" font-size="14" fill="#FFFFFF" font-weight="700">21</text>
+<text x="632" y="299.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="end">42</text>
+<text x="652" y="298.0" font-size="11" fill="#495057" font-weight="400">63 gemeenten</text>
+<text x="198" y="360.0" font-size="12" fill="#212529" font-weight="700" text-anchor="end">200 tot 400</text>
+<rect x="210" y="336" width="26.1" height="40" fill="#6c757d"/>
+<rect x="236.1" y="336" width="403.9" height="40" fill="#2e7d32"/>
+<text x="218" y="361.0" font-size="14" fill="#FFFFFF" font-weight="700">4</text>
+<text x="632" y="361.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="end">62</text>
+<text x="652" y="360.0" font-size="11" fill="#495057" font-weight="400">66 gemeenten</text>
+<text x="198" y="422.0" font-size="12" fill="#212529" font-weight="700" text-anchor="end">400 en meer</text>
+<rect x="210.0" y="398" width="430.0" height="40" fill="#2e7d32"/>
+<text x="632" y="423.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="end">55</text>
+<text x="652" y="422.0" font-size="11" fill="#495057" font-weight="400">55 gemeenten</text>
+<text x="60" y="456" font-size="9" fill="#6c757d" font-weight="400">OptimCE-tool “Wie is mijn netbeheerder?”, gegevens 2026.10.0 · bevolking en oppervlakte op 1 januari 2026: Statbel</text>
+<text x="760" y="456" font-size="9" fill="#6c757d" font-weight="400" text-anchor="end">optimce.be</text>
+</g>
+</svg>

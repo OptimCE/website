@@ -2,13 +2,13 @@
 layout: pillar
 title: "Netz und Netzbetreiber: Zähler und EAN-Code"
 subtitle: "Wer das Netz bis zu Ihrem Zähler betreibt, wen Sie wofür anrufen und was der Smart Meter für Sie ändert."
-description: "Netz und Netzbetreiber in der Wallonie: wer was macht zwischen Netzbetreiber und Lieferant, Verteilungstarife, EAN-Code, Smart Meter und Umzug."
+description: "Netz und Netzbetreiber in der Wallonie: wer was macht zwischen Netzbetreiber und Lieferant, Verteilungstarife, EAN-Code, Zähler, Erdgas und Umzug."
 lang: de
 ref: pillar-reseau-grd
 pillar: reseau-grd
 permalink: /de/ratgeber/netzbetreiber/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-06
 sections:
   - title: "Verstehen, wer was macht"
     refs: [dso-supplier-roles, ean-code-belgium]
@@ -16,6 +16,8 @@ sections:
     refs: [distribution-tariffs-dso-wallonia]
   - title: "Ihr Zähler"
     refs: [meter-reading-index, smart-meter-wallonia]
+  - title: "Anschluss und Arbeiten"
+    refs: [no-natural-gas-municipality]
   - title: "Umziehen"
     refs: [moving-house-electricity]
 ---
@@ -40,4 +42,6 @@ Diese Viertelstundendaten sind auch die Voraussetzung für das Energieteilen. In
 
 Ein Umzug bringt all diese Akteure am selben Tag ins Spiel: Der Vertrag zieht beim Lieferanten mit, der Netzbetreiber öffnet einen geschlossenen Zähler, der EAN-Code wechselt, die Zählerstände werden zu zweit abgelesen. Schlecht geregelt endet er mit einer Sperre: 2025 war das der Grund für mehr als jede zweite Stromsperre bei wallonischen Haushalten. [„Umzug in der Wallonie: Strom richtig ummelden“]({{ "moving-house-electricity" | ref_url }}) gibt die Checkliste der Reihe nach, den Preis einer Zähleröffnung und sagt, was aus Ihrer Teilnahme an einer Energiegemeinschaft wird.
 
-Die Ratgeber unten beginnen bei den Akteuren und den Kosten des Netzes, wenden sich dann dem Zähler zu und schließlich dem Umzug.
+Erdgas dagegen kommt nicht überall an. 84 von 261 wallonischen Gemeinden haben keinen Gasnetzbetreiber, darunter vier in Ostbelgien, und selbst in einer versorgten Gemeinde schließt ORES nur etwa jede zweite Wohnung an. Der Standardanschluss bleibt bis 8 Meter von der Leitung kostenlos; darüber hinaus muss sich eine Erweiterung für den Netzbetreiber rechnen. [„Gemeinde ohne Erdgas in der Wallonie: warum?“]({{ "no-natural-gas-municipality" | ref_url }}) zeigt, wo das Netz endet, wie Sie eine Adresse prüfen und was Pellets, Propan, Heizöl und Wärmepumpe kosten.
+
+Die Ratgeber unten beginnen bei den Akteuren und den Kosten des Netzes, wenden sich dann dem Zähler und dem Anschluss zu und schließlich dem Umzug.

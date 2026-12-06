@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 faq:
   - q: "How do I find out who my distribution network operator is?"
     a: "Enter your postcode in the tool at the top of this page: it shows your municipality's distribution system operator (DSO) for electricity and the one for gas. If the postcode covers several municipalities, or if the operator changes from one section of the municipality to another, the tool asks you to specify. To check, look at your annual electricity statement: for a household, it gives the name and phone number of the network operator to call in the event of a power cut."
@@ -145,6 +145,10 @@ to the CWaPE, the home is then in an area without gas ([CWaPE](https://www.compa
 In Saint-Vith, which long had no gas network, RESA is building a new one, supplied by a tank of
 compressed natural gas refilled by lorry
 ([CWaPE](https://www.cwape.be/sites/default/files/cwape-documents/CD-26g30-CWaPE-0981-Avis_plans%20gaz%2027-31.pdf)).
+
+The guide [“Why some Walloon towns have no natural gas”]({{ 'no-natural-gas-municipality' | ref_url }})
+counts these municipalities province by province, explains why the grid stops there and compares
+the heating alternatives.
 
 Conversely, a gas DSO designated for your municipality does not mean that the network runs down
 your street: in some municipalities, only some streets are served

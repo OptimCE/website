@@ -12,7 +12,7 @@ tool_page: true
 tool: dso
 tool_order: 1
 date_published: 2026-10-18
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 faq:
   - q: "Hoe weet ik wie mijn netbeheerder is?"
     a: "Vul uw postcode in de tool bovenaan deze pagina in: die toont de netbeheerder voor elektriciteit en die voor aardgas in uw gemeente. Als de postcode meerdere gemeenten omvat, of als de netbeheerder per deelgemeente verschilt, vraagt de tool u om dat te verduidelijken. Ter controle kijkt u op uw afrekeningsfactuur voor elektriciteit: voor een gezin vermeldt die de naam en het telefoonnummer van de netbeheerder die u belt bij een storing."
@@ -142,6 +142,10 @@ Vlaanderen. Volgens de CWaPE ligt de woning dan in een zone zonder gas
 ([CWaPE](https://www.compacwape.be/faq/)). In Sankt Vith, dat lang geen gasnet had, legt RESA een nieuw net
 aan, gevoed door een tank met samengeperst aardgas die per vrachtwagen wordt bijgevuld
 ([CWaPE](https://www.cwape.be/sites/default/files/cwape-documents/CD-26g30-CWaPE-0981-Avis_plans%20gaz%2027-31.pdf)).
+
+De gids [“Gemeente zonder aardgas in Wallonië: waarom?”]({{ 'no-natural-gas-municipality' | ref_url }})
+telt die gemeenten per provincie, legt uit waarom het net daar stopt en vergelijkt de
+verwarmingsalternatieven.
 
 Omgekeerd betekent een aardgasnetbeheerder die voor uw gemeente is aangewezen niet dat het net
 door uw straat loopt: in sommige gemeenten worden maar bepaalde straten bediend

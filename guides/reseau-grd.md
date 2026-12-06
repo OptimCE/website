@@ -2,13 +2,13 @@
 layout: pillar
 title: "Réseau et GRD : gestionnaire, compteur, code EAN"
 subtitle: "Qui gère le réseau jusqu'à votre compteur, qui appeler pour quoi, et ce que le compteur communicant change pour vous."
-description: "Réseau et GRD en Wallonie : qui fait quoi entre GRD et fournisseur, tarifs de distribution, code EAN, compteur communicant et déménagement."
+description: "Réseau et GRD en Wallonie : qui fait quoi entre GRD et fournisseur, tarifs de distribution, code EAN, compteur, gaz naturel et déménagement."
 lang: fr
 ref: pillar-reseau-grd
 pillar: reseau-grd
 permalink: /guides/reseau-grd/
 breadcrumb_parent: guides
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-06
 sections:
   - title: "Comprendre qui fait quoi"
     refs: [dso-supplier-roles, ean-code-belgium]
@@ -16,6 +16,8 @@ sections:
     refs: [distribution-tariffs-dso-wallonia]
   - title: "Votre compteur"
     refs: [meter-reading-index, smart-meter-wallonia]
+  - title: "Raccordement et travaux"
+    refs: [no-natural-gas-municipality]
   - title: "Changer d'adresse"
     refs: [moving-house-electricity]
 ---
@@ -40,4 +42,6 @@ Ces données au quart d'heure sont aussi la condition du partage d'énergie. Dan
 
 Un déménagement met tous ces acteurs en jeu le même jour : le contrat suit chez le fournisseur, le GRD ouvre un compteur fermé, l'EAN change, les index se relèvent à deux. Mal réglé, il finit par une coupure : en 2025, c'était la cause de plus d'une coupure d'électricité sur deux chez les ménages wallons. [« Déménagement et électricité : les démarches »]({{ "moving-house-electricity" | ref_url }}) donne la liste de contrôle dans l'ordre, le prix d'une ouverture de compteur, et ce que devient votre participation à une communauté d'énergie.
 
-Les guides ci-dessous partent des acteurs et de ce que coûte le réseau, passent au compteur, puis au changement d'adresse.
+Le gaz naturel, lui, n'arrive pas partout. 84 communes wallonnes sur 261 n'ont aucun GRD gaz, et même dans une commune desservie, ORES ne raccorde qu'environ un logement sur deux. Le raccordement standard reste gratuit à 8 mètres de la conduite ; au-delà, une extension doit être rentable pour le GRD. [« Commune sans gaz naturel en Wallonie : pourquoi ? »]({{ "no-natural-gas-municipality" | ref_url }}) montre où le réseau s'arrête, comment vérifier pour une adresse et ce que coûtent pellets, propane, mazout et pompe à chaleur.
+
+Les guides ci-dessous partent des acteurs et de ce que coûte le réseau, passent au compteur et au raccordement, puis au changement d'adresse.
